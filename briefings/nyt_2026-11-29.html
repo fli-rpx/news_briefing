@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — November 29, 2026 (Sunday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">Trump embraces Xi, then backs Huang · Netanyahu offers Eisenkot the first turn · Ukraine hits 40 Russian industrial sites in 50 days · Spain votes with the far right poised · Russia deletes the Gulag plaque by plaque</p>
+<p class="hero-meta">Sunday, November 29, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-11-29.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-11-29.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Three elections, two wars, and one superpower trading its strategic consensus for a stock chart.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Embrace of Xi and Huang Stuns China Critics in Washington (#4)</h3>
+<p>In a two-week span, the president embraced Xi Jinping and then brushed aside Chinese espionage concerns to back Jensen Huang's return as Nvidia's chief executive. The sequence matters more than either act: the market event came first, the China policy followed it, and the hard-liners who spent a decade building a bipartisan consensus on Beijing discovered they had lost an argument nobody told them was being made. That consensus was the actual instrument of American pressure on China — not the export controls, which are only its delivery mechanism.</p>
+</div>
+<div class="cluster">
+<h3>Netanyahu, Under Pressure, Offers Rival Lead in Unity Government (#6)</h3>
+<p>With 53 seats against Eisenkot's 48 and the Arab parties holding 19, there is no majority that does not run through a group Netanyahu has spent weeks accusing of "Islamization" and vote theft. His offer to let Eisenkot serve first is a maneuver that costs him nothing if refused and divides his opponents if considered. Eisenkot's mandate expires in about a week, extendable by up to two weeks.</p>
+</div>
+<div class="cluster">
+<h3>Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond (#7)</h3>
+<p>Forty Russian oil and military-industrial sites in fifty days, across more than 1,500 miles and five seas, with more than 1,000 drones fired on some days and Russian refining at a two-decade low. Kyiv has correctly identified that the vulnerable part of a modern state is not its army but its fixed industrial plant. The friction is American: Under Secretary Elbridge Colby publicly scolded Kyiv for "the spectacle of deep strikes," which is how you get a longer war.</p>
+</div>
+<div class="cluster">
+<h3>Far-Right Vigilantes Have Inflamed France's Unrest, Officials Say (#8)</h3>
+<p>Officials now say hard-right activists have worsened the unrest in at least 10 cities, often clashing with left-wing demonstrators under the guise of repelling looters, with at least 10 people on trial. Saturday's turnout was 44,500 — about half the previous week's. The state is no longer setting the terms of the street.</p>
+</div>
+<div class="cluster">
+<h3>Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says (#9)</h3>
+<p>Two unarmed watchmen were killed by a drone strike on a clearly marked clinic whose location had been shared with the Israeli military; the deaths bring the aid group's toll in Gaza to 17. Israel says the men were Hamas operatives preparing attacks and has provided no evidence. At least 1,600 Palestinians have been killed since the nominal cease-fire took effect in October 2025.</p>
+</div>
+<div class="cluster">
+<h3>Spain's Far Right Could Break Through in Elections on Sunday: What to Know (#11) / Abroad, Spain's Leader Is a Left-Wing Hero. Will He Lose Power at Home? (#10)</h3>
+<p>Sánchez called a snap election in October after the right struck down his housing proposals, then made housing the centerpiece of a campaign he is forecast to lose. The Popular Party's Alberto Núñez Feijóo and Vox's Santiago Abascal are positioned to take power, which would put post-fascist parties in a Spanish government for the first time since the Franco era. Read alongside Germany's first far-right state government and Le Pen's lead in France, the pattern is narrower than "Europe turns": the far right is winning where the center-left governed alone on housing and migration and could not deliver.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The Popular Party and Vox will form Spain's next government. <strong>Confidence: 65%</strong> (moderate confidence).</p>
+</div>
+<div class="cluster">
+<h3>Trump Was the First Winner of FIFA's Peace Prize. He May Also Be the Last. (#12)</h3>
+<p>FIFA has convened a committee to ask why the prize exists, and officials say the body is leaning toward canceling or rebranding it. The award is now a liability because of Infantino's courtship of Trump — including a call that lifted a player's suspension and secret talks to sell tournament rights to a fund run by Jared Kushner's brother.</p>
+</div>
+<div class="cluster">
+<h3>Canada's Arctic Reservists Know the Land. Fewer Young People Do. (#13)</h3>
+<p>Canada's defense of its north rests on Inuit and First Nations Rangers whose knowledge of terrain is unwritten and generational. Lucassie Tooktoo, 61, can still trace hunting grounds and beluga waters on a wall map; the younger Rangers ride snowmobiles home to watch hockey. This is a military capability with an expiry date set by demography, in the theatre climate change is opening up.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Chosen Refugees Say They're Being Mistaken for White Nationalists (#14)</h3>
+<p>More than 17,000 Afrikaners have resettled under a program Trump framed as rescue from persecution. Now thousands are being rejected, and applicants say interviews turned on membership in Afrikaner organizations that immigration officials described as having "violent and radical white supremacist wings." The program's screening logic is consuming its own beneficiaries.</p>
+</div>
+<div class="cluster">
+<h3>Plaque by Plaque, Russia Erases the Memory of the Gulag's Horrors (#2)</h3>
+<p>The Kremlin is running a national campaign to delete the record of the camps that swallowed millions between the 1920s and 1950s, about 1.5 million of whom died. Stalin is being reframed as the architect of victory, and the repressions as an unavoidable byproduct of modernization. The rehabilitation has accelerated during the war in Ukraine, because a state fighting a war it cannot justify needs a past it can.</p>
+</div>
+<div class="cluster">
+<h3>3 Takeaways From the Princess of Wales's Film About Cancer (#15)</h3>
+<p>A 30-minute authorized documentary follows Catherine climbing the three peaks of Scotland, England and Wales in 24 hours, with proceeds to the Royal Marsden. It offers a window into her psychological recovery while maintaining the palace's boundary on the diagnosis itself — candor about feeling, silence about fact.</p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The party that won has no money, the party that lost has no center, and the programs that connect them were never designed to be connected.</p>
+</div>
+<div class="cluster">
+<h3>G.O.P. Faces 'Civil War' Over MAGA Movement's Future After Midterm Wipeout (#1)</h3>
+<p>Musk says "I'm not MAGA"; Carlson says the president committed a "profound betrayal"; Boebert, defeated, says he hurt her voters. Bannon's summary — "We're having a civil war inside the Republican Party. People should strap in" — is accurate and unusually honest. The fight is over the party chairmanship because that is the only office that controls machinery rather than message, and it will be decided by people who spent a decade practicing personal loyalty instead of institutional procedure.</p>
+</div>
+<div class="cluster">
+<h3>Democrats Confront a Familiar Question: How Are You Going to Pay for That? (#3)</h3>
+<p>Reversing the safety-net cuts, reining in tariffs and restoring insurance subsidies are all queued for the first days of the new Congress, with no revenue attached. The hole is real: deficits swollen by Trump's tax cuts, elevated rates, and investors beginning to price the risk that debt service raises everyone's borrowing costs. California's voters rejecting the country's first wealth tax this month removed the easiest answer before the argument started.</p>
+</div>
+<div class="cluster">
+<h3>Cuts to Food-Stamp Program Threaten Free School Meals (#17)</h3>
+<p>SNAP cuts pushed an estimated two million children off food stamps, and because school meal eligibility is tied to SNAP enrollment, districts are losing the ability to serve free meals universally. Nobody voted to cut school lunch; the coupling did it. The counter-argument — "widespread fraud and abuse" — arrives without a number.</p>
+</div>
+<div class="cluster">
+<h3>How One Woman's Quest for Clean Water Shook Up a Texas Town (#18)</h3>
+<p>Jennifer Combs posted a photo of brown water and was arrested for spreading false information. The charges collapsed, the police chief resigned, two city staffers resigned, and the state disbanded the department, leaving 800 people without local law enforcement. The pipes date to the 1950s; complaints date to 2003. Every institution in Trinidad worked exactly as designed, which is the problem.</p>
+</div>
+<div class="cluster">
+<h3>NBC Pulls an Ad That Some Described as Antisemitic (#22)</h3>
+<p>An advocacy group's spot comparing $400 of aid to Israel with a girl who lost a leg ran during an "SNL" holiday special; NBC's senior leaders learned of it afterward. The network will not air it again and will review its clearance process. The interesting fact is procedural: the ad passed the network's fact-check and failed its judgment.</p>
+</div>
+<div class="cluster">
+<h3>Mover's Remorse: Conservatives Rethink Leaving California for Texas (#23)</h3>
+<p>Democrats swept Texas's statewide offices, including Greg Abbott's, and conservatives who moved for redder pastures are now relocating to Arkansas. The political-migration market that sprang up around "Conservative Move" is discovering that it sold a product whose underlying asset can be voted away.</p>
+</div>
+<div class="cluster">
+<h3>What the World's Richest Man Did to the World's Poorest Children (#27)</h3>
+<p>Kristof reports from South Sudan on the afterlives of USAID's dismantling, where H.I.V. medicines that cost less than 12 cents a day are gone and the graves are unmarked. His estimate of the death toll runs to hundreds of thousands and rising. Musk, invited to visit, declined and has called the columnist "evil."</p>
+</div>
+<div class="cluster">
+<h3>Trump Lost My Brother! (#29)</h3>
+<p>Dowd writes on her brother's death and on what she sees as the president's casual cruelty toward ordinary loss — the personal register in which this administration's costs are most often recorded.</p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The AI trade is now a political instrument, the AI build-out is now a zoning dispute, and the people building the safeguard are running out of time.</p>
+</div>
+<div class="cluster">
+<h3>How to Live Calmly, Despite Stock Market Whiplash (#24)</h3>
+<p>Nvidia added almost $1 trillion in hours when Huang returned, closed up 31.5 percent, then fell 5.9 percent the next day and again on Wednesday, while the S&amp;P "eked out" a gain for the week. A quarter more market value for a board reversal is not an operating result; it is the market pricing a policy beta. The give-back is the market discovering that policy beta cuts both ways.</p>
+</div>
+<div class="cluster">
+<h3>Why the Nvidia Board Folded (#28)</h3>
+<p>Sarin's argument is structural rather than moral: board independence is only as strong as the board's willingness to absorb a share-price collapse. Once a company's valuation becomes a national strategic asset, the board's authority is decorative. No director has resigned publicly; no process has been disclosed.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>No director resignation or successful shareholder challenge to Nvidia's reinstatement will materialize within 90 days. <strong>Confidence: 78%</strong> <em>(Rationale: zero disclosed dissents and zero resignations in the week since the reversal; the stock is still roughly 24% above its pre-reinstatement level after the two-day round trip, which makes any challenge an argument against a trillion dollars; and derivative suits against a Delaware board typically take longer than 90 days to produce a ruling.)</em> (high confidence).</p>
+</div>
+<div class="cluster">
+<h3>A Data Center Was Coming. The Town Had a Message: Stay Out. (#16)</h3>
+<p>East Fishkill passed a three-year moratorium on large-scale data centers after a standing-room-only board meeting, and it is not alone. Zoning is the softest instrument in American governance and the hardest to overcome, which makes small towns the effective gatekeepers of the AI build-out. A retired teacher's line — the town already regulates how many chickens you can keep — is the best summary of the legal position anyone has offered.</p>
+</div>
+<div class="cluster">
+<h3>A.I. Has Upended Math. Is Physics Next? (#26)</h3>
+<p>A mathematician at Anthropic announced that he and the company's Claude agent had conquered the Riemann hypothesis, and physicists are now racing to publish before a model gets there first. Janna Levin's urgency is not vanity: "What does it mean to create something as a human?" is the question the discipline has been handed. Physics differs from math in one decisive way — it must answer to the world.</p>
+</div>
+<div class="cluster">
+<h3>Looking for the Formula to Stop an Apocalypse (#25)</h3>
+<p>Mike Winer, 30, left a physics career for an eight-person Berkeley nonprofit to write the mathematics that would keep AI under human control. "We could be heading toward a catastrophe," he says, and he is more worried about "the Mike-Winer-and-everyone-I-know-dying timeline" than about his ego. His visitors from Berkeley report the same vertigo: systems solving in hours what they expected to work on for years.</p>
+</div>
+<div class="cluster">
+<h3>A.I. Is His Wingman (#32)</h3>
+<p>A Manhattan hedge-fund employee used ChatGPT to fabricate a wealthier-looking dating profile, then secretly recorded dates and fed transcripts to Claude to learn what he did wrong. He reports it works — he gets matches. What he has built is a system for never being surprised again, which is the one thing an encounter with another person requires.</p>
+</div>
+<div class="cluster">
+<h3>Good Luck Finding That Book You Want. It May Be Out of Stock. (#34)</h3>
+<p>Tight print runs and stretched supply chains have popular titles selling out for weeks heading into the holiday season. The physical book market's fragility is a small, clean signal: demand is fine, and the capacity to meet it has been optimized away.</p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>When the institutions stop answering, people line up in person — to apply, or to be counted.</p>
+</div>
+<div class="cluster">
+<h3>Apply for Jobs in Person? Young New Yorkers Can't Wait to Line Up. (#31)</h3>
+<p>New York's walk-in hiring hall for public service jobs drew 2,400 visitors on its first day and five dozen people in line by 9:50 a.m. on one of the coldest mornings of the season. The appeal is not nostalgia; it is that the online funnel returns nothing and a human across a table returns something. In a labor market where A.I. avatars conduct interviews, the cheapest possible intervention is winning.</p>
+</div>
+<div class="cluster">
+<h3>The Ensemble Cast of a New York Sitcom Is Suddenly Running the Country (#30)</h3>
+<p>Andersen on Jeffries, Schumer, Mamdani and Ocasio-Cortez, now at the center of national power after a midterm that swept their party back into Congress. The question he poses is whether a city's political style — performative, factional, fluent in insult — can govern a country that is not amused. The deeper observation is that New York's Democrats won by being the only opposition available, which is a mandate to stop the other party rather than a mandate to do anything, and the city's habit of treating politics as a casting decision is precisely the skill that does not transfer to legislating.</p>
+</div>
+<div class="cluster">
+<h3>Veruschka, One of the World's First Supermodels, Has Died (#33)</h3>
+<p>Veruschka von Lehndorff, the towering German model who became one of the first women the world called a supermodel, has died. She was the invention of a category that then escaped her: a face that defined 1960s fashion photography and was replaced by an industry that no longer needed a personality to sell a silhouette. The obituary is the only entry in this edition about someone whose power was entirely aesthetic, and it lands in the same paper as a man who generated his own face and outsourced his charm to a chatbot — the before and after of a century's argument about what a person is for.</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The safe asset breeds the disease, the sample misses the plume, and the ground reminds everyone who bills on its own schedule.</p>
+</div>
+<div class="cluster">
+<h3>High Gold Prices Are Fueling Deadly Disease Outbreaks (#5)</h3>
+<p>Gold has nearly tripled since wealthy investors began hoarding it during Covid, and the illegal mines that expanded to meet demand became incubators for Ebola in Congo, malaria in Guyana, and tuberculosis in Madagascar and Papua New Guinea. The Times found that the White House, the U.S. and Canadian mints and major refiners "helped to embolden or enrich gangsters, child exploiters and" money launderers. This is the cleanest externality in the paper: a hedge against instability that manufactures the instability it hedges against.</p>
+</div>
+<div class="cluster">
+<h3>E.P.A. Sees No Elevated Lead in Water After Iowa Blast, but Key Data Is Still to Come (#19)</h3>
+<p>The agency has taken more than 3,200 samples and reported no detections in 35 drinking-water sources and 26 additional lakes and ponds. But the water samples were collected outside the plume and all were untreated source water, and the soil and dust results — the ones that determine whether a child is exposed — are pending. "All the data needs to be interpreted together," as Purdue's Andrew Whelton puts it; the sample count is impressive and the sampling design is the actual finding.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>Within 30 days, the Iowa soil and dust testing will report at least one lead detection above background in the plume area. <strong>Confidence: 60%</strong> (moderate confidence).</p>
+</div>
+<div class="cluster">
+<h3>Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles (#20)</h3>
+<p>A 5.0 quake six miles off Manhattan Beach shook buildings, set off car alarms and forced an incoming flight at LAX to abort its landing; roughly 80 aftershocks followed, decaying to about six an hour by late afternoon. No major damage was reported, and Lucy Jones' calm — "They die off with time" — is credible precisely because the decay curve is textbook. The most useful number is the one nobody has: how much of the region's infrastructure has been inspected since the last moderate event.</p>
+</div>
+<div class="cluster">
+<h3>This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish (#21)</h3>
+<p>A diver found fish arranged in neat pyramids beneath the world's first floating rail bridge, a $765 million structure crossing a lake 200 feet deep with a soft bottom that makes piers impossible. The engineering is genuinely remarkable: pontoons that must not pitch, power lines that must stay aligned, current that corrodes steel inside concrete. The dead fish are the part nobody modeled, which is the standard fate of megaprojects.</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>The Popular Party and Vox form Spain's next government</td><td>65%</td><td>Polls have consistently forecast the bloc; Sánchez called the election on his weakest issue (housing) after the right killed his budget; far-right momentum across France, Germany and Spain</td></tr>
+<tr><td>2</td><td>Netanyahu remains prime minister through Jan. 31</td><td>65%</td><td>Eisenkot's mandate expires within roughly a week with no majority in sight; no bloc has 61 seats; Netanyahu's 53-seat bloc plus ultra-Orthodox partners has structural leverage over any alternative</td></tr>
+<tr><td>3</td><td>Russian refinery throughput stays at least 15% below its 2021 average through Q1 2027</td><td>75%</td><td>40 sites struck in 50 days, output already at a two-decade low, repairs must be made inside drone range, and Western equipment remains sanctioned</td></tr>
+<tr><td>4</td><td>Iowa soil/dust testing reports at least one lead detection above background in the plume area within 30 days</td><td>60%</td><td>Water sampling found nothing because the samples were outside the plume; soil and dust do not dilute, and 3,200 samples across a detonation site make some detection likely, though the announced results could be aggregated</td></tr>
+<tr><td>5</td><td>No director resignation or successful shareholder challenge to Nvidia's reinstatement within 90 days</td><td>78%</td><td>No disclosed dissent, no resignation, and a stock still ~24% above its pre-reinstatement level; derivative litigation timelines exceed 90 days</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>翟东升观察：当董事会成为主权的附属品</strong></p>
+<p>今天最值得记的不是中期选举，也不是西班牙投票，而是英伟达那根K线。</p>
+<p>一个被董事会解职的CEO，因为总统打了一个电话，二十四个小时之内让公司市值增加近一万亿美元，收盘涨31.5%，第二天又跌5.9%。<strong>这不是资本市场的问题，这是主权信用货币体系的问题。</strong></p>
+<p>我在《主权信用货币论》里讲过，美元的价值不来自黄金，来自美国制度的可执行性——法律的确定性、产权的边界、政治的可预期。这三根柱子支撑着全球资本愿意把储蓄放在美国的资产负债表上。今天这个故事告诉全世界：一家全球市值最高的公司，其最高人事权可以被政治权力一次通话推翻。那么问题来了：<strong>如果公司治理可以被总统的电话覆盖，那么美国资产的"法律可执行性"还剩多少溢价？</strong></p>
+<p>底层逻辑是：当一国最核心的战略资产（算力）与其政治权力合并，市场就不再为现金流定价，而是为权力定价。为权力定价的市场，波动率必然由政治事件驱动，而不是由盈利驱动。这就是为什么S&amp;P一周只是"挤"出一点涨幅，而英伟达能一天涨三成——<strong>这说明美国资本市场的定价基准已经从企业转移到了国家，而国家的边际回报率正在归零。</strong></p>
+<p>黄金近三倍，是同一件事的另一面。投资人买黄金，表面是避险，实质是对主权信用的不信任投票。而《纽约时报》的调查给出了这笔交易的隐性成本：金价上涨带动非法采矿，刚果的埃博拉、圭亚那的疟疾、巴布亚新几内亚的结核——<strong>用美元计价的避险资产，其真实成本由最贫穷国家的免疫系统支付。</strong> 这就是美元环流逆转时期的典型特征：核心国家用金融资产对冲自己的制度风险，外围国家用生命承担实物生产的代价。</p>
+<p>再看民主党的"钱从哪来"。他们赢回了国会，却没有收入方案；特朗普的减税扩大了赤字，利率居高不下，投资者开始为债务付息定价。这是<strong>结构性两难</strong>：不加税则债务不可持续，加税则加州选民刚刚否决了全国第一个财富税。美国的财政已经撞上物理天花板——不是政策选择的问题，是数学的问题。</p>
+<p>欧洲的故事属于"制度熵增"。西班牙投票、法国街头、德国州政府，都是同一件事：战后那套以福利换合法性的安排，在移民和住房两个议题上失去了交付能力。合法性不再被生产，只能被转移——从布鲁塞尔转给马德里，从主流政党转给Vox。</p>
+<p>一句话总结今天的头版：<strong>美国的金融高边疆正在从市场退回到白宫，而白宫的信用正在被它自己的一次次干预消耗掉。</strong> 这个大势，不是哪一届政府能扭转的。</p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>金灿荣观察：掀桌子的老板，和稳坐钓鱼台的对手</strong></p>
+<p>各位朋友，今天的《纽约时报》头版很有意思。一个中期选举输光的执政党，正在打内战；一个总统，亲自给一家公司的CEO安排工作；一个欧洲大国，今天投票要把极右翼请进政府。三件事，一个道理。</p>
+<p>先说美国。马斯克说"我不是MAGA"，卡尔森说"深刻的背叛"，被选下去的博伯特说总统害了她的选民。班农讲得更直白："我们在打内战，系好安全带。"<strong>这个事情其实很简单：一个靠"反对精英"起家的运动，自己变成了精英，它就没有内容了。</strong> 我常讲那个比喻——一个饭店老板，菜还没炒好，先把桌子掀了。掀桌子的时候很威风，客人走光了才发现，锅还在灶上，菜还没熟。特朗普现在就是这个老板：伊朗的仗打不完，物价没降下来，中期选举把国会丢了。你让基本盘怎么想？</p>
+<p>再看英伟达。CEO被董事会免了，总统一出面，人回来了，股票一天涨31.5%，市值多出近一万亿美元。<strong>你们记不记得我讲过，美国是一个非常认力量的国家？</strong> 但这一回它认的不是市场的力量，是政治的力量。这说明什么？说明美国自己也承认，它的核心竞争力——芯片、算力——已经不能靠市场机制维持了，必须靠行政权力托着。一个需要总统亲自下场保企业的霸权，是<strong>焦虑的霸权</strong>。用我的话讲：从"制度自信"退到"人事干预"，这是战略收缩的表现，不是战略进攻。</p>
+<p>乌克兰那边更清楚。五十天打了俄罗斯四十个石油和军工目标，一千五百英里，五个海，俄罗斯炼油产能掉到二十年最低。<strong>为什么能做到？因为工业能力。</strong> 廉价无人机打固定设施，这是工业化本体论最直白的一次演示：霸权不是靠嘴硬维持的，是靠工厂里的机器撑起来的。俄罗斯的"物理天花板"就在这里——它的资产太集中、太固定、太值钱，打一个少一个，修一次要几个月。而乌克兰打的是消耗战，正是《论持久战》里讲的"战略相持"阶段：互有攻守，谁也一口吃不掉谁。</p>
+<p>欧洲呢？西班牙今天投票，人民党加Vox可能上台，这是1975年以来极右翼第一次进政府。我的判断是：<strong>欧洲不是突然变右，是中间派交付不了。</strong> 住房、移民、能源，三件事都办不成，选民就换人。这是"东升西降"里最容易被忽略的一环——不是中国做对了什么，是西方自己的治理能力在下降。</p>
+<p>最后说一句中国。今天这些新闻里，中国出现得很少，但处处都在：特朗普对华缓和，不是善意，是实力换来的；乌克兰的无人机战法，全世界都在学；黄金三倍，各国央行在增持。<strong>我们该做的还是那句话：把自己的事情做好。</strong> 美国的焦虑，是它自己的结构问题；我们的定力，来自我们的工厂、我们的实验室、我们的饭碗。</p>
+<p>这个事情其实很简单：<strong>掀桌子的在换桌子，钓鱼的还在钓鱼。</strong></p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p><strong>宋鸿兵观察：黄金的体温，和系统里的单点故障</strong></p>
+<p>如果你把今天这份报纸看作一个系统，它的核心问题只有一个：<strong>美元的环流正在逆转，而逆转的第一现场在黄金。</strong></p>
+<p>金价从疫情开始翻了将近三倍。多数人把它读成"避险"，这是表层。底层是：全球储蓄者对美国国债的信用开始打折，于是把一部分储备从"信用资产"搬到"实物资产"。<strong>这就是美元环流逆转的体温计。</strong> 环流是这样的：美联储印钞→全球贸易结算→顺差国积累储备→储备买美债→资本回流美国。任何一个环节松动，整个回路就要重新标定。黄金三倍，不是黄金变贵了，是美元的定价锚在漂移。</p>
+<p>而《纽约时报》这一年多的调查，把这笔交易的隐性成本算出来了：金价上涨催生非法采矿，刚果金矿镇出了埃博拉，圭亚那的非法矿点传疟疾，马达加斯加和巴布亚新几内亚的矿镇被结核吞噬，而白宫、美加两国铸币局和大型精炼厂"帮助壮大了或者养肥了"黑帮、童工剥削者和洗钱者。<strong>这不是黄金的问题，这是整个系统的问题：</strong> 核心国家用金融资产对冲自己的制度风险，成本却由最边缘的人群的免疫系统承担。用工程的语言讲，这个系统把压力全部导向了最薄弱的阀门。</p>
+<p>第二个单点故障在英伟达。一个CEO的去留，靠总统一通电话决定；一天之内的市值波动接近一万亿美元。<strong>你要问的是：这个系统的单点故障在哪里？</strong> 答案不是芯片，是"法律可执行性"。企业治理本来是美元资产信用的一个基础假设——产权清晰、董事会独立、司法可诉。这个假设一旦被政治权力覆盖，全球资本对美元资产的定价就要重新加一个风险溢价。黄金为什么涨？因为那个溢价正在被重新计算。</p>
+<p>第三个故障点在债务。民主党的议程赢了，钱没赢。关税、减税、赤字、利率，四件事锁在一起：不加税，利息支出会吞掉预算；加税，加州刚刚否决了财富税。这就是我说的<strong>债务环流的断裂点</strong>——不是违约那一天，而是市场开始为付息定价的那一天。现在已经在定价了。</p>
+<p>俄罗斯的炼油厂掉到二十年最低，是同一个系统逻辑：<strong>固定、集中、昂贵的基础设施，在现代战争里是最脆弱的资产。</strong> 乌克兰五十天打四十个目标，用的不是高科技，是廉价的无人机加耐心。这是工程思维：不求一击致命，只求让系统的维修速度赶不上损耗速度。</p>
+<p>西班牙和法国，是政治系统的压力测试。合法性不能生产，只能转移；转移不动，就在街头结算。44,500人上街，是上周的一半——不是问题解决了，是<strong>系统在自我降温，但阀门还在漏。</strong></p>
+<p>一句话：<strong>物以稀为贵是投资的天道，但稀贵的资产如果靠印钞和电话维持，它就不是资产，是负债的另一面。</strong> 今天头版的每一个数字，都在给这句话做注脚。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Sunday, November 29, 2026 (2026-11-29)</p>
+    <p>Prepared from 34 stories across the November 29, 2026, New York Times print edition and homepage, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
