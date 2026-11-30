@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — November 30, 2026 (Monday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">Spain votes out Sánchez · Israel's unity talks collapse · Pakistan sends troops to Saudi Arabia · Duterte pleads not guilty at the ICC · Ukraine restricts war coverage</p>
+<p class="hero-meta">Monday, November 30, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-11-30.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-11-30.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Four governments changed hands or failed to form this week, and the common variable is that each was decided by a domestic coalition that no longer holds.</p>
+</div>
+<div class="cluster">
+<h3>Spain's Conservatives Defeat Sánchez, Giving Far Right Route to Power (#4)</h3>
+<p>Spain voted out Pedro Sánchez and handed a conservative bloc dominated by the Popular Party (at least 132 seats) and the far-right Vox (52) more than the 175 seats needed for a majority, with turnout among the highest since the return to democracy. Alberto Núñez Feijóo told supporters, "We have managed to tear down the wall" — the wall being the cordon sanitaire that had kept Vox out of government since Franco's death. Sánchez, who campaigned explicitly on holding back Europe's right-wing wave, called it "a sad night for our country." This is the most consequential European political event of the quarter, and its significance is not Vox's 52 seats but the P.P.'s decision to accept them.</p>
+</div>
+<div class="cluster">
+<h3>No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End (#8)</h3>
+<p>Netanyahu offered his chief rival a rotating premiership — Eisenkot first — as a last-ditch concession, and Eisenkot's side walked away. Likud's 53 seats against Eisenkot's 48-seat core bloc, plus 19 outside endorsers giving him 67, is a configuration with no reserve. A Likud representative said the talks are over and will not be renewed, making a minority government of Netanyahu's opponents the likeliest outcome. The strategic consequence: Israel's Iran policy may soon be in the hands of the man who campaigned to oust the prime minister.</p>
+</div>
+<div class="cluster">
+<h3>Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis (#7)</h3>
+<p>Pakistan is deploying troops under the Mecca pact with Saudi Arabia and Turkey, after Houthi strikes hit the tallest skyscraper in Riyadh and an oil refinery, and a single strike on Riyadh's airport killed at least 14 people. Britain has sent fighter jets; Egypt's Parliament has authorized support. Pakistan did not disclose the size, location, or duration of its deployment — a commitment made without specifying its extent, which is what a coalition looks like after the point where it can no longer generate capability internally.</p>
+</div>
+<div class="cluster">
+<h3>Duterte Stands Trial for Crimes Against Humanity (#6)</h3>
+<p>Rodrigo Duterte, 81, pleaded not guilty to three counts of crimes against humanity at the International Criminal Court for a drug war in which rights groups say as many as 30,000 people were killed. A Manila political scientist called the trial "as much a political and social reckoning for the Philippines as it is a legal proceeding" — extraordinary in a country where powerful political families have historically enjoyed impunity. Among the instruments in today's paper that inverted themselves, this one is working exactly as designed.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Chosen Refugees Say They're Being Mistaken for White Nationalists (#5)</h3>
+<p>More than 17,000 Afrikaners have resettled under the program, but thousands have been rejected after screening that flagged affiliations with Afrikaner organizations — one applicant's file cites a Facebook group with "violent and radical white supremacist wings" that his wife says he joined for safety information. Rejection letters ran two sentences and explained nothing. The vetting tool could not distinguish the intended beneficiary from the designated threat, because both were defined by the same identity marker.</p>
+</div>
+<div class="cluster">
+<h3>New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine (#9)</h3>
+<p>Ukraine has narrowed front-line access and added prior-approval requirements for material that previously could be published after review. The operational cost is second-order and severe: fewer independent observations means the government's own account becomes the only account, which is simultaneously more controllable and less credible — and credibility is Ukraine's principal asset in the information war.</p>
+</div>
+<div class="cluster">
+<h3>The Americas' Longest War, and 10 Years of an Unfinished Peace (#10)</h3>
+<p>A decade after Colombia's peace deal, the state arrived slowly in the territory the FARC vacated, dissident factions and new armed groups filled the vacuum, and violence shifted rather than ended. The accord's lesson for every subsequent negotiation is that demobilization without state presence is a change in the form of violence, not its cessation.</p>
+</div>
+<div class="cluster">
+<h3>Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender (#11)</h3>
+<p>A Ukrainian psy-ops station broadcasts classic rock and Soviet-era nostalgia toward Russian positions, then pivots to testimony from men who have already surrendered and instructions for doing so safely. The targeting is generational and precise: the music a conscript grew up on, used as the delivery mechanism for an exit.</p>
+</div>
+<div class="cluster">
+<h3>London Seeks to Tame Its Gaudy, Pricey, Noisy Pedicabs (#12)</h3>
+<p>London is moving toward licensing, fare caps and noise limits for West End pedicabs, citing New York's model. The dispute is a small case of the general problem: an unregulated market that generated tourist value and consumer complaints in the same transaction.</p>
+</div>
+<div class="cluster">
+<h3>They Bought Their Dream Home. Their Neighbors Want to Evict Them. (#13)</h3>
+<p>A foreign couple's purchase in Italy became a legal war over contested title and local custom, adjudicated at the speed of Italian civil courts. It is a cautionary tale for the buyers now moving into small Italian towns, where title defects and social friction can outlast any renovation budget.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The P.P. and Vox will form a government in which Vox holds at least one cabinet portfolio before the end of Q1 2027. <strong>Confidence: 72%</strong> (high confidence) <em>(Rationale: 184 counted seats against a 176 threshold, and the P.P. has no alternative majority — the arithmetic leaves abstention by Vox as the only non-coalition path, and Feijóo's "torn down the wall" framing signals normalization rather than a confidence-and-supply arrangement.)</em></p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The midterm wipeout did not end the argument inside the Republican Party; it converted the argument into a fight over what the party is.</p>
+</div>
+<div class="cluster">
+<h3>G.O.P. Faces 'Civil War' Over MAGA Movement's Future After Midterm Wipeout (#2)</h3>
+<p>Elon Musk says "I'm not MAGA," Tucker Carlson calls the president's conduct a "profound betrayal," and Stephen K. Bannon says plainly: "We're having a civil war inside the Republican Party. People should strap in." The fault line is the Iran war — JD Vance blamed it publicly for the losses, while Representative Derrick Van Orden, who lost his seat, said he was "disgusted" by Republicans who criticized the president over it. The contradiction is structural rather than factional: a movement whose identity was a person has no independent existence once that person's power declines, and the party is discovering it has no affirmative content to fall back on.</p>
+</div>
+<div class="cluster">
+<h3>Millions of Children Are Losing Food Stamps (#1)</h3>
+<p>As many as two million children — about one in eight who had benefits — have lost SNAP benefits, and the total decline is twice what the Congressional Budget Office projected. Louisiana's child enrollment is down nearly a quarter since July 2025. The law was written to exempt children and gave states incentives to demand more proof of eligibility; the implementing machinery operates on households and applications, not individuals. Nobody decided to cut off two million children. The decision was made once in the statute and re-made two million times by administrative process.</p>
+</div>
+<div class="cluster">
+<h3>Mover's Remorse: Conservatives Rethink Leaving California for Texas (#3)</h3>
+<p>Democrats swept Texas's statewide offices, including Gov. Greg Abbott's, and the relocation industry that sold conservatism-as-geography is reversing. "What we saw the very next day was a complete spigot shut-off of people wanting to move to Texas," said Paul Chabot of Conservative Move, alongside "literally hundreds of leads wanting to move to Florida, Tennessee, Idaho." Marianne Paul, thirteen years in Texas, is leaving for "ruby-red Arkansas" — with a message for liberals: "Don't follow us!" The refuge was a relation, not a territory, and it lost its function when the place it fled to became the place it fled from.</p>
+</div>
+<div class="cluster">
+<h3>Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them (#15)</h3>
+<p>The Court's Louisiana racial-gerrymander ruling freed Southern legislatures to redraw maps — and enraged Black voters enough to drive turnout that helped deliver Democratic majorities in both chambers. "I went into 14 states, and it was everywhere," said Representative James E. Clyburn. "The Supreme Court was absolutely the motivator in all of this." Decisions on immigration enforcement and presidential spending compounded the effect. The party got the doctrine it asked for and lost the politics that doctrine was supposed to secure.</p>
+</div>
+<div class="cluster">
+<h3>Five Big Questions for the 2028 Presidential Race (#14)</h3>
+<p>Vance's post-midterm critique of the Iran war is simultaneously an act of disloyalty and the construction of a 2028 lane — a Republican who can say he saw it — while Rubio's stock rises with those who see the war as necessary for national security. Trump has been frustrated with Vance over the critique. The succession is being priced by how much distance from the war each candidate can survive, which is the same question the party is having its civil war over.</p>
+</div>
+<div class="cluster">
+<h3>New York and Trump Officials Locked in Unlikely Clash Over Mascot Ban (#17)</h3>
+<p>A Long Island school district's mascot dispute has drawn in both Albany and Washington. The subject is trivial; the stakes are jurisdictional — whether a state education rule or federal civil-rights enforcement controls, and neither side can answer without conceding its own legitimacy claim. The cost lands on the district, which has no position in either hierarchy.</p>
+</div>
+<div class="cluster">
+<h3>Why Is the Trump Administration So Focused on the Threat of Far-Left Terror? (#25)</h3>
+<p>The administration's rhetorical emphasis does not match the empirical record of domestic terrorism, which in recent years has been dominated by other ideologies. The framing functions politically — justifying expanded surveillance and enforcement authorities — while diverting attention from the threat categories that actually produce casualties, leaving resource gaps wherever rhetoric rather than data allocates intelligence.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>National SNAP child enrollment will fall at least a further 10% from its November 2026 level by mid-2027. <strong>Confidence: 65%</strong> (moderate confidence) <em>(Rationale: the mechanism is administrative rather than legislative — proof-of-eligibility friction is still propagating state by state, and Louisiana's ~25% drop is the leading indicator; the uncertainty is whether states soften documentation rules under political pressure, which would flatten the curve.)</em></p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The economy is producing strong aggregates from households that are getting thinner, and the A.I. sector is betting capital in a direction its own forecasts deny.</p>
+</div>
+<div class="cluster">
+<h3>Black Friday Shoppers Spend Big on Tech Despite Tight Budgets (#19)</h3>
+<p>U.S. Black Friday spending rose 5.8% year over year, with electronics and software up 7.9% on the Nov. 19 release of Grand Theft Auto VI, apparel up 4.4% and jewelry 4.6%, per Mastercard SpendingPulse. The figures are nominal, exclude gas and autos, and sit on top of energy prices elevated by the Iran war. "It's a robust output," said Mastercard's Michelle Meyer. The number is real; whether it represents volume or price is the open question, and Mastercard's own description of shoppers — "more discerning," "prioritizing value," "comparing prices" — is the description of a budget constraint.</p>
+</div>
+<div class="cluster">
+<h3>Spending Money in This Economy Means Constantly Doing the Math (#21)</h3>
+<p>The microdata behind the aggregate is substitution, not expansion. Christina Ailor's household canceled theater season tickets, consolidated two grocery stops into one to save a car trip, replaced a cross-state Thanksgiving with a potluck at a nearby relative's house, still attends concerts but less often. "There's just a lot more math that we weren't really doing before," she said. Total spending can rise while transactions, trips and variety fall — and that combination is the signature of a price shock absorbed by households with the least discretionary margin.</p>
+</div>
+<div class="cluster">
+<h3>A.I. Companies Race for Space in New York, a City That Doesn't Have Much of It (#20)</h3>
+<p>A.I. firms went from under 1% of new Manhattan office leasing in 2020 to more than 8% in the first half of this year, helping put the market on track for its strongest year since 2000. Perplexity's expansion is the tell: an 8,000-square-foot Union Square lease in 2025, then 12,000 square feet in the building next door, with landlord Feil Organization cutting through the shared wall to unite two fourth floors. You do not cut through a load-bearing wall for a business you expect to automate away — this is a multi-year capital commitment, and it is a harder number than any hiring forecast.</p>
+</div>
+<div class="cluster">
+<h3>It's the Most Lucrative Time of the Year (for Influencers) (#22)</h3>
+<p>The Black Friday-to-Cyber Monday window is the creators' earnings peak, and the operational reality is a six-day revenue sprint built on negotiated posts, affiliate links, discount codes and disclosure compliance, with a single promotional misstep able to cost both audience trust and future contracts. A business with no institutional memory, no durable contracts and no redundancy has exactly one durable asset: the willingness to decline a deal.</p>
+</div>
+<div class="cluster">
+<h3>In Our A.I. Future, the Messy Jobs Will Survive (#24)</h3>
+<p>Altman predicted jobs would go away "full stop"; Amodei predicted half of entry-level white-collar jobs and 20% unemployment within five years. Three years in: unemployment is 4.1%, new-grad unemployment is 5.2% and falling, customer service representatives are down 130,000 in the 12 months to May 2025, and employment across the 18 occupations the B.L.S. identified as most A.I.-exposed is down 0.2%. The forecasters reasoned from the capability of the tool to the structure of the job without investigating what the job consists of. Jobs are interdependent task webs; A.I. can do the analysis, and the substitution stalls at the seam where implementation begins.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>Employment across the 18 most A.I.-exposed occupations will fall less than 3% over the next twelve months. <strong>Confidence: 75%</strong> (high confidence) <em>(Rationale: the trailing-twelve-month change is −0.2% against a −130,000 concentrated loss in customer service alone, which implies broad occupational stability absorbing narrow displacement; a 3% band is roughly fifteen times the observed annual rate, so a breach would require a discontinuity in adoption that is not visible in either the hiring or the leasing data.)</em></p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Three instruments that inverted themselves — a political movement, a musical career, a canceled show — and one store owner who refused the ending she was handed.</p>
+</div>
+<div class="cluster">
+<h3>Trumpism Was a Glitch. The World Must Move On. (#23)</h3>
+<p>Serge Schmemann argues the midterms proved that "a big segment of Americans were rejecting Mr. Trump's cynical and crude approach," and that the way is now open for America and "the real allies, ones that share its values and rules" to shape a viable future. He is candid about the difficulty: after nearly fourscore years, allies in Europe and Asia had grown used to American protection, and if the moral glue of liberal values is gone, "could Europe defend itself against Russia, or Asia against China?" The unaddressed question is whether a coalition organized around the negation of Trumpism can affirm anything — Spain voted the other way on the same day, on the same question.</p>
+</div>
+<div class="cluster">
+<h3>Mike Love, a Founding Beach Boy Who Turned Litigious, Dies at 85 (#26)</h3>
+<p>Love's voice carried "California Girls" and "Surfin' U.S.A.," and he spent decades litigating for credit on songs made collectively — suing Brian Wilson in the early 1990s and winning his name onto 35 songs, including 15 Top 40 singles, then arguing for dozens more. From the late '90s he held the exclusive right to tour under the Beach Boys name and kept the group alive as its only original member, while earning what the paper calls "the enmity of many fans." He won the credit and lost the harmonies that made the credit worth having. He was 85.</p>
+</div>
+<div class="cluster">
+<h3>'The Body' Came Back From the Dead and Became a Hit (#27)</h3>
+<p>A project the industry had written off found a second life and became a streaming hit — a case study in how algorithm-driven discovery can resurrect work, and in what sudden audience does to the people who made it.</p>
+</div>
+<div class="cluster">
+<h3>A Big Bookstore Arrives Near a Shop on the Corner. This Isn't a Movie. (#28)</h3>
+<p>The Rabbit Books and Bar, a mother-daughter store, opened on Avenue A on Aug. 11. The biggest new Barnes &amp; Noble in the city in a decade opened catty-corner on Nov. 18. Everyone reaches for "You've Got Mail," and co-owner Marianna Vaidman Stone is tired of it: "I intend for my ending to be different." She is not competing on the chain's terms. Her stated assets — poetry gatherings, a wine list, comfortable reading nooks — are a different theory of the business: not selling books, but making reading a social practice. Some residents cheer both, which is the tell that the "one must die" frame was always wrong.</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Both stories here are about systems that priced a prediction and then punished the people the prediction got wrong.</p>
+</div>
+<div class="cluster">
+<h3>'You're Not Dying Fast Enough': When Medicare Hospice Caps Cut Off a Patient (#18)</h3>
+<p>Amy Lynn Birmingham's hospice nurses got her pain under control and stabilized her symptoms — and after 15 months the for-profit agency decided she no longer qualified. A nurse explained the economics: "You're not dying fast enough." Qualifying for hospice requires a physician to predict death within six months, and that benchmark drives an average per-patient cap of about $36,000 against roughly $27.5 billion in Medicare end-of-life spending in 2024. Under a per-patient cap, a patient who lives two and a half times the prognosis is not a clinical success — she is a cost overrun, and the instrument selects against exactly the patients for whom comfort care matters most. The administration this month extended a moratorium on new hospice agencies on fraud grounds, which addresses entry while the harm is generated by the price formula.</p>
+</div>
+<div class="cluster">
+<h3>Southern California Faces 'Life-Threatening' Flooding as Powerful Storm Looms (#16)</h3>
+<p>The season's biggest storm is forecast to drop two to four inches across the region and up to 10 in the mountains Tuesday, with Los Angeles and San Diego potentially recording more rain Monday through Wednesday than they average in all of December. A flood watch runs 1 a.m. to 10 p.m. Tuesday for Santa Barbara, Ventura and Los Angeles Counties, with 60 mph gusts, possible weak tornadoes and waterspouts, and mudslide risk on recently burned slopes. The setup is a marine heat wave plus a strong El Niño — the pattern that reliably makes Southern California winters wetter than normal, and the one whose costs land hardest on the terrain that burned last season.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The hospice per-patient cap formula will not be structurally revised within twelve months; the policy response will remain limited to entry restrictions. <strong>Confidence: 78%</strong> (high confidence) <em>(Rationale: the administration's response to date is a moratorium on new agency registration — an entry control, not a price control — and changing a cap that structures roughly $27.5 billion in annual spending requires a statutory or CMS rulemaking action with no announced vehicle; the observed pattern across the past two years is enforcement tightening rather than formula revision.)</em></p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>P.P.–Vox government forms with Vox holding ≥1 cabinet portfolio before end of Q1 2027</td><td>72%</td><td>184 counted seats vs. 176 threshold; no alternative majority exists; "torn down the wall" signals normalization</td></tr>
+<tr><td>2</td><td>National SNAP child enrollment falls ≥10% further from Nov 2026 level by mid-2027</td><td>65%</td><td>Administrative friction still propagating; Louisiana's ~25% drop is the leading indicator</td></tr>
+<tr><td>3</td><td>Employment in the 18 most A.I.-exposed occupations falls &lt;3% over 12 months</td><td>75%</td><td>Trailing rate is −0.2% vs. a −130,000 concentrated loss; 3% is ~15× the observed annual rate</td></tr>
+<tr><td>4</td><td>Hospice per-patient cap formula not structurally revised within 12 months</td><td>78%</td><td>Response to date is entry restriction, not price reform; no rulemaking vehicle announced</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>翟东升观察：谁来为帝国结账</strong></p>
+<p>共和党在中期选举惨败后陷入"内战"，马斯克说"我不是MAGA"，班农说"该系好安全带了"。多数评论把它读成一场路线之争。底层逻辑不在这里。这不是MAGA的问题，是帝国现金流的问题。伊朗战争要花钱，给富人减税也要花钱，两条支出线同时压在一本靠滚动再融资维持的账本上，任何政治联盟都撑不住。</p>
+<p>美元环流的第三阶段已经走到底：美国过度消费、中国过度生产，安全伞与消费锚同时供不上。当联邦财政无法用增量信用支付战争与减税，就必须在存量里找一个支付人。答案就在头版：多达两百万儿童失去食品券，约占原有受益儿童的八分之一，跌幅是国会预算办公室预测的两倍；路易斯安那州儿童登记自2025年7月以来下降近四分之一。法案写着儿童豁免，执行机器却按家庭和申请件运行。没有人决定削减两百万个孩子，是制度在两百万次行政流程里各削减了一次。这正是民本主义政治经济学要追问的：增长的成果归谁，调整的成本归谁。减税归富人，摩擦归孩子。</p>
+<p>更冷的一条在商业版。临终关怀的人均支付上限约三万六千美元，一位护士对六十四岁的病人说："你死得不够快。"联邦医疗保险2024年为临终服务支付约275亿美元。当支付公式把"六个月预后"变成硬约束，活得比预测久的人就不再是临床成功，而是成本超支。这不是医德问题，是主权信用货币的定价逻辑侵入了人的最后一段生命——把死亡贴现成现金流。制度熵增走到这一步，已不是效率问题。</p>
+<p>对外，同一套逻辑在重排。西班牙大选，人民党至少132席加Vox 52席，合计184席，越过175席门槛，Feijóo说"我们推倒了那堵墙"。那堵墙本是战后美国安全伞提供的政治红利；安全伞收缩，欧洲就得用自己的政治货币支付安全账单，极右入场只是结算方式。巴基斯坦依据八月签署的麦加协定向沙特出兵，此前胡塞武装击中利雅得最高楼与一座炼油厂，一次机场袭击至少14人死亡。美国的安全保证在边际上退出，区域中等强国用兵力和本币填补——这就是平行体系：不是脱钩，是系统分叉，多数国家会两头下注。</p>
+<p>所以今天这份报纸不能一条一条读。伊朗战争之后的这几年，美国用信用透支了安全与消费两项公共品；现在信用到期，账单落到儿童、病人和盟友身上。金融市场的反应永远滞后于主权信用的位移。真正的问题只剩一个：当旧体系的支付能力见顶，新体系的清算规则由谁来写。</p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>金灿荣观察：墙在倒，伞在漏，账在算</strong></p>
+<p>各位朋友，今天这份《纽约时报》头版很有意思。四件事挤在一起：美国共和党为伊朗战争打起了"内战"，西班牙的人民党加Vox拿到了过半席位，巴基斯坦的兵开进了沙特，以色列的内塔尼亚胡和艾森科特的组阁谈判谈崩了。看着像四条互不相干的新闻，其实是一条线——旧秩序的承重墙在一根一根地松。</p>
+<p>先说美国。中期选举输得很难看，回来不是检讨，是互相甩锅。马斯克说"我不是MAGA"，塔克·卡尔森说这是"彻底的背叛"，班农最实在："我们党内正在打内战，大家都系好安全带。"为什么？因为这个运动的全部内容就是一个人的威望，人一弱，运动就空了。这就像一家饭店，老板菜还没炒好先把桌子掀了，客人跑光了，厨师和服务员站在那儿互相指责是谁掀的。美国现在很焦虑，焦虑的根子还是那句话：工业化空心化。组合拳打了七八年，现在这拳头落在自己脸上了。</p>
+<p>西班牙那边更值得琢磨。人民党至少132席，Vox 52席，加起来184席，过半只要175席。费霍说"我们把墙拆了"——他拆的不是砖墙，是从佛朗哥时代结束一直挡到今天、把极右翼关在门外的那道"防疫墙"。桑切斯说这是"国家的悲伤之夜"。这个事情其实很简单：左翼执政八年，只证明了"我能挡住右边"，证明不了"我能让老百姓日子好过"，老百姓自然说，那就换个人试试。这道墙一倒，欧洲别的国家就要开始算自己的账了。</p>
+<p>中东那一摊，巴基斯坦出兵沙特，是照着八月签的《麦加协议》办的。胡塞武装前几天打了利雅得最高的那栋楼，还打了炼油厂；上个月一次打利雅得机场，至少14人丧生。沙特有钱，英国派了战斗机，埃及议会也批了军事支持，可最后还得把巴基斯坦的兵请进来。为什么？因为钱能买来武器，买不来工业体系，更买不来自己人造的炮弹和会修雷达的人。这就是工业化本体论，一句大白话：霸权不是靠嘴硬维持的，是靠工厂里的机器和老百姓的饭碗撑起来的。保护伞漏了雨，王爷们只好自己找伞。</p>
+<p>最后说人工智能。奥特曼说工作要"彻底消失"，阿莫代伊说五年内失业率冲到20%。三年过去，美国失业率4.1%，二十二到二十七岁的新毕业生5.2%，被列为最受冲击的18个职业，就业只降了0.2%。这说明什么？说明工作不是一个"岗位"，是一堆琐碎的活儿捆在一处：分析它能干，落地它干不了；跟人打交道、担责任、搬东西，它也干不了。人工智能再聪明，饭还得有人端上桌。真正疼的是客服，一年少了13万人，这个要盯住，不能光听段子高兴。</p>
+<p>所以今天这张报纸，四件事一个结论：墙在倒，伞在漏，账在算。百年大变局不是一句口号，是每天头版上这些具体的数字。中国要做的就是把自己的事情做好——车间不停，技术不停，饭碗端稳。别人家的墙倒不倒，跟我们关系不大，我们只管往上走。这个"我们赢了"，不是嘴上赢的，是车间里赢的。</p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p><strong>宋鸿兵观察：当家庭开始做算术，美元环流就开始还账</strong></p>
+<p>黑色星期五消费同比涨5.8%，电子与软件涨7.9%，Mastercard称之为"robust output"。但把这个数字看作一个系统，核心问题不在分子而在分母：5.8%未扣通胀，还剔除了汽油和汽车，却踩在被伊朗战争抬高的能源价格之上。同一份材料里，这家机构形容消费者"more discerning、comparing prices"——这不是消费扩张的语言，是预算约束的语言。微观层面更清楚：取消剧院季票，把两趟采购并成一趟，把跨州团聚换成邻家的聚餐。金额在涨，交易次数、出行里程、商品种类在跌。这是价格冲击最典型的指纹。</p>
+<p>消费型社会与生产型社会的分野，就在这里显形。生产者靠产能和储蓄吸收冲击，它有冗余；消费者靠信用和资产账面财富吸收冲击，它只有单点故障。家庭开始做算术，说明缓冲垫已经很薄——任何一次能源价格的脉冲都会直接传导到餐桌。而这条链的上游是美元环流：贸易逆差把美元送出去，国债把美元收回来，靠这个回路供养一个以消费为引擎的经济体。环流顺畅时没人算账，环流逆转时算术就回到了厨房。</p>
+<p>另一条消息更冷：多达两百万儿童失去食品券，降幅已是国会预算办公室预测的两倍；而这项削减所在的一揽子法案，包含了给富人的大规模减税。请看这个系统意图与动作之间的缝隙——法律明写豁免儿童，执行机器却以"户"和"申请"为单位运转。没有人开会决定砍掉两百万个孩子；决定在立法时做了一次，又在行政流程里被重复了两百万次。安全网被当作成本项压缩，减税被当作增长项保留。它不靠命令分配痛苦，靠流程分配痛苦。</p>
+<p>医疗是同一逻辑的极端样本。临终关怀的准入要医生预测"六个月内死亡"，这个预后被写成人均约3.6万美元的价格上限，对应2024年联邦医保临终支出约275亿美元。于是活得比预测更久的人不再是临床上的成功，而是账面上的成本超支——护士那句话毫不掩饰：你死得不够快。把生命的长度强行贴现成现金流，系统就必然反向筛选，筛掉的恰好是最需要缓和医疗的人。</p>
+<p>曼哈顿那头，AI公司占新增办公租赁的比例从2020年的不足1%升到今年上半年的8%以上，房东为了Perplexity把两层楼的承重墙打通。没有人会为一门准备自动化掉的生意去砸墙——这是多年期的硬资本承诺，比任何招聘预测都诚实。资本正涌向算力与认知基础设施，这本身是新一轮金融高边疆的争夺：谁握住算力、清算、支付与标准，谁就握住下一轮环流的阀门。</p>
+<p>于是今天这几条新闻，是同一条曲线上的取样点：家庭在缩表，安全网在收缩，医疗在被贴现，资本向新的高地集结。内部吸收能力下降，外部则是储备国减持长债的信号——内压与外流，本是同一回路的两端。货币regime从不会慢慢老去，1971年那个早晨它结束过一次。今天这些家庭账单上的加减法，就是环流曲线开始弯折的地方。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Monday, November 30, 2026 (2026-11-30)</p>
+    <p>Prepared from 28 stories across the November 30, 2026, New York Times print edition, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
