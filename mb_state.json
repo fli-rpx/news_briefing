@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "phases": {
     "observer_sync": {
       "status": "done",
@@ -19,12 +19,5 @@
   },
   "config": {
     "max_retries": 2
-  },
-  "notes": {
-    "observer_source": "wsj (zhai 888 / jin 771 / song 810 chars html)",
-    "publish_script": "scripts/mb_publish.py exit 0 — Step1 skipped (pipelines already published), PDFs synced (nyt+wsj), Read links OK, observers.json committed, CDN HTTP 200",
-    "pages_deploy": "47168984408 success (Deploy Pages, main)",
-    "live_verified": "live observers.json carries 2026-12-03 (zhai/jin/song); reports_index.json carries 2026-12-03",
-    "cartoon": "skipped — Kimi Docs images removed per user request"
   }
 }
