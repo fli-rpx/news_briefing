@@ -1496,6 +1496,10 @@
     "nyt": {
       "pdf": "nyt_briefing_2026-12-05.pdf",
       "local": "briefings/nyt_2026-12-05.html"
+    },
+    "wsj": {
+      "pdf": "wsj_briefing_2026-12-05.pdf",
+      "local": "briefings/wsj_briefing_2026-12-05.html"
     }
   }
 }
