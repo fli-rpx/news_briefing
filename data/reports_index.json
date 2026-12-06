@@ -1501,5 +1501,11 @@
       "pdf": "wsj_briefing_2026-12-05.pdf",
       "local": "briefings/wsj_briefing_2026-12-05.html"
     }
+  },
+  "2026-12-06": {
+    "nyt": {
+      "pdf": "nyt_briefing_2026-12-06.pdf",
+      "local": "briefings/nyt_2026-12-06.html"
+    }
   }
 }
