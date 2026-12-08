@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "phases": {
     "observer_sync": {
       "status": "done",
@@ -19,5 +19,12 @@
   },
   "config": {
     "max_retries": 2
+  },
+  "notes": {
+    "observer_source": "wsj (zhai 727 / jin 681 / song 648 chars html)",
+    "observers_commit": "231d766",
+    "pages_deploy": "48125168440 (success, sha 231d766)",
+    "publish_script": "scripts/mb_publish.py exit 0 — briefings already published by pipelines, PDFs synced, Read links correct, observers.json committed, CDN HTTP 200",
+    "live_verified": "live data/observers.json + data/reports_index.json both carry 2026-12-08"
   }
 }
