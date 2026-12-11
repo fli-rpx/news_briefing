@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — December 11, 2026 (Friday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">Eisenkot ousts Netanyahu 58-50 · Putin cites a fake call to arm Kaliningrad · 452 Black Sea attacks, 40 seafarers dead · CENTCOM warned of the day after Iran · Patel's secret Moscow visit</p>
+<p class="hero-meta">Friday, December 11, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-11.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-11.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Three alliances are being tested by adversaries who have learned to operate just outside the line their opponents have publicly promised to defend.</p>
+</div>
+<div class="cluster">
+<h3>Gadi Eisenkot Ousts Netanyahu (#1)</h3>
+<p>Israel's Knesset voted 58–50 with 11 abstentions to end Benjamin Netanyahu's tenure after 19 of the past 30 years, installing former military chief Gadi Eisenkot as prime minister. Eisenkot promised to "close the chapter of Oct. 7, of rupture and division" and to "heal the wound" — a mandate built on negation rather than a shared program. Netanyahu, jeered by his own ejected lawmakers, promised a "daily struggle" and predicted the government's fall "a lot sooner than you think."</p>
+</div>
+<div class="cluster">
+<h3>Putin's Kaliningrad Nuclear Signal (#5)</h3>
+<p>At his annual news conference, Putin cited a transcript widely dismissed as fake — a supposed Macron–Starmer call plotting to seize Kaliningrad — to justify deploying assets in the exclave that he said would "prevent anyone from even contemplating plans to annex Kaliningrad." Satellite imagery already shows Moscow expanding a Soviet-era nuclear storage facility there. The fabricated threat supplies the domestic justification for a deployment that has no external cause.</p>
+</div>
+<div class="cluster">
+<h3>Black Sea: 452 Attacks, 40 Dead, No Response (#8)</h3>
+<p>Drone strikes near the territorial waters of three NATO members killed at least 40 civilian seafarers in 452 attacks on commercial ships in 2026, per alliance data. NATO will not fire beyond its own waters for fear of Article 5 escalation, and Turkey's 1936 Montreux Convention bars outside warships from escorting traffic. "In the Black Sea, NATO is just monitoring the situation," said former NATO policy-planning director Fabrice Pothier. "It's obviously not enough."</p>
+</div>
+<div class="cluster">
+<h3>The Day-After Memo (#2)</h3>
+<p>Thirteen days before the Iran war, CENTCOM commander Adm. Brad Cooper emailed the president's senior advisers that they needed "more rigorous planning" for what would follow the strikes. "Otherwise, we risk being left in a position that could be ugly," he wrote, warning of "a new really bad Iran" or "a long-simmering conflict and failed state." The Times reports it is unclear whether the memo reached the president — and that his assessment assumed a "day after" that never fully materialized.</p>
+</div>
+<div class="cluster">
+<h3>Patel's Secret Moscow Trip (#14)</h3>
+<p>FBI Director Kash Patel met Russian officials in Moscow in a visit whose purpose was kept secret, the first by an FBI director since Mueller in 2013. Washington reportedly asked Kyiv to hold fire on Moscow during the stay. Attorney General Blanche defended it as routine law-enforcement coordination on "cybersecurity" and "antiterrorism" — an explanation that does not account for the secrecy.</p>
+</div>
+<div class="cluster">
+<h3>Canada Builds Its Own C.I.A. (#10)</h3>
+<p>Prime Minister Mark Carney announced Canada's first foreign intelligence agency, explicitly because "all our rivals and adversaries have foreign spy agencies. And they use them against us." The move is framed against "a rupture" in Canada's relationship with the United States and pairs with a military spending increase. Full capability is targeted for 2030.</p>
+</div>
+<div class="cluster">
+<h3>Von der Leyen Will Not Seek a Third Term (#9)</h3>
+<p>The European Commission president told a Brussels audience "it is time to move on," setting her exit for 2029 after a decade defined by centralization. She leaves an E.U. facing a far-right surge, a Trump trade war, and an AI race Europe is losing.</p>
+</div>
+<div class="cluster">
+<h3>Colombia's Drones Reach the Cities (#12)</h3>
+<p>Two explosive-laden drones struck populated areas within 12 hours, killing three civilians including a teenager; President De La Espriella said one was aimed at his helicopter. Cheap commercial drones have moved from rural battlefields to urban targets, exposing gaps in air defense.</p>
+</div>
+<div class="cluster">
+<h3>Milei's Hollowed-Out Mint (#11)</h3>
+<p>Argentina's money-printing plant now runs largely idle, printing bills for Nigeria, as a symbol of Milei's dismantling of the old order. Inflation has fallen from triple digits and the budget is balanced, but citizens are "far from enjoying an economic boom" — the political bet is that stability precedes prosperity.</p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The day's domestic stories are all about the gap between a credential and the thing it certifies.</p>
+</div>
+<div class="cluster">
+<h3>"Special Agent President" (#13)</h3>
+<p>At an FBI National Academy graduation, Director Kash Patel certified that Trump "has met all course requirements to graduate with N.A. Session 300" and introduced him as "Special Agent President Donald J. Trump." Trump did not take the course. He held up a badge, joked "I like this job more" than the presidency, asked the 300 graduates "Do I have the same status as these people?", then signed an executive order pressing states toward a "national compact to defeat violent crime" with 30-year mandatory minimums.</p>
+</div>
+<div class="cluster">
+<h3>The 7x Undercount (#16)</h3>
+<p>Brookings estimates that 260,000 children were separated from a parent under the immigration crackdown, 194,000 had a parent deported, and 30,500 were left with no parent in the United States. Federal statistics count roughly 36,000 detained parents of U.S. citizens. D.H.S. responded that "ICE does not separate families" — a denial of mechanism rather than a measurement of outcome.</p>
+</div>
+<div class="cluster">
+<h3>FBI Breach: 100,000 and Climbing (#15)</h3>
+<p>Rep. Jamie Raskin says the September ShinyHunters hack compromised at least 100,000 people, including security-clearance records on federal judges, congressional staff and White House personnel. He accused Patel of undercutting the bureau's cyber workforce and called the damage "potentially catastrophic."</p>
+</div>
+<div class="cluster">
+<h3>AOC Runs for Senate (#18)</h3>
+<p>After eight years in the House, Alexandria Ocasio-Cortez announced a Senate bid for the seat Chuck Schumer will vacate after 2028, forgoing a presidential run. The arc from "if you're a one-term Congress member, so what?" to a long-game institutional player is the story — she has traded insurgency for seniority.</p>
+</div>
+<div class="cluster">
+<h3>Pelosi's Indictment of Her Own Institution (#19)</h3>
+<p>In her farewell, the first female speaker said "the legislative branch has abdicated its constitutional responsibility to be a check on the president" and described the White House as "thuggery." She blamed both parties' institutional failure and noted Democrats take power next month.</p>
+</div>
+<div class="cluster">
+<h3>Louisiana's Football-Saturday Runoffs (#20)</h3>
+<p>Two runoffs in districts Trump won by 30 points will be decided Saturday while 31,000 people attend high school championships at the Superdome. Democrats target their 261st and 262nd seats. "A lot of people are going to travel down there to watch the football game," said talk host Moon Griffon, predicting they won't vote.</p>
+</div>
+<div class="cluster">
+<h3>The Anti-Bailout Resolution (#21)</h3>
+<p>Sen. Adam Schiff and Rep. Ocasio-Cortez introduced a nonbinding resolution declaring Congress will not rescue "failing companies or financial firms connected to artificial intelligence investment." It is a warning shot at an industry whose own leaders have warned of catastrophic risk.</p>
+</div>
+<div class="cluster">
+<h3>State Democrats and the Affordability Test (#22)</h3>
+<p>New Democratic statehouses take power next month promising to cut the cost of living while a divided Washington blocks national action. "It would be nice to have, oh, I don't know, a federal government," said Gov. Mikie Sherrill on AI regulation. Gov. Andy Beshear's framing is the honest one: "We were given an opportunity," not a mandate.</p>
+</div>
+<div class="cluster">
+<h3>Trump Reviews the Pardon Industry (#6)</h3>
+<p>Trump ordered the White House Counsel's Office to identify which clemency seekers paid for help getting their cases to him, and aides are drafting a disclosure form. The industry he legitimized is now the industry he is auditing.</p>
+</div>
+<div class="cluster">
+<h3>A Court Reconsiders Third-Country Deportation (#17)</h3>
+<p>The Supreme Court heard argument on a program it had blessed through three unexplained emergency-docket orders over 18 months; several conservative justices showed "real discomfort." Adam Liptak's point is procedural: moving a question to the merits docket forced the Court to reason.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The Senate will not take up the Connected Vehicle Security Act before March 31, 2027, despite its unanimous House passage. <em>(Rationale: unanimous voice votes on China-hawk bills routinely stall in the Senate, where the bill's own backers concede it is largely symbolic given 100%+ existing tariffs; the Senate calendar for Q1 is consumed by appropriations and judicial confirmations.)</em> <strong>Confidence: 72%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The price of money went up, the price of credit went down, and the first AI project failed on financing rather than demand.</p>
+</div>
+<div class="cluster">
+<h3>The Fed Defies the President (#23)</h3>
+<p>The Fed raised rates a quarter point to 4.00–4.25%, unanimously, after a phone call from Trump to his own appointee Kevin Warsh, emails to the governors and public attacks all failed to dissuade it. Policymakers signaled further hikes into 2027 to fight inflation that has exceeded the 2% target for more than six years. Warsh's challenge is being seen as a credible inflation fighter while preserving a "very good" relationship with the president.</p>
+</div>
+<div class="cluster">
+<h3>Stocks Sink; First AI Financing Crack (#24)</h3>
+<p>The S&amp;P 500 fell nearly 3% with all 11 sectors red, its worst day in three weeks, after a large data-center operator put a West Virginia project on hold over financing. The S&amp;P 500 tech sector is down nearly 20% since October. This is the first public evidence that the marginal AI build no longer clears its cost of capital.</p>
+</div>
+<div class="cluster">
+<h3>Nvidia Cuts Its CEO's Salary to $1 (#25)</h3>
+<p>Nvidia added roughly 7,000 words of risk language to a filing delivered five days late, warning that "additional matters may come to light" and that financial statements could require restatement. It cut Jensen Huang's salary to $1. The sequence — Times report, admitted affairs, resignation, reinstatement after presidential intervention, congressional grilling, late filing — is a governance failure that political protection converted into a disclosure crisis.</p>
+</div>
+<div class="cluster">
+<h3>Easing Capital While Tightening Money (#26)</h3>
+<p>The Fed board voted 4–3 to loosen post-2008 bank capital rules, with all three Democratic-appointed governors dissenting; the F.D.I.C. and O.C.C. concurred. Banks have added more than $1 trillion in capital since the crisis. Loosening the buffer while raising the cost of funding is the 2006 configuration rebuilt with better disclosure, and the dissent is the healthiest signal in the edition.</p>
+</div>
+<div class="cluster">
+<h3>Inflation: Headline Down, Core Up (#4)</h3>
+<p>CPI fell 0.1% on the month and stands at 3.7% year over year, unchanged from September, as gasoline fell 8.6%. Core rose to 2.9% from 2.6%, groceries are up more than 1% in two months, and this is the eighth consecutive month prices have outrun wages. The Dallas Fed finds fuel costs adding meaningfully to underlying inflation — the Middle East war passing through into next year's prices.</p>
+</div>
+<div class="cluster">
+<h3>17 States Hit by an AI-Assisted Attack (#27)</h3>
+<p>Unemployment systems in at least 17 states were breached, with outages in Maryland, New Jersey and Texas persisting into Thursday; the attack is believed to have involved artificial intelligence and the Labor Department inspector general opened a criminal investigation. Fifty state implementations, one adversary, no federal standard.</p>
+</div>
+<div class="cluster">
+<h3>House Bans Chinese Cars (#28)</h3>
+<p>The Connected Vehicle Security Act of 2026 passed by unanimous voice vote, barring Chinese, Russian, Iranian and North Korean vehicles. With 100%+ tariffs already in place and almost no Chinese car imports, the bill is symbolic — and a warning that the U.S. is choosing protection over the cheap EVs its allies are buying.</p>
+</div>
+<div class="cluster">
+<h3>Honda's EV Reckoning (#29)</h3>
+<p>Honda replaced CEO Toshihiro Mibe with 49-year-old engineer Mahito Shikama after an EV bet that produced billions in restructuring charges; Mibe becomes chairman, and analysts warn he may retain control behind the scenes. The 2021 pledge to fully electrify by 2040 is now the cautionary case for industrial policy that arrives before demand.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>Core CPI will print at or above 3.0% year over year in at least one of the January or February 2027 reports. <em>(Rationale: core rose from 2.6% to 2.9% in two months on an energy pass-through the Dallas Fed has already documented, and the Fed's own guidance assumes no rapid reversal; a 0.1pp monthly core drift reaches 3.0% by January on the current trajectory.)</em> <strong>Confidence: 74%</strong> (high confidence)</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>Nvidia will disclose at least one additional material weakness or control deficiency in its next quarterly filing. <em>(Rationale: the company has already conceded that "additional matters may come to light" and that a broader remediation may be required; a firm that says this in writing has almost always found more by the next deadline, and the underlying governance facts are unchanged.)</em> <strong>Confidence: 78%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Two killings and two arguments about who inherits a damaged institution.</p>
+</div>
+<div class="cluster">
+<h3>Liang Jiecai and the Juvenile Justice Question (#33)</h3>
+<p>A 13-year-old charged with second-degree murder in the fatal beating of chef Liang Jiecai, 42, will be adjudicated in Brooklyn family court because New York bars criminal charges in State Supreme Court for children under 13 at the time of the offense. A 15-year-old girl faces attempted assault and menacing; a 17-year-old faces murder charges in Supreme Court. The case has become a national argument about whether the family-court design still fits the conduct it now handles.</p>
+</div>
+<div class="cluster">
+<h3>A Community Without a Consensus (#34)</h3>
+<p>The killing has produced a march across the Brooklyn Bridge, vigils in San Francisco and Chicago, and rallies nationwide — the largest Asian American mobilization since the pandemic. The debate splits along a familiar line, tough-on-crime versus root causes, complicated by a community that spans more than 20 countries and is the only U.S. racial group where the majority is foreign-born. "It is certainly reopening old wounds that never fully healed," said Manjusha Kulkarni.</p>
+</div>
+<div class="cluster">
+<h3>Europe's Chronic Weakness (#35)</h3>
+<p>Liz Alderman argues the continent's protests and far-right surge rest on "chronic economic weakness," not culture. Spain's voters just replaced a pro-European government with a coalition including a far-right party, and 2027 brings a supercycle of national elections. With 450 million people and healthy innovation, the E.U. "ought to be more of an economic power" — and isn't.</p>
+</div>
+<div class="cluster">
+<h3>Bruni and Stephens on AOC (#36)</h3>
+<p>Frank Bruni is "euphoric" about Senator Ocasio-Cortez; Bret Stephens reaches for "emetic." Stephens' substantive argument is that the midterms should be seen "less as an endorsement of progressive policy prescriptions and more as a repudiation of Trumpism" — a diagnostic claim the party's national strategy is currently testing.</p>
+</div>
+<div class="cluster">
+<h3>Weekend Arts (#37)</h3>
+<p>Ominium Circus at BAM, Arthur Jafa at the New Museum, Sandra Hüller in "Rose," a "great Mike Leigh joint" in "Tender Loving Care," and seven more film reviews. The photography triennial "After Dark" and 19 Off Broadway shows round out the December calendar.</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Three thresholds crossed, one of them physical and irreversible.</p>
+</div>
+<div class="cluster">
+<h3>The First 2°C Month (#3)</h3>
+<p>November averaged 2.05°C above the late-19th-century baseline — the first calendar month above 2°C, the level nations pledged a decade ago to prevent. El Niño and a disrupted polar vortex contributed, but Copernicus identifies greenhouse forcing as the primary driver. 2026 will likely rank at least as warm as 2024, the record year. "This exceptionally strong El Niño will come and go," said Carlo Buontempo, "but the underlying, human-induced warming trend will persist."</p>
+</div>
+<div class="cluster">
+<h3>Cardiology Reverses on Alcohol (#7)</h3>
+<p>New prevention guidelines state flatly that drinking does not help the heart and warn that cannabis may harm it, with tailored advice by sex and age. The reversal ends years of "moderate drinking is protective" messaging that genetic studies had already undermined.</p>
+</div>
+<div class="cluster">
+<h3>Measles and the Early-Dose Recommendation (#31)</h3>
+<p>With nearly 7,000 cases this year in almost every state, the American Academy of Pediatrics recommended early M.M.R. doses for more infants ahead of holiday travel. "You look at the map, and it's hard to find a safe destination," said Dr. Andrew Pavia. Most cases are in unvaccinated children.</p>
+</div>
+<div class="cluster">
+<h3>Cannabis's Severe Costs in Adolescents (#32)</h3>
+<p>Boston Children's treated about 1,500 patients ages 12 to 21 this year in its adolescent addiction program, with cases including uncontrollable vomiting and cannabis-induced psychosis. Fewer teens are trying cannabis, but more who use are using daily — and dedicated treatment programs barely exist.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>2026 will be confirmed as the second-warmest year on record, within 0.05°C of 2024. <em>(Rationale: November came in at +2.05°C with two temporary boosters — El Niño and a polar-vortex disruption — that are already fading; the remaining months carry a strong baseline, and Copernicus itself flags the year as likely at least as warm as 2024.)</em> <strong>Confidence: 68%</strong> (moderate confidence)</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Senate will not take up the Chinese-vehicle ban before 3/31/2027</td><td>72%</td><td>Unanimous House voice votes on China bills routinely stall in the Senate; bill is largely symbolic given existing 100%+ tariffs</td></tr>
+<tr><td>2</td><td>Core CPI ≥3.0% YoY in the January or February 2027 report</td><td>74%</td><td>Core rose 2.6%→2.9% in two months on a documented energy pass-through; the Fed assumes no rapid reversal</td></tr>
+<tr><td>3</td><td>Nvidia discloses another material weakness in its next quarterly filing</td><td>78%</td><td>Company already conceded "additional matters may come to light" and possible restatement</td></tr>
+<tr><td>4</td><td>Eisenkot's coalition loses at least one partner before 6/30/2027</td><td>65%</td><td>58–50 vote with 11 abstentions after a month of negotiations; no shared positive program</td></tr>
+<tr><td>5</td><td>2026 confirmed as second-warmest year, within 0.05°C of 2024</td><td>68%</td><td>+2.05°C November driven partly by fading El Niño; Copernicus flags the year as at least as warm as 2024</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>今天的头版讲的其实是一件事：美联储用左手加息，用右手给银行松绑。</strong> 底层逻辑是——这不是货币政策的问题，是主权信用货币的结构性两难。</p>
+<p>利率抬到 4.00%–4.25%，投票一致通过；同一周，资本充足率规则以 4 比 3 放松，三位民主党任命理事反对。表面看是两件事，实际上是同一个动作：货币变贵了，抵押品变薄了。2006 年就是这个组合。这不是政策的失误，这是制度熵增的必然——危机过去十八年，缓冲垫的作用被当成缓冲垫本来不存在。</p>
+<p>关键在于，加息这件事本身已经在给美元环流加阻力。特朗普打电话、发电邮、发帖，都拦不住；这说明什么？说明美联储宁可和政治权力正面碰撞，也要保住"通胀斗士"的credibility。而美国霸权的物质基础正在系统性钙化——工厂在空心化，债务在滚动，现在连货币的价格都要靠"我敢让市场疼"来证明。<strong>金融市场的定价是滞后指标，不是领先指标</strong>：股市跌 3%、科技板块从十月起跌了两成，这不是原因，这是结果。</p>
+<p>数据中心那个西弗吉尼亚项目因为融资问题暂缓，这个信号比对华禁令重要一百倍。AI 叙事的物理天花板不是算力，是 4.25% 的资金成本。谁能在 4.25% 融资一个吉瓦，谁就赢；融不到的，不战而降。</p>
+<p>还有一条被严重低估的新闻：加拿大宣布组建自己的对外情报机构，理由写得明明白白——"所有对手都有对外间谍机构，而它们在对我们使用"。这是美国的邻国在给美国的安全保护伞重新定价。平行体系不只发生在中俄之间，也发生在华盛顿和渥太华之间。<strong>这不是盟友的问题，这是体系的问题。</strong></p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p>各位朋友，今天的纽约时报头版很有意思。你们看啊，一个国家的总统跑到联邦调查局的国家学院毕业典礼上，被自己的局长"授予"了毕业资格——他没上过这门课。他还举着徽章问台下三百个真毕业生："我和他们有同样的地位吗？"</p>
+<p>这个事情其实很简单。证书和本事，哪个重要？美国现在给出的答案是：证书重要。为什么？因为本事已经不够用了。<strong>工业化空心化之后，剩下的只有符号。</strong> 一个连新飞机都造不利索的国家（B-52 服役七十年还在飞），它的总统需要一枚警徽来证明自己"有力量"。这是一种心理补偿。</p>
+<p>再看中东。以色列换了总理，58 比 50，内塔尼亚胡在位十九年，说下就下。艾森豪科特承诺"抚平裂痕"，但他是靠否定前任拼起来的联盟，十一个弃权票。这种政府能撑多久？内塔尼亚胡说"比你们想的快得多"，这句话是实话，不是威胁。<strong>一个为了赶走一个人而组成的政府，除了赶人没有别的议程。</strong></p>
+<p>还有欧洲。普京在年度记者会上拿出一份所谓马克龙和斯塔默的通话记录——西方都认为是假的——然后据此宣布要加强加里宁格勒的军事部署。你们记不记得？当年特朗普撕了奥巴马的伊朗协议，又签了个更糟的。普京现在玩的套路一样：先编一个威胁，再"应对"这个威胁。理由是给国内看的，不是给国外看的。</p>
+<p>黑海那边更说明问题。452 次袭击，40 多个船员死了，北约不敢在自己领海之外开火。为什么不敢？怕升级。可是对手就是算准了这一点——他只要站在你划的线外面，你就没辙。<strong>美国是一个非常认力量的国家，你不让它疼，它就不会让。</strong></p>
+<p>中期选举民主党赢了众议院，AOC 去选参议院。这在美国国内是大事，但在大势面前是小事。东升西降不是一句口号，是战略相持阶段的日常。<strong>中国要做的，还是把自己的事情做好。</strong></p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p>如果你把美联储本周的两个动作看作一个电路，它的核心问题立刻显形：<strong>两个阀门，朝相反方向拧。</strong></p>
+<p>一个阀门是利率——抬到 4.00%–4.25%，并明说一月、三月还要抬。另一个阀门是银行资本充足率——4 比 3 放松。货币贵了，抵押薄了。电路的输入端加压，输出端的保险丝换成了细的。这在工程上叫什么？叫单点故障被主动放大十倍。</p>
+<p>市场比政策制定者更早读到这张电路图。标普跌 3%，十一个板块全绿，科技板块从十月起跌了两成。真正的断路器不是需求，是融资：一家大型数据中心运营商把西弗吉尼亚的项目停了，理由是融资。<strong>这是 AI 资本开支周期的第一个物理熔断点。</strong> 叙事的物理天花板从来不是算力，是资金成本。</p>
+<p>英伟达那份迟交五天、多了近七千字风险披露、并且明说"可能还要重述报表"的文件，是另一个单点故障。一家公司说自己"可能发现更多的重大缺陷"，等于承认它不知道自己的问题有多大。而它的解决方式是把 CEO 年薪砍到一美元——这是符号，不是修复。<strong>符号不改变电路。</strong></p>
+<p>再看那条 17 个州失业救济系统被攻击的消息。这个系统的设计缺陷是娘胎里带的：五十个州，五十套实现，五十套安防，联邦政府有一套战略却没有权限。这不是网络攻击的问题，是联邦制在数字基础设施上的结构性脆弱。攻击者只要找最弱的那一环，不需要打赢五十场。这和 1883 年胡雪岩的阜康钱庄是一个道理——<strong>控制流动性的人，胜过控制货物的人。</strong></p>
+<p>至于十一月单月升温首次突破 2.05 度——这是全人类共同持有的一张空头支票到期了。十年承诺，"本世纪内不越过两度"，在一个月里被物理否决。</p>
+<p>最后一句：<strong>美元环流正在逆转，而每一次靠加息来维持信用的尝试，都在加速这个逆转。</strong> 加拿大建自己的对外情报机构，就是盟友在为美国保护伞重新定价；平行体系不是谈出来的，是从旧体系的裂缝里长出来的。物以稀为贵，乃是天道——信用也一样。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Friday, December 11, 2026 (2026-12-11)</p>
+    <p>Prepared from 37 stories across the December 11, 2026, New York Times print edition, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
