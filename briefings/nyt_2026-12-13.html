@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — December 13, 2026 (Sunday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">A nine-day cease-fire that changes nothing · Netanyahu leaves office as a spoiler · Hamas governs Gaza by extortion · Serbia buries 11 after a blast it cannot explain · Belgium's government dies on €10 billion</p>
+<p class="hero-meta">Sunday, December 13, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-13.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-13.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Every actor in this cluster is trading time for position — and the side with the larger reserve of time is winning without fighting.</p>
+</div>
+<div class="cluster">
+<h3>A nine-day cease-fire that is a demonstration, not a settlement (#9)</h3>
+<p>Putin proposed it, Trump transmitted it, Zelensky accepted it. Three windows — Dec. 24–26, Dec. 31–Jan. 2, and Jan. 6–8 — plus a large prisoner swap and the release of a Russian state-news correspondent held by ICE as "good-will." The pause is real relief and strategically empty. The tell is tonal: Zelensky publicly hopes the truce becomes permanent ("we would really like to avoid having to return to war after this truce"), which is the language of the party that has conceded the initiative. A state that can stop a war for nine days on request has demonstrated the more valuable capability.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>All three cease-fire windows will be substantially observed, but no permanent truce or armistice will be signed before March 31, 2027. <strong>Confidence: 65%</strong> (moderate confidence) — the swap creates a shared deliverable, but the underlying territorial question is untouched and both sides still price a pause as leverage.</p>
+</div>
+<div class="cluster">
+<h3>Netanyahu's last stand is a spoiler campaign, not a comeback (#6)</h3>
+<p>At 77, having held power 16 of the past 17 years, he begins opposition with "we aren't going anywhere" and a pledge to "struggle every moment" against Gadi Eisenkot's coalition — which he calls "based on deceit and political fraud." Commentator Barak Seri is blunter: "Netanyahu knows that the minute this government was sworn in could mark the end of his career." The real threat is not electoral but legal. A planned state inquiry into the failures before October 7 — warnings he was said to have ignored, responsibility he refused to accept — is the one proceeding that can end him. His leverage is now purely negative: he needs Eisenkot's fragile coalition to fail, not his own coalition to succeed.</p>
+</div>
+<div class="cluster">
+<h3>Hamas governs by extortion and calls it sovereignty (#5)</h3>
+<p>About 50 interviews establish the pattern — businessmen shaken down, Palestinian Authority affiliates threatened, UN warehouses and schools used for the group's own purposes. "There are no red lines," says analyst Jaser Abu Mousa. "It does not matter if it's coercion, extortion, bribery or ransom." Hamas has re-established courts, police stations and price controls across the Gaza outside Israeli military control — less than half the territory, but home to most of its people. It agreed last summer to disarm and hand power to a technocratic committee under Trump's Board of Peace, and has not. Netanyahu, meanwhile, will not test the agreement, continuing strikes instead. Each strike attacks Hamas's military remnants and reinforces its administrative necessity — the wrong center of gravity, hit repeatedly.</p>
+</div>
+<div class="cluster">
+<h3>Meloni abandons the model she proved (#10)</h3>
+<p>For four years Italy's prime minister governed from the center — longest-lasting Italian government since World War II, deficit discipline, Ukraine backing, occasional clashes with Trump and Marine Le Pen. Then Spain's right won and Le Pen led French polling. Within weeks Meloni had Le Pen on her conference stage and Santiago Abascal beside her, captioning the photograph "The course is set for a strong and identity-driven Europe." This is the most consequential signal in the paper for European stability: the successful template for far-right normalization is being retired by the person who demonstrated it worked. She is trading secure Atlanticist ground for maneuver on a continental right that may or may not be ascendant.</p>
+</div>
+<div class="cluster">
+<h3>A Serbian explosion with no explanation yet (#7)</h3>
+<p>At least 11 dead, more than 1,600 injured, about 120 hospitalized after multiple blasts at the state-owned Prva Iskra explosives plant in Baric, 15 miles from Belgrade. One firefighter died. Thousands evacuated; drinking water unsafe; three days of mourning. Defense Minister Bratislav Gasic said investigators would consider all causes "including the possibility that this was an act of sabotage," while pointing to no evidence. The injury-to-fatality ratio describes a residential blast wave, not a contained industrial accident — a TNT plant sitting inside a suburb.</p>
+</div>
+<div class="cluster">
+<h3>Belgium's coalition dies on the rounding error (#8)</h3>
+<p>King Philippe accepted Bart De Wever's resignation Saturday after a five-party negotiation over a three-year budget and a €10 billion hole collapsed. Belgium's deficit is 5.2 percent of GDP — third-largest in the EU, well above the 3 percent ceiling. De Wever will run a caretaker government. The last collapse, in 2018, cost nearly two years without a full government. Political scientist Dave Sinardet expects elections: "the divisions were so significant." Fiscal arithmetic is continuous; the political capacity to absorb it is discrete and can hit zero in an afternoon.</p>
+</div>
+<div class="cluster">
+<h3>America fortifies a perimeter it does not garrison (#12)</h3>
+<p>Commerce now requires licenses to export advanced AI chips to Singapore, Malaysia, Thailand and Indonesia, judging them high-risk for diversion to China. The response from the region, via Invest Johor's Natazha Hariss: "Malaysia has always maintained an independent and pragmatic foreign policy" — the polite form of refusal. Mexico, the actual competitor for the manufacturing Washington says it wants to reshore, received no additional tariffs. This is a policy that will be measured in Chinese accelerator output, not in Commerce Department press releases.</p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>American politics has stopped arguing about what should be done and started arguing about who stands at the front of which line.</p>
+</div>
+<div class="cluster">
+<h3>Abortion politics flip direction four years after Dobbs (#1)</h3>
+<p>Abortion was not central to the midterms, yet sweeping Democratic victories have opened opportunities in nearly a dozen states. Wisconsin's governor-elect has promised to codify rights in the state constitution; Arizona, where Democrats won total control of state government for the first time in six decades, has announced plans to repeal restrictions; Georgia's governor-elect has vowed to overturn the six-week ban. Even Mississippi's Senator-elect Scott Colom, who calls himself "personally pro-life," wants a referendum on his state's near-total ban. Alexis McGill Johnson of Planned Parenthood: "The map keeps expanding for us." The opposition concedes the terrain — "the results were not optimal for our movement abolishing abortion," says Students for Life's Kristan Hawkins. Since Dobbs, 12 states have passed protective ballot measures; 20 have banned or restricted abortion.</p>
+</div>
+<div class="cluster">
+<h3>The Democratic Party's generational question, postponed again (#16)</h3>
+<p>House Democrats imposed term limits on committee leaders for the first time in decades — then re-elected 88-year-old Maxine Waters to lead Financial Services. Waters' response is the honest statement of the dilemma: "My career will be over when I die." The party wants turnover because voters demanded it and seniority because only seniority produces the transformational policy voters also demanded. Patience is not synthesis. It is accumulation.</p>
+</div>
+<div class="cluster">
+<h3>Why no woman is running for president (#13)</h3>
+<p>Ocasio-Cortez's decision to run for Senate instead removed the biggest name from the 2028 field and exposed a quiet conviction inside the party — that a woman cannot win the presidency. The only high-profile women still publicly considering it are Kamala Harris and Senator Elissa Slotkin. "I want more women," said New Mexico Gov. Michelle Lujan Grisham. "There's this expectation that the leader of the free world in this country is a man." Yet the loudest doubters are the party's most prominent women: Michelle Obama said America "ain't ready," and Ocasio-Cortez herself said in September, "This country has never elected a female president. Why are we pretending that this is not a factor?" The fear may be self-fulfilling, and it is now the party's central unexamined assumption.</p>
+</div>
+<div class="cluster">
+<h3>The Supreme Court takes the prosecutorial question (#14)</h3>
+<p>The justices will decide whether the administration may install allies as U.S. attorneys across 94 districts without Senate confirmation — a challenge to the 1998 Federal Vacancies Reform Act, which permits an alternative appointee only if that person has already served 90 days in a senior post. Lower courts have rejected the practice. The stakes are named in the filing record: prosecutorial discretion exercised against people the president considers political enemies, including New York's attorney general, Letitia James. Arguments come this spring; a decision by late June or early July. Note what the article does not say — cases are being charged now, and a ruling against the administration in July does not undo what was signed in March.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The Supreme Court will reverse or substantially narrow the lower-court rulings, permitting most of the challenged U.S. attorney appointments to stand. <strong>Confidence: 72%</strong> (high confidence) — <em>(Rationale: this court has consistently expanded executive removal and appointment authority; the statute's 90-day clause gives the administration a mechanical path that competent staff would have pre-satisfied, letting the Court rule narrowly without confronting the practice head-on.)</em></p>
+</div>
+<div class="cluster">
+<h3>One evening, one org chart, one industry (#15)</h3>
+<p>Attached to a must-pass spending measure on a Friday night, Congress severed the U.S. Copyright Office from the Library of Congress and placed it under the executive branch. Congress got the librarian appointment power it had sought since Trump fired Carla D. Hayden; the White House got the register of copyrights, which decides whether AI companies may ingest copyrighted work at scale. There is now no independent authority to adjudicate that question — regulatory risk in training data is a function of election outcomes rather than legal doctrine. Democrats voted for the package by wide margins. The operative text of any institution is its attachment path, not its charter.</p>
+</div>
+<div class="cluster">
+<h3>Mississippi moves second, and faster (#17)</h3>
+<p>The legislature gave final approval to new state House and Senate lines — the second redistricting in two weeks — enabled by an April Supreme Court decision that weakened the Voting Rights Act. Tennessee, Alabama and Louisiana have already redrawn congressional maps. Gov. Tate Reeves summoned lawmakers to Jackson twice since November, calling it necessary before candidate filing. Black turnout in last month's midterms helped elect Democrats including Senator-elect Colom; the response was to redraw the districts before the next cycle could use them. This is the only item on today's front page that will still be determining outcomes in 2032.</p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>In each of these markets, price discovery has been captured by the party that was supposed to discipline it.</p>
+</div>
+<div class="cluster">
+<h3>Thirty-nine percent (#19)</h3>
+<p>PJM Interconnection serves 67 million people in 13 states and D.C., and its wholesale power costs rose 39 percent in the first ten months of 2026. The market design that once produced some of the country's lowest wholesale prices is the same design that induced the demand — data centers built <em>because</em> PJM was cheap — that the interconnection queue cannot now serve. Coal and nuclear have retired faster than gas, solar, wind and batteries have been connected. Households in Maryland and New Jersey are opening bills that reflect the failure of an organization they have never heard of. The Trump administration and governors of both parties are demanding changes. This is not a market failure in the textbook sense; it is a queue failure, and no amount of capital fixes a queue.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>PJM's average wholesale power price will be higher in calendar 2027 than in 2026. <strong>Confidence: 68%</strong> (moderate confidence) — the demand curve from data centers is not reversible on a one-year horizon and interconnection capacity additions are structurally slower than load growth.</p>
+</div>
+<div class="cluster">
+<h3>Buffett's confession (#20)</h3>
+<p>Since 2009, Berkshire Hathaway has not reliably matched S&amp;P 500 index funds once reinvested dividends are counted — a methodological point, not a rounding one, and one Buffett himself has effectively conceded by advising ordinary investors to buy the index and stop trying to beat it. His 19.7 percent annualized return since 1965 remains extraordinary. The final stretch of the career was merely good, at the helm of a conglomerate that does not pay dividends. The greatest active investor of the century spent his last years telling the world that active investing no longer pays, which is both humility and an accurate description of what compounding a dividend does to a price chart.</p>
+</div>
+<div class="cluster">
+<h3>One owner, one price (#21)</h3>
+<p>DoorDash's $17 billion purchase of Instacart, announced in October, would consolidate the "three-app stack" that gig shoppers use to arbitrage algorithmic pricing against itself. National earnings are $13.86 an hour on Instacart and $12.58 on DoorDash, per Gridwise; about a quarter of delivery workers use two or more apps in a given month. Multi-homing is the substitute for a union — a minimal but real labor market, priced in real time. Law professor Veena Dubal's warning is that consolidation removes it. The deal could close by the end of 2027, with separate apps for at least a year after; the labor-market effect therefore lands in 2028 and 2029, after the next presidential election rather than before it.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The DoorDash–Instacart transaction will close before December 31, 2027. <strong>Confidence: 78%</strong> (high confidence) — <em>(Rationale: the parties set a 2027 outer timeline, committed to a one-year post-close operating separation that pre-empts the strongest integration objections, and no state attorney general has signaled a blocking action.)</em></p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>In three countries, the same experiment: what happens when a minority's formal power and a majority's suspicion rise at the same time.</p>
+</div>
+<div class="cluster">
+<h3>Simultaneous triumph and siege (#3)</h3>
+<p>A gunman opened fire on a Friday prayer service outside a Milwaukee mosque, capping a year in which mosques burned in Alabama and South Texas, Islamic centers in North Carolina closed over emailed bomb threats, and a mosque serving Cincinnati's Uzbek community paused construction after a hostile public meeting. In the same year: the first Muslim senator (Abdul El-Sayed of Michigan) takes office in January, and the incoming Congress contains a record eight Muslim members — enough to form the first Muslim Caucus, announced by Representative André Carson. Sixty-plus House Republicans joined a "Sharia-Free America Caucus." Pew finds more than half of U.S. adults say Islam encourages violence more than other religions do — double the share who said so six months after September 11. "It feels like the community has reached some really important places," says Harun Moghul. "And then the last few months have been particularly bad." Representation and suspicion are not inversely related. They are rising together, which falsifies the assimilation model outright.</p>
+</div>
+<div class="cluster">
+<h3>The architecture of Epstein's second system (#2)</h3>
+<p>A Times investigation reconstructs how, after his 2008 release, Jeffrey Epstein built a new apparatus of predation and influence peddling — connecting dozens of friends to his victims through philanthropy, finance and social access. The reporting's value is structural: it treats elite social networks as recruitment infrastructure rather than as a list of names. What made the network durable was not secrecy but respectability.</p>
+</div>
+<div class="cluster">
+<h3>Concord's ledger (#4)</h3>
+<p>A town of 18,000 that is 80 percent white, voted 80 percent for Harris, and banned single-use plastic water bottles before almost anyone else now proposes to count its residents' offensive remarks — including speech that breaks no law — and publish the totals. The site where the Revolution was planned is now the site of a debate about whether a government can measure a harm without censoring it. Design committee chair Paul Boehm says the system balances recourse for targets, protection of "even offensive speech," and community transparency. Critics call it a "snitch line," which is not a refutation but an accurate description of what any counting system becomes at the margin. Missing from the design as reported: who classifies a submission as bias, whether the accused is named, and what happens when reports arrive in bad faith. A published total will measure reporting behavior, not harm.</p>
+</div>
+<div class="cluster">
+<h3>Australia's duck-or-rabbit year (#11)</h3>
+<p>One year after the Bondi Beach attack killed 15 people, a Melbourne Year 7 class is shown an optical illusion. "Just because we see things differently doesn't mean anyone's necessarily wrong or right." The lesson is the national response in miniature: a royal commission on "social cohesion," editorials, speeches, and a curriculum exercise in perspective-taking. The attack was carried out by two people investigators indicated may have been motivated by Islamic State ideology, with evidence due at a coming trial. Fifteen dead, and the state's hardest available instrument turns out to be teaching thirteen-year-olds that perspective is not error. That is either the most sophisticated civic repair in the democratic world or an admission that nothing harder is available.</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The tradeoff is real, the chemistry is proprietary, and the public comment period is the only place it will be argued in the open.</p>
+</div>
+<div class="cluster">
+<h3>Thirty million gallons a day into the Pecos (#18)</h3>
+<p>Texas regulators quietly issued draft permits allowing three companies to treat and release more than 30 million gallons daily of fracking wastewater into the Pecos River watershed, which feeds the Rio Grande. The water is several times saltier than seawater and carries heavy metals, chemicals and radioactive material. The industry's case is drought relief and disposal capacity; opponents' case is that some of the chemicals are proprietary, so the long-term effects of release are unknowable by construction. "This is a pivotal moment for the Pecos River, and we have concerns that most people along the river don't fully understand what's at stake," said Christy Muse of Friends of the Pecos River, who allows the water could help "if done right." The information asymmetry is the finding: a discharge permit whose safety cannot be independently assessed because the contents are trade secrets.</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>All three Ukraine cease-fire windows substantially observed; no permanent truce before March 31, 2027</td><td>65%</td><td>Swap creates a shared deliverable; territorial question untouched; both sides price a pause as leverage</td></tr>
+<tr><td>2</td><td>Supreme Court reverses or narrows lower-court rulings, allowing most challenged U.S. attorney appointments</td><td>72%</td><td>Court's pattern favors executive appointment power; 90-day statutory path likely pre-satisfied</td></tr>
+<tr><td>3</td><td>PJM average wholesale power price higher in 2027 than 2026</td><td>68%</td><td>Data-center demand irreversible on a one-year horizon; interconnection slower than load growth</td></tr>
+<tr><td>4</td><td>DoorDash–Instacart closes before December 31, 2027</td><td>78%</td><td>Stated 2027 timeline; pre-emptive one-year app separation; no blocking AG action signaled</td></tr>
+<tr><td>5</td><td>Netanyahu will not hold the office of prime minister at any point before December 31, 2027</td><td>62%</td><td>Eisenkot's coalition is fragile, but the Oct. 7 inquiry creates legal exposure that constrains a return to office</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p>今天这份头版，表面上讲的是七八件互不相干的事，但底层逻辑只有一个：美国那个曾经负责"分散风险"的中介层，已经不分散风险了，它在自己收租。</p>
+<p>先说最要紧的那件——版权局从国会图书馆被切出来，塞进一份周五晚上的临时拨款法案，一夜之间划归白宫。这不是X的问题，这是Y的问题。表面看是图书馆人事权的党争；底层逻辑是，当人工智能要吃下人类全部的知识存量时，谁掌握版权的登记权，谁就掌握下一轮技术租金的分配权。民主党拿到了图书馆馆长的任命权，共和党拿到了版权局，两边都向自己的选民报了功。制度熵增就是这样发生的——不是一次政变，而是一份必须通过的拨款法案里的一个附条。</p>
+<p>第二件，PJM电网批发电价十个月涨了39%，服务13个州、6700万人口。这是物理天花板。数据中心是因为电价便宜才建过去的，建过去之后把余量吃光，而并网排队要五到十年，需求曲线只有一到三年。任何市场设计都修不好这个时间错配。美国霸权的物质基础正在系统性钙化，电网就是最直观的那块钙化斑。</p>
+<p>第三件，比利时政府因为一百亿欧元的算术垮台，赤字5.2%，欧盟第三高。欧元区没有财政联盟，只有货币联盟，这是结构性两难：统一货币、分散财政，一遇到冲击就必然在某个小国身上断裂。法国还在后面排队。</p>
+<p>乌克兰那九天停火呢？能停九天，就能停九十天，也能随时再打。主动权在谁手里，看谁在说"希望停火能永久"。这不是和平，这是定价。</p>
+<p>一句话总结：当霸主连自己的电网和版权都管不住的时候，它剩下的唯一资产就是印钞权和叙事权——而这两样，边际回报率都在归零。</p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p>各位朋友，今天纽约时报的头版很有意思。你们看啊，七八条新闻摆在一起，我一看就笑了——全是同一个病的不同症状：一个帝国，工厂不冒烟了，电网撑不住了，盟友开始各打各的算盘了。</p>
+<p>先说最实在的。PJM电网，美国最大的电网，十个月电价涨39%。为什么？数据中心要用那么多电，老电厂（煤电、核电）一个接一个关，新的气电、光伏、风电想并网，排队排五到十年。这个事情其实很简单：<strong>美国的核心问题是工业化空心化</strong>。它连电线杆子和变压器都造不快了，还谈什么人工智能霸权？金灿荣说句实话，AI的尽头是电力，电力的尽头是制造业，制造业的尽头是车间里的工人和工程师——这三样，美国现在都缺。</p>
+<p>再看塞尔维亚那个炸药厂爆炸，11死1600多人伤，国防部长说"不排除蓄意破坏"。你们记不记得？这就是工业能力还在、但管理能力跟不上的国家会遇到的事。工厂是祖上留下的，秩序要靠今天的制度来维持。</p>
+<p>真正关键的是那九天停火。为什么是九天？因为能停九天，是普京给特朗普面子；能停九十天，才是战略。现在这个阶段，就是金灿荣讲的<strong>战略相持</strong>——美攻我守的阶段过去了，互有攻守。特朗普打个电话，战争暂停三天，说明美国的角色已经从"世界警察"变成"世界的调停接线员"了。</p>
+<p>那海那边呢？美国要在芯片上卡东南亚——新加坡、马来西亚、泰国、印尼都要许可证，墨西哥反倒不加关税。这就叫"欺软怕硬"。马来西亚人回答得很客气：我们历来独立务实。翻译过来就是：你说你的，我做我的。</p>
+<p>最后说一句，我关心的是：一个国家连自家版权局都能在周五晚上塞进拨款法案里换个东家——这不叫改革，这叫手忙脚乱。一个饭店老板，菜还没炒好就先掀桌子。</p>
+<p>东升西降，不是口号，是每天头版上的细节。</p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p>如果你把今天的纽约时报头版看作一个系统，它的核心问题不是哪一条新闻，而是同一个失效模式在四个节点上同时报警：<strong>单点故障</strong>。</p>
+<p>第一个节点是版权局。周五晚上，一份必须通过的拨款法案里藏了一个附条，把美国版权局从国会图书馆切出来，划归白宫。请注意这个动作的性质：它没有经过听证，没有独立表决，没有公开辩论。从工程角度看，这是把知识产权登记系统的"阀门"从立法分支的冗余回路，接到了行政分支的单一路径上。<strong>一旦这个阀门只有一个开关，它的定价权就不再由法律条文决定，而由选举周期决定。</strong>1860年代上海滩的教训很清楚：谁控制清算，谁控制经济。今天的清算对象不是白银，是训练语料。</p>
+<p>第二个节点是PJM电网。6700万人口的供电系统，十个月批发电价涨39%。这是典型的系统设计缺陷：低电价吸引了数据中心（需求端加负载），老电厂退役（供给端减容量），而并网排队五到十年，是系统的响应延迟远远大于扰动周期。<strong>所有这类系统，最终都死在延迟上，不是死在容量上。</strong>这就是我说的单点故障——一条并网队列，卡住了整个国家的电力增量。</p>
+<p>第三个节点是那条"三应用栈"。Instacart时薪13.86美元，DoorDash 12.58美元。外卖骑手能在三个App之间切换，本质上是在用三个独立的报价系统做<strong>价格发现</strong>——这是他们唯一的价格发现机制，相当于散户能同时看到三个交易所的盘口。DoorDash花170亿美元买下Instacart，买的不是配送网络，是把这个价格发现机制收归一个算法。<strong>货币发行是人类社会最重要的权力之一，定价权是它的近亲。</strong></p>
+<p>第四个节点在东欧。九天的停火窗口，加上一次大规模换俘。从系统角度看，能随时开、随时关的停火，不是和平机制，是一个可控泄压阀——阀门在谁手上，谁就掌握了节奏。</p>
+<p>一句话：这四个节点看起来无关，其实同构——<strong>原本用来分散风险的中介层，一个个变成了风险的汇聚点。</strong>美元环流正在逆转，不是因为别人要逆它，是因为这台机器的每一个阀门都在往同一个方向拧紧。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Sunday, December 13, 2026 (2026-12-13)</p>
+    <p>Prepared from 21 stories across the December 13, 2026, New York Times print edition, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
