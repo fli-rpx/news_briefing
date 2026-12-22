@@ -1288,5 +1288,11 @@
     "type": "nyt",
     "title": "NYT Briefing - December 22, 2026",
     "url": "briefings/nyt_2026-12-22.html"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "wsj",
+    "title": "WSJ Briefing - December 22, 2026",
+    "url": "briefings/wsj_briefing_2026-12-22.html"
   }
 ]
