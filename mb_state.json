@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "phases": {
     "observer_sync": {
       "status": "done",
@@ -21,8 +21,8 @@
     "max_retries": 2
   },
   "notes": {
-    "observer_source": "wsj (jin 715 / song 680 / zhai 748 chars html)",
-    "observers_commit": "0016860",
+    "observer_source": "wsj (jin 773 / song 618 / zhai 636 chars html)",
+    "observers_commit": "c97a08a",
     "publish_script": "scripts/mb_publish.py — see run output for CDN status",
     "helpers": "scripts/mb_seed_state.py (seed) + scripts/mb_phase.py <phase> <status> [error] (update)"
   }
