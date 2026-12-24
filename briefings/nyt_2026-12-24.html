@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — December 24, 2026 (Thursday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">Russia pummels Ukraine ahead of truce · Iran oil revenue at $300 million · Beirut at standstill as roads blocked · Taliban clarify missing American's fate · Eisenkot strikes new tone with Trump</p>
+<p class="hero-meta">Thursday, December 24, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-24.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-24.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Every position in this cluster was chosen in the last available hours before a deadline — a truce, an inauguration's anniversary, a new Congress.</p>
+</div>
+<div class="cluster">
+<h3>Ahead of Holiday Truce, Russia Pummels Ukraine With Missiles (#9)</h3>
+<p>Russia launched 36 ballistic missiles and more than 240 attack drones in at least six waves, killing at least 13 people and blacking out much of Kyiv. The barrage hit a building housing the International Committee of the Red Cross delegation and another housing Canadian diplomats. It began late Tuesday and ran into Wednesday afternoon — one day before a Christmas truce negotiated by the Trump administration takes effect.</p>
+</div>
+<div class="cluster">
+<h3>Russian Intelligence Troops Creep Toward Zaporizhzhia (#8)</h3>
+<p>Ukrainian commanders say Russian military intelligence units have appeared roughly 15 miles south of a city of 700,000. Ukrainian special forces killed a dozen Russians and captured four in firefights around forward observation posts this month. In the city itself, workers draped the central square's Christmas tree in drone netting, and all three Dnipro bridges are too damaged for regular use.</p>
+</div>
+<div class="cluster">
+<h3>How the U.S. Blockade Has Crushed Iran's Oil Exports (#6)</h3>
+<p>Iran sold an estimated 1.7 million barrels a day in 2025 and effectively none now. Pre-war revenue of roughly $4 billion a month has fallen to at most $300 million a month, mostly petroleum products on small ships or trucked into Iraq, Afghanistan and Pakistan. The blockade is the water's edge of a policy, not its end.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>Iran's oil revenue will stay below $500 million a month through the first quarter. <em>(Rationale: the blockade has held crude at roughly zero since May; Kpler estimates the residual at no more than $300 million a month, and no new route has been reported.)</em> <strong>Confidence: 80%</strong> (high confidence)</p>
+</div>
+<div class="cluster">
+<h3>U.S. Chips Powered Iranian Drones That Attacked American Forces (#20)</h3>
+<p>Nvidia Jetson Orin and Jetson Thor modules — chips the United States has banned from Iran since 1995 — were found inside intercepted Iranian drones this year. Officials traced them to middlemen moving parts through Southeast Asia and China; AMD components reached Russia and China by similar routes. The export-control regime polices a border, and the goods travel a route.</p>
+</div>
+<div class="cluster">
+<h3>Beirut Near Standstill as Hezbollah Supporters Block Dozens of Roads (#7)</h3>
+<p>In the third week of a standoff over the government's move to disarm Hezbollah, supporters blocked dozens of roads, shut the airport road and set olive and palm trees aflame. Security forces reopened most of the city by afternoon. The immediate flashpoint is a legal case over a cache of explosives.</p>
+</div>
+<div class="cluster">
+<h3>Eisenkot Strikes a New Tone to Reset Israel's Relationship With the U.S. (#12) and Netanyahu Pushes to Topple the Government (#5)</h3>
+<p>Israel's new prime minister met Trump at Mar-a-Lago twelve days after being sworn in, hoping, as one former Israeli official put it, to convince Trump that his government would offer a "no-nonsense partnership without drama and surprises." Hours earlier, Benjamin Netanyahu told Fox News he hoped the two leaders would "make a decision... to act forcefully against Iran." Netanyahu has mobilised right-wing protests and argues the coalition is illegitimate because it won with Arab-led party support.</p>
+</div>
+<div class="cluster">
+<h3>After Denials, Taliban Provide Clarity on Missing American's Fate (#10)</h3>
+<p>Taliban officials turned over genetic material matching Mahmood Shah Habibi, who disappeared in Kabul in 2022. The State Department confirmed his death Wednesday. His family said it is confident the White House will press for the transfer of his remains; the Taliban still holds two other Americans.</p>
+</div>
+<div class="cluster">
+<h3>U.K. Calls for Jimmy Lai's Release (#11)</h3>
+<p>Britain renewed its call for the release of the 79-year-old publisher, serving a 20-year sentence under Hong Kong's national security law. Reports this week that he had been hospitalised could not be confirmed; a heavy police presence was visible outside the hospital named in the reports.</p>
+</div>
+<div class="cluster">
+<h3>Trump Administration Pressures Europe on Migration (#13)</h3>
+<p>A U.S. embassy questionnaire asked the European Union to explain what it is doing on migration — and who might be getting in the way. It echoes a similar survey sent to NATO allies in August about their "alignment" on defence.</p>
+</div>
+<div class="cluster">
+<h3>Colombia's New Government Has Halted Funding for a Peace Monument (#14)</h3>
+<p>Doris Salcedo's "Fragmentos," whose floor is made from nearly 9,000 melted FARC rifles, has lost scheduled government funding under a new right-wing president who has declared a "cultural battle" against what he calls "wokismo."</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>Russian strikes on Ukrainian cities will resume within two weeks of the truce's start — the ceasefire will function as a pause, not a settlement. <strong>Confidence: 70%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The governing majority is spending its last days by derecognising its own priorities — and the courts are being asked to hold the line until January.</p>
+</div>
+<div class="cluster">
+<h3>Trump Signs Sweeping Bill That Protects Farmers and Delays Food Aid Cuts (#2)</h3>
+<p>The first farm bill since 2018 delays some of last year's SNAP cuts for two years — the price of passage in a chamber about to change hands. Trump also signed an executive order requiring states to repay benefits that were improperly disbursed. He thanked Hakeem Jeffries, the incoming House speaker, for a "very bipartisan" victory.</p>
+</div>
+<div class="cluster">
+<h3>Judge Pauses Effort to Deport Thousands of Somali Refugees Until Jan. 8 (#16)</h3>
+<p>Judge Myong J. Joun's order bars the administration from stripping refugee status from at least 4,400 people who entered legally, and from starting deportations before the court can hear the case. Secretary of State Marco Rubio's Friday order described the group as "not integrated into American society." About 260,000 people of Somali descent live in the United States.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Hunt for Noncitizen Voters Slows After Election (#4)</h3>
+<p>The Justice Department charged nearly 200 noncitizens with voting-fraud offenses in the nine weeks before the midterms and 12 since Nov. 3. None of the dozen is accused of voting in this year's general election. A DOJ spokeswoman said the administration "prioritized" the cases before the election.</p>
+</div>
+<div class="cluster">
+<h3>The Senate Confirmed a Slew of Trump Nominees. They May Be His Last (#15)</h3>
+<p>Senate Republicans confirmed scores of executive and judicial nominees in the majority's final hours. Schumer, the incoming majority leader, said flatly that "MAGA, right-wing, unacceptable nominees" will not get hearings. Brian Schatz noted the limits of that posture: "If they want to replace Pete Hegseth, that's an interesting conversation."</p>
+</div>
+<div class="cluster">
+<h3>On Capitol Hill, an Audacious G.O.P. Trifecta Limps to the Finish (#17)</h3>
+<p>The Senate left before dawn Sunday without a deal on the annual defence bill — the first such failure in more than six decades. The House's last act was to defeat a wildfire relief tax bill, with roughly a quarter of members already absent.</p>
+</div>
+<div class="cluster">
+<h3>Inside a Local Prosecutor's Push to Charge a Federal Agent With Murder (#18)</h3>
+<p>Hennepin County Attorney Mary Moriarty charged three immigration agents for on-duty conduct in the Twin Cities this year; last week she charged Border Patrol agent Jesus Ochoa with murder in the death of Alex Pretti. Local police chiefs told her their officers had no authority to arrest federal agents.</p>
+</div>
+<div class="cluster">
+<h3>Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel (#19)</h3>
+<p>Security video shows Lewandowski holding up a Department of Homeland Security badge and credentials for more than 20 seconds at a Washington hotel desk in September, six months after he left the department. He was seeking access to a room where former secretary Kristi Noem was staying; the department is examining how he got the badge.</p>
+</div>
+<div class="cluster">
+<h3>Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption (#21)</h3>
+<p>A jury found Thao guilty on all six counts, including bribery and fraud, after 12 days of deliberation. She faces up to 95 years in prison; her lawyer said she is weighing an appeal.</p>
+</div>
+<div class="cluster">
+<h3>An Error Reversed an Election in Ohio (#22) and Judge Overturns Georgia House Race (#23)</h3>
+<p>Lucas County found 2,567 uncounted early ballots ahead of a recount, erasing a 40-vote Republican lead; the GOP candidate conceded. In Georgia, a state judge disqualified a 24-year-old Democrat who had voted in both Georgia and Nevada, narrowing an already thin Democratic majority.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The Jan. 8 Somali deportation deadline will be extended by the court rather than allowed to lapse into removals. <strong>Confidence: 75%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The numbers that decide the year's last days are residuals — what is left after a policy has done its announced work.</p>
+</div>
+<div class="cluster">
+<h3>Price Increases Kept Pressure on U.S. Consumers in November (#30)</h3>
+<p>The Personal Consumption Expenditures index rose 3.8 percent from a year earlier, with core prices up 3.4 percent. The Fed has missed its 2 percent target for nearly six years, has raised rates half a point this year to 4 to 4.25 percent, and officials are signalling more, perhaps in January. Energy prices fell and inflation still did not.</p>
+</div>
+<div class="cluster">
+<h3>SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use (#29)</h3>
+<p>SpaceX set Starlink's speed for Ukraine to 80 miles per hour — the country's highest road speed limit, and slower than a drone flies. It says the Air Force contract never covered drone warfare and that it discovered the misuse only after imposing the cap. Ukraine's embassy says the limits "came as a surprise," and that it understood the contract to cover "low-speed aerial platforms."</p>
+</div>
+<div class="cluster">
+<h3>Emirati Royal Pulls Investment in Trump Family Crypto Firm (#28)</h3>
+<p>A $500 million investment deal signed days before the January 2025 inauguration gave a firm led by Sheikh Tahnoon, the U.A.E. national security adviser, a 49 percent stake in World Liberty Financial. That stake has now been divested "at the encouragement of the U.A.E. government." The value goes to a trust directed by former Democratic senator Tom Harkin, with proceeds to a learning-disabilities college, an aging institute, a policy institute and a battleship museum.</p>
+</div>
+<div class="cluster">
+<h3>We Asked 50 C.E.O.s How They Use A.I. (#31)</h3>
+<p>The answers moved from summarising email to personalised agents: Circle's Jeremy Allaire trained a model to write like him and gave it to 1,000 employees; Robinhood's Vlad Tenev estimated a quarter to half of its code is machine-generated.</p>
+</div>
+<div class="cluster">
+<h3>Who Decides What A.I. Music Is? (#38)</h3>
+<p>Boy George used A.I. to restore his 23-year-old voice on a rerecording of "Karma Chameleon," and says the result "could have been another take from that session." Labels, artists and platforms cannot agree on whether that song is A.I.-made, and streaming services report being flooded with millions of low-quality tracks.</p>
+</div>
+<div class="cluster">
+<h3>Season's Greetings (With an Assist From A.I.?) (#40)</h3>
+<p>Holiday cards this year were co-written with chatbots and generated by Suno, including one family's Billy Joel-style recap song. One relative asked whether the husband was singing.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The Fed will raise rates at its January meeting. <strong>Confidence: 65%</strong> (moderate confidence)</p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>This is an edition about who gets to narrate a death, and what the narration costs.</p>
+</div>
+<div class="cluster">
+<h3>Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96 (#3)</h3>
+<p>Eastwood died Tuesday at his home in Carmel. He directed some 40 films and starred in many of them, moving from television cowboy to Oscar-winning director of "Unforgiven." A.O. Scott wrote in 2008 that Eastwood "enabled more first-rate, laurel-worthy acting than just about any other American filmmaker."</p>
+</div>
+<div class="cluster">
+<h3>How Clint Eastwood Navigated Hollywood as a Conservative (#37)</h3>
+<p>The separate appraisal asks how a star who endorsed Republicans kept a myth intact across five decades, and finds that the answer was mostly silence.</p>
+</div>
+<div class="cluster">
+<h3>This Is the Part of Liang Jiecai's Story I Can't Stop Thinking About (#32)</h3>
+<p>Claudine Ko's column barely discusses the killing. It is about language: Liang's cousin Jimmy Wu, an Army veteran, became the family's voice because he is fluent — Liang "studied the language from TikTok tutorials but hadn't figured it out before he was killed." Ko's own father arrived with a civil engineering degree and no English.</p>
+</div>
+<div class="cluster">
+<h3>After Subway Killing, N.Y. Congresswoman Outlines a Federal Agenda (#27)</h3>
+<p>Representative Grace Meng, New York's only Asian American member of Congress, proposed a "Get Home Safe" agenda: federal money for violence-prevention programmes, subway emergency call boxes, lighting and staff. Liang died nine days after the Nov. 25 beating; three teenagers have been charged, the youngest 12 at the time.</p>
+</div>
+<div class="cluster">
+<h3>Fourth Clubgoer Is Found Dead in Brooklyn Creek (#26)</h3>
+<p>Keith Nakanishi, 35, left Pacha New York around 3:30 a.m. Saturday and was recovered from Newtown Creek on Tuesday. He is the fourth patron of a club near the creek to die since 2023. Prosecutors have found no foul play in any of the four deaths.</p>
+</div>
+<div class="cluster">
+<h3>'Education Is Better Than Eating' (#33)</h3>
+<p>Nicholas Kristof reports from a South Sudan refugee camp on Maimuna Adam, 17, who ranked near the top of her class, was told her father could not afford school fees, and tried to hang herself. "I pleaded with my father to let me go to school," she said.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Move to Buy Red Cross Headquarters (#34)</h3>
+<p>Letters object to a $25 million bid for a property assessed at more than $100 million, and argue the library foundation's purchase of the national headquarters is a fait accompli announced as a proposal.</p>
+</div>
+<div class="cluster">
+<h3>While Trump's Audience Cringes, He Preens (#35), The Russo Brothers Talk 'Avengers: Doomsday' (#36) and Putting You Right Inside the World of 'The Nutcracker' (#39)</h3>
+<p>Frank Bruni on a president performing for a base that is tired of the act; the Russo brothers on bringing Robert Downey Jr. back; and a look inside two companies staging "The Nutcracker."</p>
+</div>
+<div class="cluster">
+<h3>Have Yourself a Mall-y Christmas (#41)</h3>
+<p>Steven Kurutz and Lauren Lancaster report on the mall's return as a holiday destination.</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Two systems — a mountain range and a hospital — where the warning was recorded, repeated, and not acted on.</p>
+</div>
+<div class="cluster">
+<h3>How Pride and Politics Contributed to Nepal's Flood Catastrophe (#1)</h3>
+<p>A Times investigation found Nepal's new government rebuffed foreign search-and-rescue for at least three days — more than a week in some cases — after August flash floods that killed thousands. China had declined for more than a decade to share the glacier data that could have forecast them. Nepali governments had disregarded repeated warnings from local scientists. "Not accepting foreign aid," said one former minister, "was criminal negligence."</p>
+</div>
+<div class="cluster">
+<h3>Hochul Calls for Criminal Investigation Into Troubled Queens Hospital (#25)</h3>
+<p>St. John's Episcopal in Far Rockaway was cited for "immediate jeopardy" twice this year. The April citation followed an obstetrician's discharge of a woman in labour who then gave birth in an Uber; the November one followed his prescribing a barbiturate to 46 pregnant patients, some of them adolescents and some non-English speakers. Gov. Hochul has referred the matter to the attorney general.</p>
+</div>
+<div class="cluster">
+<h3>U.S. Chips Powered Iranian Drones That Attacked American Forces (#20)</h3>
+<p>The same proliferation problem, seen from the laboratory: U.S.-made modules found in drones fired at American troops, and an export-control system that has never had an answer for the middleman.</p>
+</div>
+<div class="cluster">
+<h3>At 84, He Still Lives in 'the Christmas Tree House.' Napa May Destroy It (#24)</h3>
+<p>Charlie Rossi has lived his whole life in the 1939 house his grandfather gave his parents, and spends two weeks each December hanging 5,000 lights and hundreds of ornaments. The city may demolish it.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The St. John's physician will have clinical privileges suspended before the attorney general's investigation concludes. <strong>Confidence: 60%</strong> (moderate confidence)</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Russian strikes on Ukrainian cities resume within two weeks of the truce</td><td>70%</td><td>The truce has no enforcement mechanism; Russia used the last pre-truce day for 36 ballistic missiles and 240+ drones</td></tr>
+<tr><td>2</td><td>The Jan. 8 Somali deportation pause is extended by the court</td><td>75%</td><td>The court explicitly asked for time for "briefing and deliberation"; a coalition of nonprofits has already sued</td></tr>
+<tr><td>3</td><td>The Fed raises rates at its January meeting</td><td>65%</td><td>Officials have signalled further increases; core PCE at 3.4% with the target missed for six years</td></tr>
+<tr><td>4</td><td>The St. John's physician loses clinical privileges before the AG inquiry ends</td><td>60%</td><td>Two immediate-jeopardy citations and 46 affected patients, but no action announced yet</td></tr>
+<tr><td>5</td><td>Iran's oil revenue stays under $500 million a month through the first quarter</td><td>80%</td><td>Blockade has held crude at roughly zero since May; the residual is estimated at $300M/month by Kpler, with no new route reported</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>一、今天的新闻，几乎全是关于"离开"</strong></p>
+<p>参议院在多数席位的最后几个小时突击确认了一批法官和部长，舒默已经明说下一批不给听证。众议院最后一天的表决，四分之一的人已经回家。特朗普签了农场法案，感谢了下个月就要当议长的杰弗里斯。司法部对非公民投票的起诉，中期选举前九周将近 200 起，11 月 3 日之后只有 12 起。</p>
+<p>这些不是政策，这是结算。主权信用的本质，是别人愿不愿意持有你的承诺。当承诺的期限只剩三周，理性的对手方就会开始换仓。</p>
+<p><strong>二、阿联酋那 49%，是今天最诚实的一笔账</strong></p>
+<p>2025 年 1 月，就职前几天，5 亿美元换 World Liberty Financial 的 49% 股权。现在，"在阿联酋政府的鼓励下"退出，股权价值转入由前民主党参议员哈金主持的信托，收益捐给一所给学习障碍者的学院、一家老龄化研究所、德雷克大学的政策研究所、一艘战列舰博物馆。</p>
+<p>这不是认错，也不是行贿，这是提前对冲下一届国会审计折价的教科书操作。我讲民本主义政治经济学时反复说：资本不站队，资本只折现。它今天做的，就是把"特朗普 adjacency"这个资产，换成"跨党派可接受"这个资产。</p>
+<p><strong>三、封锁的账：4000 亿到 3 亿</strong></p>
+<p>伊朗的原油出口从每日 170 万桶掉到几乎为零，月收入从约 40 亿美元掉到最多 3 亿美元，靠小船和卡车卖给伊拉克、阿富汗、巴基斯坦。这是制裁的边际曲线：能砍掉九成三，砍不掉最后 7.5%。而那 7.5% 就是下一场战争的经费。</p>
+<p><strong>结论</strong></p>
+<p>PCE 3.8%，核心 3.4%，美联储 4 到 4.25%，六年没见到 2%。一个把制裁当货币政策用、把盟友当客户用的体系，最后收到的是同一张账单：别人的承诺要打折，自己的承诺也在打折。</p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>一、先看一个细节</strong></p>
+<p>各位朋友，你们看啊，参议院星期天早上天大亮之前才散会，国防授权法案没谈成。六十年，第一次。众议院最后一天表决山火救援减税案，四分之一的议员已经走了。</p>
+<p>为什么？因为 1 月 3 日就要换主人了。这个事情其实很简单——一个公司要换董事长了，最后三天没人开会，谁都在收拾东西走人。</p>
+<p><strong>二、特朗普"欺软硬"，但这次是软的</strong></p>
+<p>他签了农业法案，感谢了下个月就要当议长的杰弗里斯，说"这是一个非常两党的胜利"。坦白讲，这是美国政治里最不情愿的一句好话。他对强的国家让步，对弱的国家加码，这符合他的性格——欺软硬。</p>
+<p><strong>三、盟友也在算账</strong></p>
+<p>阿联酋的塔赫农，5 亿美元买特朗普家族的加密公司 49%，现在退了，还专门说"在阿联酋政府的鼓励下"。以色列那边更有意思：刚刚上台 12 天的艾森科特去海湖庄园见特朗普，前一天内塔尼亚胡上福克斯新闻，说希望他们"做出决定，对伊朗采取强硬行动"。</p>
+<p>这就是百年大变局的典型一幕：美国的政治周期开始变成全世界都要对冲的变量。</p>
+<p><strong>四、技术封不住</strong></p>
+<p>我们知道美国 1995 年就禁止向伊朗卖芯片。但今年被打下来的伊朗无人机里，是英伟达的 Jetson Orin、Jetson Thor，从东南亚和中国转过去的。封锁是一条线，货走的是路。</p>
+<p><strong>结论</strong></p>
+<p>美国最大的问题不是没有力量，是工业化空心化之后，连"控制自己的技术往哪走"都做不到了。这个事情其实很简单：工厂不在你手上，管子就堵不严。东升西降，不是口号，是产能。</p>
+<p>我们赢了。</p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p><strong>一、把今天的头条当成一个系统来看</strong></p>
+<p>如果你把美国这套制裁与管制体系当成一个电路来画，它的核心问题非常清楚：<strong>所有阀门都不在自己手里。</strong></p>
+<p>伊朗的原油出口从 2025 年的每天 170 万桶掉到几乎为零，月收入从 40 亿美元掉到最多 3 亿——但没归零。3 亿靠小船、靠卡车走伊拉克、阿富汗、巴基斯坦。这个回路关不掉。关掉 93% 的流量只要航母；关掉最后 7% 需要每一个边检站都配合，而那不可能。</p>
+<p>同样的电路：美国 1995 年就禁运芯片给伊朗，今年被击落的伊朗无人机里是英伟达 Jetson Orin 和 Thor，路线是东南亚—中国。AMD 也一样到了俄罗斯和中国。出口管制是"边界系统"，走私是"路由问题"。用边界去解决路由，效率天然为零。</p>
+<p><strong>二、最漂亮的例子是星链</strong></p>
+<p>SpaceX 把乌克兰的星链速度上限设到每小时 80 英里——正好是乌克兰最高的公路限速。无人机飞得快，链路就废了。这是一个工程师式的阀门：不封、不限量、只改一个参数，能力就归零。</p>
+<p>但请注意这个阀门的产权。它不在基辅手里，不在五角大楼手里，在加州一家公司的合规部门手里。乌克兰大使馆说这是"意外"，而它前一天刚把 36 枚弹道导弹和 240 架无人机扔向基辅。<strong>一个国家的作战半径，被另一个国家的服务条款决定——这就是金融高边疆的现代版本：基础设施主权。</strong></p>
+<p><strong>三、货币那条线</strong></p>
+<p>11 月 PCE 3.8%，核心 3.4%，美联储 4 到 4.25%，六年没打到 2%。加息 50 个基点买到的通胀改善是零。特里芬式的老问题：既要靠美元的环流收租，又要用美元体系的管道制裁别人。每制裁一次，管道就被绕开一段。美元环流正在逆转，不是被谁推翻，是被自己的阀门关出来的。</p>
+<p><strong>结论</strong></p>
+<p>这不是伊朗的问题，不是乌克兰的问题，是整个系统的问题：<strong>你控制不了阀门，就控制不了流量。</strong> 杰森·黄承认走私，SpaceX 承认限速，都是同一件事——系统的单点故障，暴露了。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Thursday, December 24, 2026 (2026-12-24)</p>
+    <p>Prepared from 41 stories across the December 24, 2026, New York Times print edition and homepage, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
