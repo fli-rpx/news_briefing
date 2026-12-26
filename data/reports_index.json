@@ -1701,5 +1701,11 @@
       "pdf": "wsj_briefing_2026-12-25.pdf",
       "local": "briefings/wsj_briefing_2026-12-25.html"
     }
+  },
+  "2026-12-26": {
+    "nyt": {
+      "pdf": "nyt_briefing_2026-12-26.pdf",
+      "local": "briefings/nyt_2026-12-26.html"
+    }
   }
 }
