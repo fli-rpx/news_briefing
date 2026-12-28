@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — December 28, 2026 (Monday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">Strike on Havana · F-35s hit a shipyard · A threat assessment nobody has seen · Aden waits for the Houthis · Ukraine's war goes global</p>
+<p class="hero-meta">Monday, December 28, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-28.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-28.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>A war begun on the last Monday of the year arrives after the edition closes — which is why the print pages already contain the doctrine, and the doctrine already contains the war.</p>
+</div>
+<p><strong>The strike on Havana: a threat assessment nobody has seen (#1, #2).</strong> President Trump confirmed to The Times by telephone that he ordered a military strike on Cuba aimed at "a large accumulation" of weapons. Defense Secretary Pete Hegseth said F-35s carried out the attack; Trump said on social media that American forces destroyed a military facility and naval shipyard in the port of Havana, and that "all offensive weapons, of which there were many, have been eliminated and destroyed." The rest of the reporting is the story: the extent of the damage "could not immediately be confirmed"; American officials "have not publicly shared evidence that Cuba intended to use the shipyard to attack the United States"; independent analysts say it is unclear how serious a threat Cuba's drones and missiles pose. Cuba's military, per the Times' own assessment, is "a shell of its former self, with about 20 military aircraft and essentially no navy." Secretary of State Rubio posted photographs of weapons as evidence — and "details of the images, including when and where they were taken, could not immediately be confirmed." Trump called Cuba "a brutal dictatorship that should not be allowed to stand." He said the operation involved no ground troops and would not state its longer-term goals: "It's a very interesting term, like, when you talk about Iran, I knocked out one regime, and then had another, we knocked down that, then we knocked out half of the current one. At some point, you have to start talking to people, too." On a successor: "In this case, there are some people that we think would do a good job. You still need the people to go in and run it." A live blog tracked swift rebukes from Republicans and Democrats in Congress.</p>
+<p><strong>The theory was typeset on Friday (#17).</strong> Edward Wong's piece on the page dated <strong>Dec. 26</strong> is the intellectual authorization. Rubio, who is both Secretary of State and White House national security adviser, has spent the year making the administration's coercion sound classical — Pompey at the Federalist Society in November, an Athens speech in October urging a Greek way of statecraft that "requires the ability to wield force when prudence and diplomacy fail." Wong names the influences: Nietzsche, and the writer-podcaster who calls himself the Bronze Age Pervert. The list of what this doctrine has already justified includes a war against Iran, threats to annex Greenland and Canada, and what the president himself called "our conquest of Venezuela" — and this, in the president's own words: "I do believe I will be having the honor of taking Cuba." That quote ran in the <em>print</em> edition. The strike ran Monday morning.</p>
+<p><strong>Ukraine's war is now global, and its missiles are now its own (#14, #19).</strong> Carlotta Gall, Oleksandr Chubko and Hussam Hammoud document "horizontal escalation": Ukrainian teams striking Wagner in Sudan and Mali, helping push Russia out of Syria, and by 2026 "sending military and technical experts to help defend American allies in the Middle East against attacks from Iran." Hanna Notte names the strategy — "you inflict costs and pain on your adversary in other theaters" — and its diplomatic dividend: "from receiver of security to provider of security to others." Fred Fleitz, after Ukrainian sea drones sank a Russian warship in a <strong>Libyan</strong> port in November: "They're not going to limit it simply to Russian territory." On the same day, Kim Barker reports the material step: Ukraine's first strike inside Russia using <strong>domestically produced</strong> ballistic <em>and</em> cruise missiles — the new FP-7 from Fire Point, its second successful deployment — against the Elektrodetal plant at Karachev, about 75 miles from the border, which makes components for the Iskander. Zelensky announced Ukraine had met its "by the end of 2026" deployment target. Fire Point's press release was a poem: "Carol, carol, Christmas cheer / Iskander's troubles are back this year."</p>
+<p><strong>Israel: the government holds the ministries and loses the streets (#11).</strong> Gadi Eisenkot has been prime minister for two weeks. He promised "safe harbor" after four years of war. Saturday night, about 100 people were arrested after riots at a right-wing rally encouraged by Benjamin Netanyahu that drew thousands — the third consecutive weekend of clashes, at least one of them marked by anti-Arab chants. Eisenkot's coalition commands fewer than 61 of the 120 parliamentary seats and depends on Arab and ultra-Orthodox lawmakers, which angers both right-wing voters and centrists in his own base. Analyst Mazal Mualem: "Eisenkot's tenure is likely to be marked as a period of internal instability in Israel. It's both an identity crisis and a societal clash." Netanyahu's claim that the government "has no right to exist" converts a coalition dispute into a question of legitimacy — the one move a 61-seat margin cannot answer.</p>
+<p><strong>Aden, waiting for the Houthis (#21).</strong> With the 2022 cease-fire dead since the summer, the Houthis — Iranian-allied, and linked in the Times' account to the U.S.-Israeli war with Iran — have swept the Red Sea coast, seized Mokha, and now look at Yemen's provisional capital. They have struck the presidential palace, the airport and the coast guard headquarters, and are besieging Taiz. In the Crater market: two distant booms, then two more, as air defenses engage. "This war is spreading fear in our hearts," said shopkeeper Ahmed Ma'ruf, 45. "We are afraid our lives are going to get hard." Aden is a prize, and Bab al-Mandab is the price.</p>
+<p><strong>Sudan's war crossed a border (#20).</strong> Sudan's military says the Rapid Support Forces attacked into eastern Sudan from <strong>Ethiopia</strong> starting Dec. 25 — fighting around Gallabat in Sudan and Metema in Ethiopia, with drones launched across the frontier. The buildup had been warned of "for weeks"; Ethiopian officials "have repeatedly denied" it. Khartoum asked for an emergency U.N. Security Council meeting, now scheduled for Monday. The Times supplies the corridor: Gulf cargo flights through Ethiopia, suspected of carrying weapons. UAE-backed logistics, Ethiopian soil, Sudanese towns — and the Security Council meeting is the first institution to move.</p>
+<p><strong>Serbia's new president inherits a security service loyal to Moscow (#18).</strong> Radomir Saicic, a chemistry professor and political novice nominated by students, won Sunday in a landslide — completing a transition begun in October with the defeat of Aleksandar Vucic. The presidency is largely ceremonial; the state is not. Serbia's security services are "staffed heavily by officers close to Moscow," its outgoing government full of men like Nenad Popovic, who stood beside a visiting Moscow official and called Western intelligence findings on the <strong>Dec. 12</strong> explosives-factory blasts "completely false accusations" — blasts that killed at least 20 and wrecked much of the town. Saicic, who said Friday it was too early to blame Russia, said Sunday that the new leadership must "demonstrate the effectiveness of the new state apparatus" by "addressing the consequences and establishing responsibility." Seven-eighths of a state is easier to elect than to replace.</p>
+<p><strong>The exit that exists, described (#28).</strong> Ali Vaez watched Iran's foreign minister sit down with counterparts from Saudi Arabia, Turkey, Pakistan, Qatar and Egypt at the Doha Forum this month — and drew the plan Washington won't: those six countries should deal separately with Tehran <em>and</em> with Washington. Iran reopens Hormuz and readmits U.N. inspectors; the U.S. lifts the blockade and grants waivers the coalition can finance. "Two deals, one peace." His verdict on year one: nearly 10 months in, the Islamic Republic stands, Hormuz traffic is "under regular fire," and the highly enriched material is unaccounted for.</p>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The United States will not conduct a ground operation in Cuba within 30 days. <em>(Rationale: the president stated the strike "did not involve ground troops"; the stated objective is a compliant successor, and Trump described finding one — "You still need the people to go in and run it" — as someone else's task; the strike has already drawn bipartisan congressional rebukes, and a ground operation would forfeit the administration's claim that this was a limited counter-proliferation action.)</em> <strong>Confidence: 80%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The levers are all being pulled — chips, wages, immigration, courts — but not by the White House, and not in the same direction.</p>
+</div>
+<p><strong>The chip bill: a unanimous Congress and an unsigned law (#24, #5).</strong> Trump said Sunday he will not sign the bipartisan bill to tighten controls on advanced A.I. chip sales to China — calling it "bad and dangerous" — while signaling he will not veto it. It becomes law on <strong>Jan. 2</strong> anyway. The bill unanimously passed the Senate and House earlier this week and packages five separate bills. It is, in part, a rebuke of the administration's handling of the Nvidia affair: Jensen Huang's acknowledged affair with a woman U.S. officials linked to Chinese intelligence, and at least three Chinese firms tied to Alice Huang procuring advanced Nvidia chips. Trump also referred to Taiwan as "China (Taiwan!)" — the second such concession this month. Taiwan's foreign ministry rejected the remark as "erroneous" and "unhelpful," noted the P.R.C. "has never governed Taiwan," said the two are "not subordinate to each other," and added that the "world's most advanced semiconductors primarily originate from democratic Taiwan, a place that cherishes freedom." The E.U. and Japan called the bill unnecessary; China's Commerce Ministry called it "egregious" and threatened retaliation. A law with unanimous consent, zero presidential signature, and every ally opposed is a strange instrument to enforce.</p>
+<p><strong>The 2028 primaries have a price floor (#3).</strong> Kamala Harris told KJLH-FM days before Christmas she is "advocating that we start the conversation at $25 an hour." The federal minimum has been <strong>$7.25 since 2009</strong> — untouched by two Democratic presidencies. No state has adopted anything like $25; a few have floors near $17. Economist consensus on the number ranges from ambitious to infeasible, but its political function is already settled: "I do think that $25 will be the measure of whether you're progressive," said Jeff Weaver, who managed Sanders's 2016 run, adding that candidates who won't embrace it should expect that "Democratic voters will, and should, punish you for it." Democrats take congressional majorities next month and then must decide whether the affordability issue that just elected them is a floor or a slogan.</p>
+<p><strong>Johnson's speakership: three years of ceremony and a gavel handed over Jan. 3 (#23).</strong> Annie Karni's accounting of "a less visible use of his power" is the most concrete institutional reporting in today's paper. Since 2023, Mike Johnson has led private Capitol tours for conservative evangelical pastors; appeared weekly on Tony Perkins's podcast; used the congressional <strong>chapel</strong> as an interview backdrop; co-founded the National Gathering for Prayer and Repentance at the Museum of the Bible, touting the country's "Judeo-Christian heritage"; hosted weekly prayer gatherings in his office; and sent prayer requests every Saturday to "intercessors" asking for help "advancing his agenda." He accepted a "Distinguished Christian Statesman Award" handed to him at the Capitol. He is, by common account, a weak speaker and was "highly effective" at this — elevating a strand of Christianity that some call Christian nationalism, without a single vote.</p>
+<p><strong>A wall stopped by a driveway (#25).</strong> A 2-1 D.C. Circuit panel halted a border wall scheduled to begin construction Sunday in the territory of the Tohono O'odham Nation — not on the merits, but on <strong>access to the tribe's roads</strong>, which the government needs to haul materiel and which the tribe has refused. The government's answer had been a right-of-way issued by the Bureau of Indian Affairs; DHS agreed to pay Interior <strong>$12,397,517</strong> "for the benefit of the tribe," and Homeland Security Secretary Markwayne Mullin informed the court (Dec. 23) that he is waiving law under immigration authority. The tribe's underlying claims: the Roosevelt Reservation's 60-foot strip doesn't apply to its roughly 62-mile border with Mexico, the wall would endanger the saguaro, and it would freeze a binational community.</p>
+<p><strong>Six shot at a Sikh temple (#7).</strong> Six people were injured Sunday afternoon at a temple in French Camp, California — about 75 miles east of San Francisco — in what the San Joaquin Sheriff's Office believes was a targeted attack. One person was detained; investigators are trying to establish a connection and say there are other possible suspects. A large number of people were inside the gurdwara at the time. Governor-elect Xavier Becerra: "No one should ever fear for their safety in a place of worship." Motive unknown; the article notes this is a developing story.</p>
+<p><strong>The deportation program fails its own clock (#12).</strong> Miriam Jordan's account of two failed flights, reconstructed from 10 passengers: <strong>76</strong> deportees bound for Santiago and Buenos Aires, shackled at wrists, waists and ankles; <strong>28 hours</strong> stranded on the tarmac in Colombia two weeks earlier; then <strong>21 hours</strong> in Ecuador, after which the men "charged at the guards and overpowered them," forced the exit door, and <strong>half of the 76</strong> came down the evacuation slide into the night. The regulatory baseline: <strong>four hours</strong> is the maximum tarmac delay at U.S. airports for international flights. The aircraft are "aging and poorly maintained, according to flight monitors." One passenger, Luis Gonzalez Vera, on both flights: "It was like war between the passengers and ICE and security."</p>
+<p><strong>Kristof found the one thing that works (#29).</strong> His column is a brief for intensive small-group tutoring — Saga Education, in Chicago, during the school day, for high schoolers faltering in math. Ninth-grader Nicholas Minnis: "Going into this, I didn't really like math. But now it's way easier. When I'm in class, I'm not stumbling." Kristof's frame is that the country moved from arguing about how to teach to arguing about which books are in the library, and the state of its schools "is the best predictor of where a society will be in 30 years." He notes the cost-effectiveness; that's the argument the two parties can still share.</p>
+<p><strong>A note on where the argument is (#30, #46).</strong> Two opinion pieces land this morning without a new deal: Dennis Chong and Morris Levy argue that socialism's rising appeal among young Americans requires critics to make the case against it rather than assume the outcome; a Texas Senate Republican caucus debates whether to work with Democrats or blockade them. Neither is a policy story. Both are the season's theme: what an institution does with the other party when it cannot outvote it.</p>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The A.I. chip bill will be law by January 5. <em>(Rationale: the bill passed both chambers unanimously; the president has said explicitly he will not veto it; the statute specifies a Jan. 2 effective date; no procedural step remains other than the signature he has declined to give.)</em> <strong>Confidence: 93%</strong> (near-certain)</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>At least one declared 2028 Democratic presidential candidate will publish a $25 minimum-wage plank or speech by March 31, 2027. <em>(Rationale: Harris has already endorsed the "conversation" starting at $25; Weaver has framed it as a progressive litmus test with punishment for holdouts; the 2027 fundraising and endorsement calendar begins in the first quarter, and the policy has no incumbent defender on the other side.)</em> <strong>Confidence: 65%</strong> (moderate confidence)</p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The surplus arrives, and the transmission belt to the population is the story — three of today's four earnings lines are about who owns the belt.</p>
+</div>
+<p><strong>Singapore prosecutes the company America won't (#4, #10).</strong> Prosecutors in Singapore filed the first criminal charges against <strong>Megaspeed</strong> on Monday: conspiracy to sell more than <strong>$160 million</strong> in servers containing Nvidia chips "allegedly acquired with criminal proceeds." The company sits at the center of the Nvidia scandal — Jensen Huang's admitted affair with Megaspeed's former chief executive, Alice Huang, whom American officials have linked to China's Ministry of State Security; at least three Chinese firms tied to her obtained advanced Nvidia chips; Huang was briefly ousted and restored by the administration. The U.S. charged a Chinese national, Shao Shuwei, this month but not the company. Singapore's motive is stated: it is "seeking to dispel the perception that it is a conduit." The physical substrate is Paul Sonne's Front Page dispatch (#10) from Huaqiangbei, the world's largest electronics market: a stall selling Nvidia 4090s and 5090s, a museum celebrating "grit and self-made fortunes," and a museum motto — "The brave chase their dreams; there is no way but forward." The Times' key qualifier: the hardest problem isn't the top-end chips, it's dual-use goods like large agricultural drones "usually used for civilian purposes but can easily be adapted for military applications."</p>
+<p><strong>Raytheon's $70 billion does not reach the city that earns it (#22).</strong> Thomas Fuller's piece on Tucson is the best piece of economic reporting in the edition. The Pentagon has awarded Raytheon contracts "totaling more than <strong>$70 billion</strong>" for production based in Tucson; Raytheon posted more than 400 jobs in a matter of months. Ten miles from the Tomahawk line: the downtown public library, "where a vast majority of daily patrons are homeless." Unsheltered residents "more than doubled over the past decade to around 1,200." Poverty <strong>19%</strong> against Arizona's 12%; unemployment <strong>5.3%</strong> against <strong>3.9%</strong> nationally in October; budget shortfalls three years running. The mechanism is legal: the plant is on <strong>federal land and exempt from property tax</strong>. Library manager Christine Russell: "People are really having a hard time right now." Fuller's benchmark is the WWII Boeing Seattle and Cold War Los Angeles that built freeways and subdivisions. This one doesn't.</p>
+<p><strong>Qatar, sitting on gas, imports gas (#35).</strong> Iranian attacks on Qatari vessels in the Strait of Hormuz have cut exports; QatarEnergy agreed in October to buy <strong>7 million metric tons</strong> of U.S. LNG per year and is negotiating for <strong>7 to 10 million more</strong>, reselling to its own customers. Before the war Qatar supplied nearly <strong>20 percent</strong> of the world's LNG. Saudi Arabia has rerouted crude by pipeline to the Red Sea and met the Houthis there; tankers are turning off their transponders and shuttling cargo at sea. University of Texas analyst Ben Cahill: "It's a really big change in the way the company has historically operated, and it was really all forced by the war and the disruption." A gas superpower converting into a broker is the war's balance sheet, written in contracts.</p>
+<p><strong>A health-insurance cut that outran its own estimate (#33).</strong> Congressional Republicans narrowed the class of legal immigrants eligible for federally subsidized coverage; the new rules bar legal immigrants <strong>without green cards</strong>, with exceptions for Cuba, Haiti and three Pacific Island nations. The Social Security Administration sent notices to nearly <strong>300,000</strong> beneficiaries — <strong>three times</strong> the Congressional Budget Office's estimate of who would lose coverage — 70,000 of them in the United States. Among those losing Medicare or Medicaid: a former welder in his 70s from El Salvador who paid payroll taxes for decades; a disabled 48-year-old brought here as a child after the Vietnam War. People were given "just weeks" to prove eligibility.</p>
+<p><strong>Europe's industrial base asks for permission to fight back (#34).</strong> Germany's 21,000 miles of rail, one million miles of power grids and 2,000+ utility sites are the targets in question. The August attempted drone attack at Leipzig/Halle Airport turned a worry into a procurement: German firms want the legal and financial authority to shoot down drones and jam radar, plus a shield from liability. The Federation of German Industries' Kerstin Petretto: "Protecting our industrial base against them, and other evolving threats, is a matter of national security." Western officials attribute the recent Serbian munitions-factory blasts to armed drones "on Russia's orders."</p>
+<p><strong>A speech-franchise record, in nominal dollars (#37).</strong> "Avengers: Doomsday" held No. 1 with <strong>$118 million</strong> — a <strong>68%</strong> drop from its $365 million opening, steeper than the 50–59% second-weekend declines of the four prior films. CinemaScore: <strong>B</strong>, against A or A-plus for all four predecessors. Also: $637 million domestic in 12 days and <strong>$1.54 billion</strong> worldwide, with Sony's "Jumanji: Open World" taking $56 million in its Christmas debut. Brooks Barnes on the paradox: "a commercial paradox worthy of Marvel's storytelling multiverse." Note the accounting the Times provides — the industry uses "unadjusted figures for its record keeping," and "Endgame" opened to $357 million in 2019, about $470 million in today's money. The record is a price effect.</p>
+<p><strong>Holmes loses her trial team before the hearing (#36).</strong> Williams &amp; Connolly, which represented Elizabeth Holmes through her conviction, withdrew Wednesday; Kasowitz takes over the post-conviction phase. A hearing on her motion to vacate the sentence is Tuesday in San Jose. The motion turns on prosecutors' claim that data she sought had been "lost or destroyed" — but in January a trove of <strong>28 million files</strong>, including lab records and patient test results, was found on a Box.com account held by the company that wound down Theranos.</p>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>U.S. prosecutors will bring criminal charges against Megaspeed, the company, rather than only against individuals, within 180 days. <em>(Rationale: Singapore charged the corporate entity on Dec. 28 with a $160 million scheme; the U.S. is already investigating the company and has charged an individual linked to the same servers; Congress is publicly invested, and the export-control regime needs at least one corporate conviction to be credible.)</em> <strong>Confidence: 60%</strong> (moderate confidence)</p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Four pieces today argue the same proposition from four directions — that the intermediary is the product, and that removing it produces something worse than the nuisance it replaced.</p>
+</div>
+<p><strong>The good-friction theory of why A.I. is making you tired (#31).</strong> Jacob Shapiro's essay carries the day's only hard statistic on the technology's returns: in a <strong>July 2025</strong> report, <strong>95 percent</strong> of companies surveyed saw no measurable return on their A.I. adoption. He adds OpenAI's stalling revenue growth and an explanation that is not about capability: A.I. removes <em>harmful</em> frictions (forms in triplicate, hold music) and <em>useful</em> ones (the apprenticeship years, the ramp meter) at once. The image is Los Angeles: give every household a private on-ramp to the 405 and the surface streets clear while the freeway seizes. "It's not that the tool fails. It's that the queue was the control."</p>
+<p><strong>A biographer who put the genre between two others (#26, #27).</strong> Michael Holroyd died at 91 in Oxford. His breakthrough was the two-volume "Lytton Strachey" (1967–68), helped by extraordinary access to Strachey's letters and by timing — a candid portrait of him as a gay man published as homosexuality was being decriminalized in England and Wales. In "Works on Paper" he placed biography "between history and the novel," calling it "their unwanted offspring." Richard Holmes called him the "wise and witty godfather of modern literary biography." Also in the obituaries: Franco Freda, the neo-fascist convicted in connection with the 1969 Piazza Fontana bombing in Milan, dead at 85.</p>
+<p><strong>The year's goodbyes, in their own words (#45), and the year's best nonfiction (#44).</strong> The Arts section closes the year with a necrology of artists lost in 2026 and Ben Kenigsberg's list of the best streaming documentaries — "Lumière, le Cinéma!" (Criterion), which he says is a time machine to Dec. 28, 1895, the night the brothers invented moviegoing; "My Undesirable Friends: Part I" (Mubi), Julia Loktev's chronicle of Russian journalists in exile; and Robb Moss's "The Bend in the River," his fourth film about the same friends since 1978.</p>
+<p><strong>Basquiat under UV, and a verdict (#40).</strong> "Basquiat: A Hidden World" runs through Feb. 15 at ICA Miami's Expansion Space and promises "the first exhibition dedicated to Jean-Michel Basquiat's use of UV materials." Brett Sokol goes: five works on the first floor, including the 1982 "Portrait of A-One AKA King" — kinetic, and (he writes) with "no hidden messages, as announced." Then a darkened room and a 1984 "Emblem" suspended midair, a blast of light behind the canvas, a head atop an elephantine creature with "Scalo Merci" — freight yard — on its side. His conclusion is that the painting "is a bit underwhelming, its details almost drowning in a surrounding sea of white paint." A show that oversells its own decode and under-delivers the art is the year's cleanest culture story.</p>
+<p><strong>Screens and short films (#41, #42, #43).</strong> The week's viewing picks; a New York movie theater built for short films "for those short on time, attention and cash"; and Clint Eastwood, who directed his final film in his 90s, to good reviews. Three entries that are all the same observation from different seats: the culture is getting shorter, cheaper and later in arriving.</p>
+<p><strong>What a widow's letter says about efficiency (#32).</strong> The day's Letters page answers Esau McCaulley's Dec. 19 essay "I'm Done With Efficiency" with a list that is the whole argument in miniature: trimming the tree, reading plum-pudding recipes aloud and combining two of them, roasting a chicken because the cat loved it, the bus to visit a difficult sister-in-law because the visits "wouldn't last forever," fifteen-minute car rides to ballet. "Those memories light the hearth of my heart." Efficiency, she writes, "has also stripped us of many interpersonal connections."</p>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The United States spent 2026 deleting the numbers it used to justify protecting people — and the weather, as ever, kept its own books.</p>
+</div>
+<p><strong>The decade's biggest environmental rollback, in ten moves (#8, #9).</strong> The Times' year-end accounting is blunt: "the biggest dismantling of America's environmental protections in half a century." Trump signed executive orders granting two-year exemptions from federal pollution rules to <strong>202 industrial facilities</strong>, including coal plants and chemical manufacturers. The Environmental Protection Agency has stopped assigning a <strong>monetary value to the public-health benefits</strong> of reducing air pollution — including the prevention of premature deaths — counting only compliance costs and calling the health benefits "too uncertain." Administrator Lee Zeldin's stated mission: "lower the cost of buying a car, heating a home and running a business." Critics have taken to calling it the "Environmental Destruction Agency." The enforcement story is the companion piece (#9): a trucking company leaked nearly <strong>23,000 gallons</strong> of diesel into a creek near Wilmington, Ohio in March 2022; the Justice Department sued under the Clean Water Act that year; the case was paused after January 2025 and has not moved. A family whose 2-month-old slept 20 hours a day sold the house at a steep loss. No fine has been paid.</p>
+<p><strong>El Niño reaches the birthplace of the potato (#16).</strong> Warm weather cut wholesale potato shipments to Lima <strong>13 percent</strong> in December, year-over-year; flooding and landslides have killed dozens in Peru in a week. Peru's response, as reported, is a national negotiation over fries: <em>pollerías</em> from the 50-year-old chain Norky's down to small shops asking diners for patience over "flavor, texture, or quality," one switching varieties, others moving to precooked potatoes or shrinking the portion, some serving sweet-potato fries. In the country that gave the world the potato, the <em>pollo a la brasa</em> ritual is the unit of account.</p>
+<p><strong>A town buried by its own mine (#15).</strong> Chuquicamata, in Chile's Atacama, was a 25,000-person company town with an American neighborhood and "what was once considered South America's most modern hospital." In 1992 the government declared chemicals leaking from a nearby copper foundry unsafe; the town emptied. Today "half of it lies buried beneath a mammoth mountain of rock" — waste excavated from the mine at the town's edge, the world's largest open-pit copper mine. A diaspora returns each May to walk the empty streets.</p>
+<p><strong>A nor'easter with 35 million people under warnings (#6).</strong> Six to 12 inches of snow, 18+ in isolated areas, over the Tug Hill Plateau, the Catskills, the Adirondacks, and the Green and White Mountains; one to four inches of rain along I-95 with flash-flood risk; wind gusts over 40 mph, up to 60 in New York City, with a high wind warning from 4 a.m. to 7 p.m. Monday. A blizzard warning in northwestern Virginia, 8 to 14 inches. More than <strong>35 million</strong> people under some winter storm, high-wind or coastal flood warning as of Sunday afternoon.</p>
+<p><strong>A study of what mosquitoes want (#13).</strong> At an outdoor music festival, researchers found the insects more attracted to people who had recently drunk beer, smoked weed, and "shared their bed." It is the day's lightest item and its most reliable one: an experiment that found an effect, was reported plainly, and needed no theory of history.</p>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The E.P.A. will not restore a monetary value for air-pollution health benefits in any final rule before July 1, 2027. <em>(Rationale: the change is described as a methodology shift embedded in how the agency writes clean-air rules, not a one-off order; the agency has announced its intention to loosen or eliminate dozens of rules; and the 202 industrial exemptions run two years, making 2027 the operative horizon for any reversal.)</em> <strong>Confidence: 80%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>No U.S. ground operation in Cuba within 30 days</td><td>80%</td><td>Trump said the strike involved no ground troops; objective is a compliant successor, described as others' work; bipartisan congressional rebukes</td></tr>
+<tr><td>2</td><td>A.I. chip bill becomes law by Jan. 5</td><td>93%</td><td>Passed both chambers unanimously; no veto; Jan. 2 statutory date</td></tr>
+<tr><td>3</td><td>A declared 2028 Democrat publishes a $25 minimum-wage plank by Mar. 31</td><td>65%</td><td>Harris endorsed the "conversation"; Weaver frames it as a litmus test with punishment for holdouts</td></tr>
+<tr><td>4</td><td>U.S. charges Megaspeed the company (not only individuals) within 180 days</td><td>60%</td><td>Singapore charged the entity; U.S. investigating; Congress invested; regime needs a corporate conviction</td></tr>
+<tr><td>5</td><td>E.P.A. restores monetized health benefits in no final rule before July 1, 2027</td><td>80%</td><td>Methodology change, not a single order; 202 exemptions run two years; agency pledged to loosen dozens of rules</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>一、法律可执行性：不是不执法，是把法变成恩惠</strong></p>
+<p>今天《纽约时报》里最值得记账的一笔，是一桩<strong>没有被执行</strong>的诉讼。俄亥俄州一家运输公司把近23,000加仑柴油漏进了溪水，司法部2022年依《清洁水法》起诉，2025年1月之后案子冻住，一分钱罚款没交。与此同时，环保署给<strong>202家</strong>工业设施开了两年豁免，并且<strong>不再给"减少空气污染带来的公共健康收益"标价</strong>——只算企业的合规成本。</p>
+<p>底层逻辑是：主权信用（sovereign credit）的第一根支柱是 legal enforceability。当一项法规可以从"规则"变成"可以申请的豁免"，再变成"驳回时的裁量"，法律就不再是法律，而是<strong>术</strong>。不执法比乱执法更贵——因为前者告诉所有人：这张纸可以谈。</p>
+<p><strong>二、军事触达：用一次清算，替代一次信用修复</strong></p>
+<p>对古巴的打击，我只看两个细节。第一，目标国的军事能力是"大约二十架军机、基本没有海军"；第二，总统在同一个电话里说："到某个时候，你还是得开始跟人谈。"</p>
+<p>这不是胜利叙事，这是<strong>价格叙事</strong>。当制度层面的信用在折旧，霸权就倾向于用一次可见的军事动作去做一次性清算——但军事触达是资产，不是现金，花掉就没有了。二十架飞机的威胁评估都拿不出来（报道原文：独立分析人士认为威胁程度不明），说明这次行动兑换的不是安全，而是<strong>国内政治的即时贴现</strong>。</p>
+<p><strong>三、民本主义的账本：七千亿和十英里外的百分之十九</strong></p>
+<p>雷神在亚利桑那的导弹合同超过<strong>700亿美元</strong>，几个月招四百多人；十英里外，市立图书馆的日常读者"绝大多数是无家可归者"，无家可归人数十年翻倍到约1,200人，贫困率19%（州平均12%），失业率5.3%（全国3.9%）。机制写得很清楚：厂房在<strong>联邦土地</strong>上，免地产税。</p>
+<p>民本主义政治经济学的核心单位是"民"，不是资本。一个城市守着一台印钞机，却拿不到税基，这不是财政问题，是<strong>分配结构问题</strong>。而卡塔尔坐在自己的天然气上却要买美国的LNG转卖，也同一个道理：通道被卡住的时候，资源不再是权力，位置才是。</p>
+<p><strong>结论：</strong> 三根支柱——法律可执行性、军事触达、政治稳定——同一天都在出现裂纹，而市场永远滞后。真正的信号不在纳指，不在嘴上的"胜利"，在<strong>那些没被执行的判决、那些被豁免的厂子、和那十英里</strong>。</p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>一、这个事情其实很简单</strong></p>
+<p>各位朋友，今天头版很有意思：美国对古巴动手了。F-35，打击"军事设施和海军船厂"，说是要清除"进攻性无人机和导弹项目"。</p>
+<p>那我就问一句：<strong>为什么？</strong> 报道自己写了——古巴的军队是"前身的一个空壳"，大约二十架军机，基本没有海军；独立分析人士认为威胁程度"不清楚"。你花几亿美元的飞行小时，去打一个只有二十架飞机的国家。</p>
+<p>打个比方：一个人嫌隔壁院子里那条狗会叫，冲进去把狗窝砸了——可你低头一看，那条狗一共二十颗牙，还掉了一半。砸完之后他还说了一句实话："到某个时候，你还是得开始跟人谈。" <strong>这就是战略相持期的美国：动作很大，目标很小，收尾靠嘴。</strong></p>
+<p><strong>二、美国的内部，已经不一条心了</strong></p>
+<p>你们看芯片法案。参众两院<strong>全票通过</strong>，总统一边说不签，一边说不会否决，让它1月2日自动生效；然后转头在社交媒体上说台湾是"中国（台湾！）"，台湾外事部门回了一句"互不隶属"。</p>
+<p>这个事情其实很简单：<strong>同一个政府，立法机构和行政部门在公开打架，盟友在旁边看，最后是新加坡的检察官出来执法</strong>——给Megaspeed定了第一项刑事指控，1.6亿美元的英伟达服务器。</p>
+<p>一个连自己通过的法案都不愿意签字的政府，它跟中国打科技战，靠什么？靠别人替它执行。<strong>美国是一个非常认力量的国家</strong>，但它现在在自己内部先消耗自己。</p>
+<p><strong>三、工业化本体论：谁在造东西，谁在写诗</strong></p>
+<p>今天最有意思的两块版面摆在一起。</p>
+<p>一块是深圳华强北——世界最大的电子市场，几千个摊位，卖4090、5090，博物馆墙上写着"敢闯敢试，勇往直前"。美国人想管，管不住，报道自己承认：<strong>"双用途"产品（比如大型农用无人机）很难限制。</strong></p>
+<p>另一块是乌克兰：<strong>自己造的FP-7弹道导弹</strong>第一次打进俄罗斯境内75英里，打的是给"伊斯坎德尔"做零件的厂子，泽连斯基宣布"2026年底前部署国产弹道导弹"的目标达成——他们写的是圣诞诗："伊斯坎德尔今年又麻烦了。"</p>
+<p>一边在管别人的市场，一边在自己造导弹。<strong>霸权不是靠嘴硬维持的，是靠工厂里的机器、实验室里的技术和老百姓的饭碗撑起来的。</strong> 美国的核心问题是工业化空心化，这个话我讲了几年，今天的报纸自己给出了证明。</p>
+<p><strong>结论：</strong> 百年未有之大变局，现在正处在<strong>战略相持</strong>阶段。相持的意思不是平静，是双方都难受，看谁扛得住。美国今天对古巴这一手，说明它焦虑；中国的活法是"把自己的事情做好"。<strong>我们赢了</strong>，不是因为今天赢了，是因为按工业化这个本体论算，时间在谁那边，早就清楚了。</p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p><strong>一、石油美元的物理底座，就是那两个海峡</strong></p>
+<p>如果你把美元环流看作一个系统，它的核心问题是：<strong>回流端靠的是能源贸易的美元计价，而美元计价的物理载体是两个阀门——霍尔木兹和曼德海峡。</strong></p>
+<p>今天报纸给出的两个数据点，正好对应两个阀门：</p>
+<p>- 卡塔尔战前供应全球近<strong>20%</strong>的LNG，几乎全部经霍尔木兹出海；现在出口"大幅削减"，卡塔尔能源公司10月同意每年买<strong>700万吨</strong>美国LNG，还打算再签<strong>700万到1000万吨</strong>——一个坐在自己气田上的国家，去做中间商。</p>
+<p>- 也门胡塞武装拿下摩卡港、控制了俯瞰<strong>曼德海峡</strong>的高地，正在围攻塔伊兹。沙特把原油改走红海管道，结果在红海另一头撞上胡塞。</p>
+<p>沙特、卡塔尔、阿联酋——这些是石油美元体系的清算节点。当它们的出口通道被导弹压住、必须靠美国的液化气来履行合同，<strong>美元环流的实物锚就在松动</strong>。这不是价格问题，也不是产能问题，是<strong>阀门问题</strong>。</p>
+<p><strong>二、芯片高边疆：一道产生了反向电流的电路</strong></p>
+<p>技术出口管制，是金融高边疆之后开辟的第二战场。但今天这条电路上的电流方向很怪：</p>
+<p>- 国会两院<strong>全票通过</strong>收紧对华先进AI芯片的管制，法案1月2日自动生效；</p>
+<p>- 总统公开说它是"bad and dangerous"，拒绝签字（但也不否决），还称台湾为"中国（台湾！）"；</p>
+<p>- 盟友（欧盟、日本）说它没必要，中国商务部说它"egregious"并威胁反制；</p>
+<p>- 最后，<strong>新加坡检察官</strong>对Megaspeed提起第一项刑事指控——1.6亿美元的英伟达服务器。</p>
+<p>如果你把这个系统看作电路，它有<strong>两个电源同时逆向供电</strong>：立法端加压，行政端泄压，电压就落在中间那段导线上。而这段导线是新加坡。<strong>这个体系的单点故障（single point of failure），不是华盛顿，不是北京，是那些既想被当成合规节点、又怕被当成转运通道的中转地</strong>——新加坡、马来西亚、迪拜。掌握了清算通道的人，比掌握规则的人更实在。这就是金融高边疆的下一步：<strong>出口管制的执行权，正在从主权国家转移到转口地。</strong></p>
+<p><strong>三、系统冗余的缺失：21小时与4小时</strong></p>
+<p>工程上看一件事：美国机场的国际航班规定，停机坪等待上限<strong>4小时</strong>；两个南美方向的遣返航班，一次在哥伦比亚停了<strong>28小时</strong>，一次在厄瓜多尔停了<strong>21小时</strong>——76名被铐上手铐、腰链、脚镣的乘客，最后冲开舱门，一半人从救生滑梯跳进夜里。</p>
+<p>这不是"政策失败"，这是<strong>设计冗余为零的机器在压力下的典型失效</strong>：没有备份飞机，没有地面补给，没有两小时的强制中止线。一台没有冗余的系统，第一次遇到意外就会解锁它的物理边界。</p>
+<p>同一天还有一条小的：Theranos案里，检察官说数据"丢失或已销毁"，结果今年1月在负责清算的公司的<strong>Box.com账户</strong>上找到<strong>2800万个文件</strong>。一个国家的档案系统，单点故障在一个外包清算公司的云账号里。</p>
+<p><strong>结论：</strong> 美元环流正在逆转，而逆转不会从汇率上先露出来——它先从<strong>阀门</strong>、<strong>转口地</strong>、<strong>冗余</strong>这三个地方露出来。今天这份报纸，三样都齐了。物以稀为贵；<strong>位置比资源更贵</strong>。谁守住通道，谁就守住了货币发行的清算端。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Monday, December 28, 2026 (2026-12-28)</p>
+    <p>Prepared from 46 stories across the December 28, 2026, New York Times print edition and homepage, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
