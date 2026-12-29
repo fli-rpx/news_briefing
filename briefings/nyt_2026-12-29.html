@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — December 29, 2026 (Tuesday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">U.S. jets strike Havana before dawn · Trump warns 'we're not finished' · 40 days of Iran war burned 5 to 10 years of munitions · Trump twice calls Taiwan part of China · Congress was not told in advance</p>
+<p class="hero-meta">Tuesday, December 29, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-29.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-29.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Three fronts are open — Iran, Venezuela's aftermath, Cuba — and the administration's evidence for the newest one arrives as a photograph, after the bombs.</p>
+</div>
+<div class="cluster">
+<h3>Hours After U.S. Attacks Havana, Trump Warns, 'We're Not Finished' (#1)</h3>
+<p>American fighter jets struck a Havana military installation before dawn Monday — the most significant U.S. military action against Cuba since the Bay of Pigs in 1961. Trump told a Mar-a-Lago news conference that "our patience is not unlimited" and hinted further action was coming. The Times reports that neither he nor his advisers offered detailed evidence that Cuba's badly weakened military could endanger the United States, and that the strike was launched in the middle of a year-long economic siege on the island.</p>
+</div>
+<div class="cluster">
+<h3>Cubans Report Strikes Targeted Industrial Site and Container Terminal (#9)</h3>
+<p>Residents and workers say the missiles hit warehouses at the Granma military industrial installation and the Havana Container Terminal, igniting a large fire and injuring at least one person. The terminal receives goods for small and medium-size enterprises — a logistics node, not a weapons lab. Two detonations were heard after midnight, then five more.</p>
+</div>
+<div class="cluster">
+<h3>Key Moments in Trump's Pressure Campaign Against Cuba (#10)</h3>
+<p>The Times' timeline shows the military step is the last rung of a siege ladder: Venezuela's Nicolás Maduro was captured in January 2026, discounted oil supplies were choked off, and the embargo was tightened until Cuba's social safety net "nearly collapsed." Rolling blackouts, soaring food prices, medicine shortages came first. The Times notes that Secretary of State Marco Rubio, a Cuban American, is a longtime Cuba hawk.</p>
+</div>
+<div class="cluster">
+<h3>Visual Analysis Undercuts Trump's Claim That Cuban Drones Were a Threat (#2)</h3>
+<p>Several independent analysts and former Pentagon officials reviewed the images Trump posted on Truth Social and concluded the drones were short- to medium-range systems that could not reach the U.S. mainland with a meaningful payload. If they threatened anything, it was the base at Guantánamo Bay. Former Southern Command official Renee Novakoff said that if those photographs were all Cuba had, they would have amounted to "a harassment or nuisance" against U.S. capabilities.</p>
+</div>
+<div class="cluster">
+<h3>Unclear What Comes Next for Cuba's Leaders (#14)</h3>
+<p>A day after the bombs, the Times reports that what follows for Cuba's leadership — and who in Havana can negotiate what Washington says it wants — remains unresolved.</p>
+</div>
+<div class="cluster">
+<h3>U.S. Strike on Cuba Draws Bipartisan Skepticism in Congress (#12)</h3>
+<p>Hakeem Jeffries, in line to be speaker on Sunday, said "no evidence to justify a military strike against Cuba has been presented to Congress or the American people." Republicans joined in: Senator Mike Lee asked why no AUMF or declaration of war was sought, Senator Todd Young said he supported the action but demanded hearings on "why these strikes were necessary now," and Representative Pat Harrigan said the Iran war "broke the trust of the American people." Leading Democrats said they were not notified in advance.</p>
+</div>
+<div class="cluster">
+<h3>Clanging Pots and Smoking Cigars, Cuban Diaspora Jubilant Over U.S. Strikes (#11)</h3>
+<p>Hundreds gathered at Versailles in Little Havana and at a Hialeah intersection to bang pots, wave flags and chant the names of Trump and Rubio. A woman who drove two hours from Cape Coral said, "I hope this is just the beginning." The crowds were far smaller than after Fidel Castro's death a decade ago.</p>
+</div>
+<div class="cluster">
+<h3>Here's What World Leaders Are Saying About the U.S. Strike on Cuba (#13)</h3>
+<p>Allies and adversaries condemned the attack and urged restraint. Brazil's Minister of Institutional Relations, José Guimaraes, said, "Attacking Cuba is an attack on the sovereignty of all of Latin America." Russia and China called an emergency U.N. Security Council meeting for Tuesday — the third such session after a U.S. military action this year.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Remarks on Taiwan Hint at Major Policy Change (#5)</h3>
+<p>Trump has frozen a $14 billion arms sale to Taiwan, criticized its president, and twice in recent weeks said the island is part of China — including a social-media post on Sunday: "Remember, almost all Chips are made in China (Taiwan!)." Fifty years of deliberate U.S. ambiguity were built to avoid exactly this sentence. The Times notes Trump has met Xi Jinping four times this year and toasted him as a "friend" in Beijing in May.</p>
+</div>
+<div class="cluster">
+<h3>Trump's Latest Illegal and Undisciplined Military Attack (#24)</h3>
+<p>The Editorial Board states that the strike, like the operations in Venezuela and Iran, is illegal and lacks a sensible rationale: no congressional approval was sought, and 32 bombs fell on the claim that Cuba "probably would try to use" the weapons. "His chaotic, undisciplined foreign policy continues to undermine America's national interest," the Board writes. The letters page records a reader's reaction: "I'm sick of this stupid, tired, deadly sentiment."</p>
+</div>
+<div class="cluster">
+<h3>Secret Report Found Air Force Was Unprepared for Iran War (#3)</h3>
+<p>A RAND study commissioned by Air Force Air Combat Command — "Lessons Learned from Operation Epic Fury," roughly 80 pages, completed in late June — found that commanders vastly underestimated the munitions needed for the bombing campaign, were too slow to identify targets, and had no backup plans for the war's chaotic opening. Its conclusion: it would take five to ten years to replenish the offensive weapons expended in the first weeks to the level needed to fight China. The report's existence had not been previously disclosed. Do the arithmetic it implies: 40 days of bombing consumed five to ten years of production, which means the campaign ran at roughly 45 to 90 times the annual replenishment rate — one month of war costing about 9 to 18 months of the industrial base's output.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The U.S. will conduct at least one additional strike on Cuban territory before January 31, 2027. <strong>Confidence: 68%</strong> <em>(moderate confidence — the president explicitly declined to rule out further action and said "we're not finished"; there has been one such campaign step in Cuba this year but two precedents of open-ended U.S. strike campaigns in 2026, in Venezuela and Iran, that were extended past their first night).</em></p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>No direct U.S.–Iran negotiations will take place before February 1, 2027. <strong>Confidence: 76%</strong> <em>(high confidence — the Dec. 5 Vance–Bessent letter seeking direct contact "within days" appears to have fizzled; the United States has no identified counterpart in Tehran, has cut off mediators Qatar and Pakistan, and Iran's Foreign Ministry spokesman accused Washington of leaking the letter; attacks on shipping in Hormuz continue).</em></p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The House changes hands in five days, and every domestic story in this edition is a record being assembled for the hearings that follow.</p>
+</div>
+<p>_(#18, New Mexico's oil-funded $75B sovereign wealth fund, is covered in Cluster 3 as an economy story.)_</p>
+<div class="cluster">
+<h3>Here's How Lawmakers Forced Votes the G.O.P. Tried to Avoid (#16)</h3>
+<p>Speaker Mike Johnson did not want votes on releasing the Epstein files, on Haitian immigrants' deportation protections, or on expired health care subsidies — and all three reached the floor anyway. Rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress. The pattern is the procedural weapon the incoming majority inherits.</p>
+</div>
+<div class="cluster">
+<h3>Lutnick's Department Was Used to Move TikTok Funds to Trump's Projects (#20)</h3>
+<p>Senate Democrats released information showing TikTok's account of a $300 million settlement payment contradicts the Justice Department's. The DOJ said the company used the wrong account number by mistake; TikTok said the government instructed it to wire the funds. The money went to a National Park Service account that has funded the White House ballroom and a planned triumphal arch — without congressional appropriation.</p>
+</div>
+<div class="cluster">
+<h3>Bill Gates Has Donated at Least $10 Billion to a New Nonprofit (#19)</h3>
+<p>Documents obtained by the Times show Gates gave about $10 billion last year to Gates Global Philanthropy Inc., which could fund lobbying of foreign governments and donations to American super PACs on climate and scientific research. A spokeswoman said the entity "does not intend to support or oppose candidates for public office." It is one of the largest single-donor advocacy vehicles ever assembled.</p>
+</div>
+<div class="cluster">
+<h3>Trump Is Helping Exactly One Type of Struggling American (#26)</h3>
+<p>Michael Grunwald notes that Congress and the president found genuine bipartisan agreement in 2026 on relief from tariffs and fuel costs — and sent a record $55 billion in direct payments to farmers and ranchers. The rest of the country got nothing, in a year that also saw food assistance contract.</p>
+</div>
+<div class="cluster">
+<h3>He Couldn't Bear to Let Customers Go Hungry. He's Paying the Price. (#4)</h3>
+<p>Eli Saslow and Erin Schaff profile Mario Berlanga, 65, who ran Mario's Westside Market in one of Las Vegas's poorest neighborhoods for nearly 30 years. As SNAP benefits shrank, he covered for customers and employees who could no longer afford groceries; now he is falling behind too. Four customers in the last month staged falls for insurance payouts, and his margin, he says, is "already below zero." The direct-payment story and this one are the same budget line read from two ends.</p>
+</div>
+<div class="cluster">
+<h3>G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push (#15)</h3>
+<p>After a midterm driven by the cost of living, the party is split between Vice President JD Vance's populism — Republicans must "stop being such cheap dates with corporate America" — and sidelined free-market Republicans who blame tariffs for the November losses. The fight is really over the party's 2028 base.</p>
+</div>
+<div class="cluster">
+<h3>Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade? (#17)</h3>
+<p>Having lost every statewide race but kept the state Senate, Texas Republicans will decide whether to obstruct or deal with the incoming Democrats when the first split legislature in 24 years convenes next month. Senator Bob Hall, a hard-line conservative, says "there are just a lot of people wondering what's going to happen."</p>
+</div>
+<div class="cluster">
+<h3>Trump Asks Supreme Court to Allow Changes to Homelessness Program (#21)</h3>
+<p>The administration asked the Court on Monday to let it redirect a $4 billion homelessness program away from permanent housing toward treatment for mental illness and addiction, reserving $1.3 billion for treatment. A Rhode Island federal judge found that exceeded its authority; the Boston appeals court refused to stay her ruling. Solicitor General D. John Sauer called it a district court "usurping the authority of a federal agency."</p>
+</div>
+<div class="cluster">
+<h3>One Dead in Sikh Temple Shooting as Detained Person Is Released (#22)</h3>
+<p>A shooting at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California, killed one man and wounded five. The person detained Sunday has been released and no suspect is in custody; officials said an earlier unreported altercation preceded the shooting and that nothing indicated a bias motive.</p>
+</div>
+<div class="cluster">
+<h3>Police Use of Force on Students Surges in Houston School District (#23)</h3>
+<p>Records obtained by the Times and the Houston Chronicle show Houston ISD officers — the largest such force in Texas, 200 officers across 270 campuses and 168,000 students — reported using physical force about 250 times in the 2024-25 school year. That is a more than fivefold increase from before the pandemic and more than the next two largest Texas districts combined. The district's written policy on force is described as robust; the records show it is not consistently followed.</p>
+</div>
+<div class="cluster">
+<h3>ICE Expanded a Detention Center. Is It New York's 'Alligator Alcatraz'? (#43)</h3>
+<p>A white, windowless structure with a pitched roof holds 100 beds for detained immigrant women at the Buffalo Federal Detention Facility outside Batavia, N.Y. Lawmakers and advocates compare it to the tents at Alligator Alcatraz and call it unsuitable for Western New York's winters; ICE has declined to discuss the construction.</p>
+</div>
+<div class="cluster">
+<h3>'Here We Go Again': Anger After a U.S. Attack on Cuba (#25)</h3>
+<p>Readers respond to the strike in letters, with one describing waking to the news of a missile hit on a Havana shipyard and writing, "We are now in two wars launched without congressional approval."</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>House Democrats will force a recorded vote or formal war-powers hearing on the Cuba strike before February 28, 2027. <strong>Confidence: 75%</strong> <em>(high confidence — Jeffries is installed as speaker on Sunday, and this Congress already saw a record number of forced-vote episodes, including three bills the speaker opposed; Lee and Young's cross-party requests give the incoming majority bipartisan cover).</em></p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The Supreme Court will act on the administration's homelessness emergency application before February 15, 2027. <strong>Confidence: 70%</strong> <em>(high confidence — the application was filed Monday after the First Circuit refused to stay a district-court ruling, and emergency posture with a federal funding deadline typically produces a compressed timetable).</em></p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The year's capital kept reaching for bypasses — around a legislature, around a supply chain, around a stock that punished its amateurs.</p>
+</div>
+<div class="cluster">
+<h3>U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China (#29)</h3>
+<p>Manufacturers are racing to find alternatives for samarium, neodymium and dysprosium — materials that go into Tomahawk missiles, EVs, phones and chips and are "mostly found and processed in China." The fragile truce was put "in jeopardy" by Congress's near-unanimous vote to restrict advanced chip exports, which provoked outrage from China's commerce ministry.</p>
+</div>
+<div class="cluster">
+<h3>Singapore Charges Megaspeed in Nvidia Chip Diversion Case (#31)</h3>
+<p>Prosecutors filed the first criminal charges against Megaspeed, accusing it of conspiring to sell more than $160 million in servers containing Nvidia chips allegedly bought with criminal proceeds. The case sits on a scandal that began with Nvidia's chief executive acknowledging an affair with Megaspeed's former chief executive, Alice Huang, whom U.S. intelligence has linked to China's Ministry of State Security.</p>
+</div>
+<div class="cluster">
+<h3>How One Trader Tried to Ride Out the Nvidia Storm (#30)</h3>
+<p>Daniel Clay, 42, put about $23,000 into 125 Nvidia shares five days before Jensen Huang stepped down amid reports of affairs. He then traded frantically — 23 trades in a single day — and says he has realized losses of around $30,000, more than the initial position. His is the retail end of the year's most consequential AI equity.</p>
+</div>
+<div class="cluster">
+<h3>The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing (#7)</h3>
+<p>Brian X. Chen's consumer review of the year: AI agents finally worked, AI helped solve hard math problems and invent viruses — and AI coding may have contributed to November's widespread outages, while researchers question whether AI will break encryption. The year's lows came wrapped in the year's highs.</p>
+</div>
+<div class="cluster">
+<h3>A Father, a Son and the Stick Shift That Thawed Their Icy Relationship (#32)</h3>
+<p>The holdouts of the manual transmission, as automatics and EVs finish the job — told through a father, a son, and the gear lever that thawed them.</p>
+</div>
+<div class="cluster">
+<h3>Prediction</h3>
+<p>The semiconductor export-restriction bill becomes law on January 2, 2027 without the president's signature. <strong>Confidence: 90%</strong> <em>(near-certain — the bill passed Congress overwhelmingly and Trump said he would not sign it but would not veto it; a single bill with zero threatened vetoes and a ten-day presentment clock is the textbook path to signatureless enactment).</em></p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>From the Vatican to Middle Earth, the day's culture stories ask the same question — what a text or an office owes the person carrying it.</p>
+</div>
+<div class="cluster">
+<h3>The Man vs. the Pope: Leo XIV Is Still Sometimes Just Bob Prevost (#6)</h3>
+<p>Pope Leo tells audiences "the pope doesn't take sides," then adds, "Prevost has another opinion, but we won't do that now" — using his prepapal surname to preserve a private self inside the office of 1.4 billion Catholics. Sports fandom, the Times notes, is where the man most often surfaces.</p>
+</div>
+<div class="cluster">
+<h3>Bedtime Stories, Sermons and Other Things You Shouldn't Automate (#27)</h3>
+<p>Mary Harrington uses an AI engineer's viral proposal — train a voice to read his child a bedtime story — and the backlash that made him delete the post, to ask what gets lost when ritual is automated. Her answer comes from medieval monks, who treated the un-automatable hours as the ones that hold a person together.</p>
+</div>
+<div class="cluster">
+<h3>'Harry Potter' Used to Be Magic. Now It's Toxic. (#28)</h3>
+<p>With an HBO series premiering Christmas Day, Whitney Friedlander asks whether millennial parents can hand their children a story whose author, J.K. Rowling, has spent a decade campaigning against trans rights. The question has become coded: JD Vance hosted a Potter-themed Halloween party dressed as Dumbledore.</p>
+</div>
+<div class="cluster">
+<h3>The British Museum Had a Bayeux Tapestry Bounce. Now What? (#37)</h3>
+<p>The museum has a sold-out Bayeux Tapestry show — a once-in-1,000-years loan — three years after a fired curator was accused of selling artifacts on eBay. Director Nicholas Cullinan and board chair George Osborne are trying to convert the goodwill into a turnaround.</p>
+</div>
+<div class="cluster">
+<h3>'Hamilton' Says It's Not Being Allowed to Tour China (#39)</h3>
+<p>Producers say confirmed engagements in Shanghai and Beijing for next spring have not been approved, a Hong Kong run next fall was scuttled, and preliminary approvals in three other cities were withdrawn — with no explanation from Chinese authorities. The show has played Abu Dhabi, Auckland, Calgary, Cardiff, Singapore and Sydney.</p>
+</div>
+<div class="cluster">
+<h3>The Wild Wild West, Puccini Style, Returns to the Met Opera (#38)</h3>
+<p>Richard Jones — booed in London in 1994 for a latex-suited Wagner "Ring" — brings a straightforward "La Fanciulla del West" to the Met on New Year's Eve, with cowboy hats, barroom brawls and pistols.</p>
+</div>
+<div class="cluster">
+<h3>Best Theater Performances of 2026 (#40)</h3>
+<p>The critics' picks for the year's standout stage work.</p>
+</div>
+<div class="cluster">
+<h3>When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory (#41)</h3>
+<p>After his first day on set, Carrey kicked a hole in the wall and told Ron Howard he couldn't do the movie; the makeup took more than eight hours and the costume felt like being "buried alive." The film is a "good-bad" classic, rewatched for exactly the reasons it is ridiculous.</p>
+</div>
+<div class="cluster">
+<h3>Fraternity Sued by Cornell's Jane Doe Had an Adviser. Where Was He? (#42)</h3>
+<p>Rob Shuck spent 13 years as a Cornell student, most of them living in the Chi Phi fraternity basement — a 52-year-old cult figure who filled the living room with 2,500 cubic feet of foam peanuts for balcony back-flips. In 2024, roughly 17 years after he left, a Cornell student reported being assaulted at the fraternity, which is now the subject of a lawsuit.</p>
+</div>
+<div class="cluster">
+<h3>What We Learned in 2026 (#44)</h3>
+<p>Patrick Healy's year-end letter reports what readers said they found most valuable in Times journalism — from Trump to Nvidia to Artemis II — against a backdrop of declining public trust in media.</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Dream science, a chemist who called his work creative play, a poisoned stone tip 125,000 years old, and the year's one big cancer advance.</p>
+</div>
+<div class="cluster">
+<h3>Why Do We Dream? (#8)</h3>
+<p>Susan Dominus reports on researchers asking not only what dreams mean but why the species evolved to have them. Adam Haar Horowitz — whose nightmares as an 8-year-old were addressed by his mother whispering stories of three guardian rabbits — now studies whether dreams can be manipulated at MIT.</p>
+</div>
+<div class="cluster">
+<h3>George M. Whitesides Has Died. He Treated Chemistry as Creative Play. (#33)</h3>
+<p>Among the most cited chemists in history, Whitesides built a medical lab on paper, flexible robots powered by puffs of air, and a foam that stops bleeding. He held more than 130 patents and won nearly every major chemistry prize except the Nobel, which he met with "Who cares?" His view: "Much of what goes on in an academic laboratory is creative play."</p>
+</div>
+<div class="cluster">
+<h3>The 26 Coolest Scientific Achievements of 2026 (#34)</h3>
+<p>The year's list spans math, medicine, archaeology, physics, AI and materials science. Among the standouts: daraxonrasib, a drug that shuts down a mutated protein long considered "undruggable" and extended the lives of pancreatic cancer patients — described as possibly the most significant advance in cancer treatment in 15 years.</p>
+</div>
+<div class="cluster">
+<h3>Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons (#35)</h3>
+<p>Stone points from an ancient Saudi lake bed date to about 125,000 years ago and appear to have been dipped in fast-acting poison — pushing back the earliest known chemical weapons by roughly 65,000 years, against 60,000-year-old poisoned quartz arrowheads found in South Africa.</p>
+</div>
+<div class="cluster">
+<h3>Can Diet Weaken, or Strengthen, Mental Health? (#36)</h3>
+<p>A review of the evidence on eating patterns and mental health: which appear protective, which appear harmful, and how much of the popular claim that food "is" mood the research supports.</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>U.S. conducts at least one more strike on Cuba before Jan 31, 2027</td><td>68%</td><td>Trump explicitly would not rule out further action ("we're not finished"); 2 prior 2026 campaigns (Venezuela, Iran) extended past their first night</td></tr>
+<tr><td>2</td><td>No direct U.S.–Iran negotiations before Feb 1, 2027</td><td>76%</td><td>Dec. 5 letter fizzled; no identified counterpart in Tehran; mediators Qatar and Pakistan discarded; Hormuz attacks continue</td></tr>
+<tr><td>3</td><td>House Democrats force a recorded war-powers vote or hearing on Cuba before Feb 28, 2027</td><td>75%</td><td>Speaker Jeffries from Sunday; 3 forced-vote episodes against the speaker this Congress; Lee and Young cross-party demands</td></tr>
+<tr><td>4</td><td>Supreme Court acts on homelessness emergency application before Feb 15, 2027</td><td>70%</td><td>Filed Monday after First Circuit stay refused; $4B program (incl. $1.3B treatment reserve) held blocked</td></tr>
+<tr><td>5</td><td>Chip export-restriction bill becomes law Jan 2, 2027 without signature</td><td>90%</td><td>Overwhelming passage, zero veto threat ("won't sign, won't veto"), 10-day presentment clock</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>一、法律可执行性：32枚炸弹，没有一张授权书</strong></p>
+<p>对古巴的空袭，最要紧的不是炸弹，是程序。国会没有收到预先通知，没有AUMF，没有宣战——杰弗里斯说"没有向国会和人民提交任何证据"，共和党的李参议员、杨参议员跟民主党人一起要听证会。底层逻辑是：主权信用（sovereign credit）的第一根支柱是 legal enforceability。当战争权可以绕开立法机构、证据可以在事后用 Truth Social 的照片补发，那么"规则"就不再是约束，而是<strong>术</strong>。这也解释了为什么《纽约时报》自己的视觉调查能拆掉总统的证据——制度熵增的时候，唯一还愿意做验证的，是花钱养着的调查室。</p>
+<p><strong>二、军事触达：物理天花板已经写进空军自己的报告</strong></p>
+<p>今天真正的头版数字不是32，是<strong>5到10年</strong>。空军委托兰德的《"史诗之怒"行动的经验教训》承认：伊朗战争头40天就把offensive weapons打到要五到十年才能补回，而这是要留着打中国的量。算一下：40天消耗了5到10年的产量，等于战场跑在补给的45到90倍上；一个月战争烧掉9到18个月的工业产出。这就是我说的<strong>物理天花板</strong>——不是政策选择，是产能约束。同一天，五角大楼还要在古巴开第三条战线。</p>
+<p><strong>三、民本主义的账本：550亿给农场主，食品券在缩，新墨西哥靠油钱发普惠托育</strong></p>
+<p>550亿美元创纪录的农业直接补贴，和拉斯维加斯一家杂货店老板自掏腰包替顾客垫账——是同一张预算表的两次读法。民本主义政治经济学的核心单位是"民"，不是资本：补贴按"地"分配，食品券按"需"分配；前者加码，后者收缩。而新墨西哥州750亿美元的主权基金、今年分掉30亿、十年许诺500亿，用来做免费托育和免费大学——钱来自油气，而油气价格被伊朗战争推高。这不是福利社会主义，这是<strong>资源租金的再分配</strong>，它的抵押品是战争溢价和商品周期，属于结构性两难。</p>
+<p><strong>四、两个不对称：台湾的折价，与财团的替代</strong></p>
+<p>特朗普两次说"台湾是中国的一部分"，同时冻结140亿美元军售——用一句话把一个50年的模糊承诺折价出售，这不是战略，是<strong>变现</strong>。另外，盖茨把100亿美元放进一家新非营利机构，可以游说外国政府、可以做超级政治行动委员会。当国家预算被绕开，私人资本就开始承担主权功能——这是平行体系之外的第三条路：<strong>私人化的主权</strong>。</p>
+<p><strong>结论：</strong> 三根支柱——法律可执行性、军事触达、政治稳定——今天在同一条头版上出现裂纹：法院在挡 homelessness 的改法，新加坡在替美国执法，空军在写自己的检讨。市场永远是滞后指标。真正的信号不在纳指，在<strong>那份80页的报告、那张没有签名的授权书、和那家锁着办公室门的杂货店</strong>。</p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p>各位朋友，今天聊一聊12月29号的《纽约时报》。</p>
+<p><strong>一、这个事情其实很简单：美国的军事工业和它的嘴，已经不同步了</strong></p>
+<p>你们看啊，空军自己委托兰德写了一份报告，80页，讲伊朗战争头40天：弹药估算严重不足，打完了要<strong>五到十年</strong>才能补回来，而且这个量本来就是留着对中国用的。你们记不记得我一直讲"工业化本体论"？霸权不是靠嘴硬维持的，是靠工厂里的机器、实验室里的技术和老百姓的饭碗撑起来的。一个连弹药补充都要五到十年、还得看中国稀土的军工体系，却在同一天又去炸古巴——<strong>这不是强大，这是焦虑</strong>。美国人现在很焦虑，因为它的底气在工厂里已经空心化了。</p>
+<p><strong>二、为什么打古巴？说给国内听，不是说给哈瓦那听</strong></p>
+<p>古巴现在大约二十架军机，基本没有海军，被封锁了一年，停电、缺药、物价飞涨。《纽约时报》的视觉调查看了总统发的照片，说这些无人机是短程中程，威胁的是关塔那摩，不是美国本土——用前南方司令部官员的话说，顶多是"骚扰"。那为什么打？因为迈阿密的古巴裔在敲锅、抽雪茄、喊特朗普和鲁比奥的名字。这是<strong>打给选民看的</strong>，不是打给古巴看的。特朗普欺软怕硬——你对硬的他谨慎，对软的他火力全开。可是国会没被通知，共和党自己的参议员都在问："为什么不等授权？" 这就麻烦了：家里还没吵完就出门打架，饭店老板菜还没炒好先掀桌子。</p>
+<p><strong>三、台湾那句话，才是今天最重的一颗炸弹</strong></p>
+<p>他两次说台湾是中国的一部分，还发帖说"芯片几乎都产自中国（台湾！）"，同时冻结140亿美元军售。各位，半个世纪的战略模糊，被一句话换掉了。为什么现在？因为贸易战没赢，芯片法案被国会压倒性通过，稀土在我们手里，弹药在报告里短缺——他手上实的东西不多了，只能拿虚的来换。这就是<strong>战略相持阶段</strong>的典型表现：双方互有攻守，美国开始在叙事上让步，因为物质上顶不住了。</p>
+<p><strong>四、两个小信号，别漏了</strong></p>
+<p>一是新加坡起诉 Megaspeed，涉及1.6亿美元英伟达芯片——<strong>美国喊规则，小国替它执法</strong>，这说明它的联盟管理也在外包。二是《汉密尔顿》在中国巡演拿不到批文，上海、北京、香港全停，三部剧的初审被撤回。文化这扇门，和资本的流向，走的是相反的方向。</p>
+<p><strong>我们赢了什么？</strong> 不是赢在一句话上，是赢在<strong>时间</strong>上：对手的弹药要五到十年，我们的工业体系天天在出汗。中国要做的就是把自己的事情做好——把芯片、把稀土、把内需一件件做扎实。东升西降，不是口号，是产能表上的数字。</p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p>如果把今天这份《纽约时报》看作一个系统，它的核心问题是：<strong>美国这台机器上，有三条回路同时在漏气——弹药的、财政的、结算的。</strong></p>
+<p><strong>一、弹药的供应链：单点故障写在一颗钐钴磁铁里</strong></p>
+<p>空军委托兰德的报告说，伊朗战争头40天打掉的进攻性弹药，要<strong>五到十年</strong>才能补足到能与中国作战的水平。工程师看这句话，第一反应不是"打得多猛"，而是"<strong>补给回路的时间常数是十年的量级</strong>"。再看同一天的产业新闻：钐（samarium）、钕、镝——汤姆霍克导弹要用的，电动汽车、手机要用的——"主要在中国开采和加工"。所以这不是弹药问题，是<strong>整个系统的冗余度问题</strong>：补给的瓶颈卡在对手手里，这属于典型的 single point of failure。特朗普一边说"台湾是中国的一部分"、冻结140亿美元军售，一边又拒绝签署限制芯片出口的法案却又放行——这是想在两条回路之间找套利，但物理规律不认套利。</p>
+<p><strong>二、财政的旁路：6000亿级的美元环流，靠"绕道"维持</strong></p>
+<p>今天几条看似无关的钱：TikTok 3亿美元和解金，司法部说是"账号写错了"，参议院民主党人说"是政府指示汇的"——钱进了一个给白宫舞厅和凯旋门工程供血的公园管理局账户，没有经过拨款程序。盖茨把100亿美元放进一家新非营利机构，可以游说外国政府、可以做超级政治行动委员会。新墨西哥州把750亿美元主权基金今年派发30亿，十年许诺500亿，全靠油气——而油价被伊朗战争推高。这三笔钱是同一个动作：<strong>当正规的财政阀门被卡住，资金就走旁路</strong>。美元环流（dollar circulation）之所以能维持到今天，靠的正是这种"侧门"的畅通。问题是：旁路一旦成为主路，审计就失效，法定货币的信用基础就转向私人信用——这就是货币发行权被稀释的开始。</p>
+<p><strong>三、金融高边疆：新加坡在执法，美国在立法，中国在补链</strong></p>
+<p>新加坡起诉 Megaspeed，指控其倒卖超过1.6亿美元的英伟达服务器——第一次刑事指控。这就是我讲的"金融高边疆"：结算与出口管制的基础设施，比航母更接近真正的战场。美国国内的芯片法案压倒性通过、总统不签也不否决，1月2日自动生效——这是<strong>规则在被绕过一遍之后，又被重新装上</strong>。而美国企业的对策是找稀土本土来源：这是一条正路，因为<strong>物以稀为贵乃是投资的天道</strong>——供应链的稀缺定价权，最终会从金融层回到物质层。</p>
+<p><strong>四、散户的30,000美元：系统把风险倒给了最末端的人</strong></p>
+<p>一个42岁的密歇根除雪工人，用两万三千美元买了125股英伟达，在CEO因私事辞职后的五天里做了23笔交易，最后亏掉约三万美元——超过本金。这就是系统末端的"反馈回路"：信息与流动性最快的市场，损失最快的是最后知道的人。2008年是房贷，今天是AI股票。<strong>如果一个系统的风险总是从最弱的节点开始泄压，这个系统的设计者从来没打算修理它，只打算出口它。</strong></p>
+<p><strong>结论：</strong> 这不是古巴的问题，不是伊朗的问题，也不是加密货币的问题，这是<strong>整个系统的产能、财政与结算三条回路同时出现瓶颈</strong>的问题。三变六反，我们正在"六反"的中段：每一次以为的胜利，都是下一次反噬的抵押品。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Tuesday, December 29, 2026 (2026-12-29)</p>
+    <p>Prepared from 44 stories across the December 29, 2026, New York Times print edition and homepage, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
