@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NYT Briefing — December 31, 2026 (Thursday)</title>
+<style>
+
+:root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a26; --accent: #c8a84e; --accent-dim: #a8882e; --text: #ffffff; --text-dim: #8888aa; --border: #2a2a3a; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Georgia','Noto Serif SC','PingFang SC',serif; line-height: 1.7; font-size: 16px; }
+.hero { position: relative; min-height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0a0a1a 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.6) 100%); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 900px; }
+.hero h1 { font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.75rem; text-shadow: 0 0 40px rgba(200,168,78,0.3); }
+.hero-subtitle { font-size: 1.1rem; color: #d0d0e0; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.hero-meta { font-size: 0.95rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section-title { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; }
+.cluster { background: var(--surface); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.cluster h3 { color: #c8a84e; margin-bottom: 0.75rem; font-size: 1.1rem; }
+.cluster p { line-height: 1.8; color: #ccc; margin-bottom: 0.9rem; }
+.cluster p:last-child { margin-bottom: 0; }
+.cluster ul { margin: 0.5rem 0 0 1.25rem; color: #d0d0e0; }
+.cluster li { margin-bottom: 0.5rem; line-height: 1.7; }
+.observer-card { background: #111; border-radius: 12px; padding: 1.5rem; margin: 1rem 0; border-left: 4px solid #c8a84e; }
+.observer-card.zhai { border-left-color: #8b2252; }
+.observer-card.jin { border-left-color: #e74c3c; }
+.observer-card.song { border-left-color: #3498db; }
+.observer-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.observer-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #c8a84e; color: #0a0a0f; }
+.observer-card.zhai .observer-icon { background: #8b2252; color: #fff; }
+.observer-card.jin .observer-icon { background: #e74c3c; color: #fff; }
+.observer-card.song .observer-icon { background: #3498db; color: #fff; }
+.observer-body p { line-height: 1.8; margin-bottom: 0.8rem; color: #c0c0d0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+th { background: var(--surface); color: var(--accent); }
+tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+td { color: #c0c0d0; }
+.footer { text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+@media (max-width: 600px) { .container { padding: 1rem; } .cluster { padding: 1rem; } .observer-card { padding: 1rem; } table { font-size: 0.8rem; } th,td { padding: 0.4rem; } }
+
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hero-content">
+<h1>NYT Daily Briefing</h1>
+<p class="hero-subtitle">U.S. strikes Cuba and explains why · Cuba's military barely has an air force · Venezuela's democracy deferred · Trump weighs new strikes on Iran · Russia hits Ukraine before a truce</p>
+<p class="hero-meta">Thursday, December 31, 2026</p>
+</div>
+</section>
+
+<div class="audio-bar" style="max-width:900px;margin:0 auto;padding:1.25rem 1.5rem 0;text-align:center">
+<span style="display:block;color:#c8a84e;letter-spacing:.08em;font-size:.95rem;margin-bottom:.6rem">🎧 Listen to this briefing</span>
+<audio controls preload="none" src="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-31.mp3" style="width:100%;max-width:520px"></audio>
+<div style="margin-top:.6rem"><a href="https://github.com/fli-rpx/news_briefing/releases/download/briefing-audio/nyt_briefing_2026-12-31.mp3" download style="color:#d0d0e0;font-size:.85rem">Download MP3</a></div>
+</div>
+<div class="container">
+
+<h2 class="section-title">Cluster 1: Geopolitics &amp; International Affairs</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>A strike is easy; the day after is not — and this week the paper printed the day-after file for Cuba, Venezuela and Iran side by side.</p>
+</div>
+<div class="cluster">
+<h3>The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred (#1)</h3>
+<p>One year after U.S. commandos captured Nicolás Maduro, Trump has sidelined opposition leader María Corina Machado in favor of Delcy Rodríguez, an unelected holdover of the overthrown government. The president's first remark on her arrival — "Oh, there's my girlfriend" — is the paper's shorthand for a country operating as "a de facto U.S. client state." The gains are oil deals and back-channel contracts; the cost is an election that Washington now has little reason to hold.</p>
+</div>
+<div class="cluster">
+<h3>Cuba's Military Was Once Feared. Now It Struggles Just to Get Fuel. (#3)</h3>
+<p>Former officials describe a threadbare force whose "boats don't float, their planes don't fly," with officers retiring or dead. Trump justified Monday's strike on the Port of Havana by saying Cuba was developing drones to strike the United States — a claim the paper notes would be "a surprising leap for a military that barely has an air force." Juan Cruz, once Trump's top Latin America official at the N.S.C., supplied the quote of the day (#50).</p>
+</div>
+<div class="cluster">
+<h3>U.S. Cites Cuba's Ties to Russia and China, but Trump Befriends Their Leaders (#18)</h3>
+<p>The strike was justified because Cuba had become "a landing base for the adversaries or potential adversaries." The same week, the president said "we're sort of getting along pretty well with other parts of the world, in terms of the adversaries we talk about." The contradiction is not hidden; the paper reports he seemed to acknowledge it.</p>
+</div>
+<div class="cluster">
+<h3>Long Before Castro, Dictators Ruled Cuba (#17)</h3>
+<p>Cuban Americans celebrated Monday's strike as a step toward a free Cuba. Historians note the Batista years were also a dictatorship — one that ordered "the murders, torture and imprisonment of opponents" and blocked anything that would "disrupt American profits." The romance of pre-1959 Havana is a story about American tourists, not Cuban citizens.</p>
+</div>
+<div class="cluster">
+<h3>Regime Change? Here's What Young Cuban Americans Are Saying. (#19)</h3>
+<p>Cuban Americans who have never set foot on the island stayed up until dawn watching reports of strikes on a Havana naval shipyard, then gathered to celebrate at Versailles in Miami. Their expectation of democracy is the war's political promise, and no one in the reporting is describing a plan to deliver it.</p>
+</div>
+<div class="cluster">
+<h3>Trump Weighs New Round of Major Strikes Against Iran (#21)</h3>
+<p>After weeks of attacks on shipping in the Strait of Hormuz and no diplomatic response from Tehran, Trump is "seriously weighing" renewed major strikes — but has pulled back "at several points this year." Officials say there is "no reason to believe" bombing would bring Iran to the table or stop the Hormuz attacks. The dynamic has flipped with Israel's new government under Prime Minister Gadi Eisenkot: the pressure now comes from Washington, not Jerusalem.</p>
+</div>
+<div class="cluster">
+<h3>Russia Strikes Ukrainian Cities Hours Before a Truce, Again (#4)</h3>
+<p>Russia fired 55 missiles and 40 drones at Ukraine in the hours before a temporary ceasefire, knocking out power across at least nine regions and reducing nuclear plant output. Fifteen missiles evaded air defenses. 220 miners were trapped at Kryvyi Rih before being freed. The barrage before a truce is now a pattern, not an accident.</p>
+</div>
+<div class="cluster">
+<h3>Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles (#24)</h3>
+<p>Turkey says it has removed the Russian S-400 system whose 2017 purchase cost it the F-35. A decade of alliance friction resolves into a simple trade: a missile it never fired for access to fifth-generation jets.</p>
+</div>
+<div class="cluster">
+<h3>Lawyer Is Said to Have Used Sex to Target U.S. Diplomats for China (#2)</h3>
+<p>The Justice Department is investigating how Tingting Liu, an attorney at WilmerHale, cultivated sexual relationships with American diplomats in Beijing "at the behest of Chinese intelligence." The firm was warned in 2024 and quietly fired her; she flew to Thailand and abruptly left this week, possibly for China. The embassy, one of the most sensitive U.S. posts, is the access that mattered.</p>
+</div>
+<div class="cluster">
+<h3>We Already Know How to Open Cuba (#36)</h3>
+<p>Rubén Gallo's op-ed closes the week's Cuba argument with an image: Torre K, a 40-story luxury hotel opened in 2025 and shuttered in March, standing empty over Havana. If Cuba is to be "opened," the column implies, the question is whether the mechanism is tourism and capital, not airstrikes.</p>
+</div>
+<div class="cluster">
+<h3>Prediction 5</h3>
+<p>Washington will not press for Venezuelan elections in 2027. <em>(Rationale: the administration has sidelined Machado, and Trump has signaled he would be "happy" for Ms. Rodríguez to run the country indefinitely — #1.)</em> <strong>Confidence: 75%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Cluster 2: US Politics &amp; Domestic Policy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>Everything legislated in 2025 has an effective date, and almost all of them land on Friday.</p>
+</div>
+<div class="cluster">
+<h3>Hospitals Expect 'Chaos and Confusion' With New Medicaid Mandate (#8)</h3>
+<p>Work requirements mandated by Congress and Trump begin Jan. 1; the rules are opaque enough that a caregiver in Indianapolis cannot tell whether her part-time hours qualify. Nicole Harper, CFO of Eskenazi Health: "I expect there to be a lot of chaos and confusion." CMS says "work, in turn, will protect their health"; the CBO projects nearly five million people uninsured by 2034, and 30 states plus D.C. are in scope.</p>
+</div>
+<div class="cluster">
+<h3>Under Trump, Efforts to Dispose of Military Explosives Have Stalled (#26)</h3>
+<p>The Army blew up tons of degraded, decades-old explosives in Iowa last month, prompting calls for safer disposal. Its plan for exactly that was due late 2025 and has slipped, along with a Biden-era environmental overhaul. This is a logistics failure with a catastrophic downside.</p>
+</div>
+<div class="cluster">
+<h3>Judge Frees Nurse Detained and Hidden in ICE's System (#29)</h3>
+<p>Ann Lawani, a palliative-care nurse who trained hundreds of nurses in California, was released in Louisiana after a federal judge ruled her detention unlawful. She had been held more than three months, including Thanksgiving and Christmas, and was described by her lawyer as "hidden" in the system.</p>
+</div>
+<div class="cluster">
+<h3>The D.S.A. Extols the Cuban Government, and Some Democrats Wince (#20)</h3>
+<p>The Democratic Socialists of America called the strike illegal and then called Cuba "an example for countries in the Global South that sovereign development is possible." Ritchie Torres asked what planet the group lives on; Tom Suozzi tried to hold the anti-war and anti-regime positions at once. The party's Cuba fault line is now public.</p>
+</div>
+<div class="cluster">
+<h3>Governing by Video: Mamdani Casts Himself as the Star of His First Year (#33)</h3>
+<p>The mayor blocked 30 minutes to film a 68-second clip outside 220 Central Park South taking credit for Hochul's second-home tax proposal. It drew more than 53 million views on X. Governing by clip is cheap, fast, and — as the piece notes — a way of bypassing the council.</p>
+</div>
+<div class="cluster">
+<h3>Chief of Troubled Queens Hospital Is Out After Hochul Orders Inquiry (#34)</h3>
+<p>The CEO of St. John's Episcopal Hospital departed "effective immediately" after two state citations for putting pregnant women at risk and an inquiry ordered by the governor. A board, unlike an agency, can fire someone in a day.</p>
+</div>
+<div class="cluster">
+<h3>Jury Will Not Be Sequestered During Lindsay Clancy Retrial, Judge Says (#31)</h3>
+<p>Judge William Sullivan denied the sequester motion and refused to bar pink clothing worn by supporters — the second trial of the former nurse is being run as a normal trial, against intense public interest.</p>
+</div>
+<div class="cluster">
+<h3>Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry (#32)</h3>
+<p>Leaders of the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California say the shooting that killed one man and wounded five had nothing to do with the temple: "We don't know what grievance led to this incident."</p>
+</div>
+<div class="cluster">
+<h3>How Cold-Case Detectives Turn DNA Into Solved Crimes (#30)</h3>
+<p>Investigative genetic genealogy — the technique that unmasked the Golden State Killer in 2018 — works on a discarded cigarette or coffee cup and a curious distant relative. The paper's point is arithmetic: "essentially no one is genetically anonymous."</p>
+</div>
+<div class="cluster">
+<h3>Adam Hamilton Eyes a Different Sort of Ministry in Congress (#28)</h3>
+<p>Kansas' first Democratic senator in nearly a century was preaching nine Christmas Eve services days before being sworn in. His framing — a pastor's, not a legislator's — is the unusual note in an otherwise conventional profile.</p>
+</div>
+<div class="cluster">
+<h3>Trump Doesn't Talk About Future Generations. It's Weird. (#35)</h3>
+<p>David Litt, a former Obama speechwriter expecting his first child, notices that politicians have stopped addressing tomorrow's Americans. It is a small, pointed observation about the shrinking time horizon of American politics.</p>
+</div>
+<h2 class="section-title">Cluster 3: Business, Tech &amp; Economy</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The year ends with three ledgers being read aloud: the Fed's minutes, the charts of 2026, and the settlement checks.</p>
+</div>
+<div class="cluster">
+<h3>Fed Officials Said Progress on Taming Inflation Had 'Stalled' (#39)</h3>
+<p>The Fed raised rates unanimously on Dec. 8–9 to 4.00–4.25%, and the minutes released Wednesday say "most participants assessed that progress on lowering inflation… had stalled." Members were willing to tolerate "some deterioration in the job market." CPI ran 3.7% in November; core 2.9%; and core PCE has been above target since March 2021.</p>
+</div>
+<div class="cluster">
+<h3>The Fed, A.I. and Other Big Questions for 2027 (#40)</h3>
+<p>The dot plot shows at least two more hikes; the terminal rate lands at 4.50–4.75%, below summer 2024. Brent surged over 50% to more than $110 three weeks into the Iran war and now trades near $85; Goldman's year-end 2027 target is $78. Bank of America and Deutsche Bank both expect continued tightening.</p>
+</div>
+<div class="cluster">
+<h3>From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026 (#9)</h3>
+<p>The war began Feb. 28, eight weeks after Maduro's seizure was announced; gasoline peaked near $4.50 a gallon in mid-May and diesel ends the year up 32%. November was the eighth straight month wages failed to keep up with prices. For the first time in three years, Wall Street and Main Street agree — both are on edge.</p>
+</div>
+<div class="cluster">
+<h3>Snap Will Pay $350 Million and Change App Over Social Media Addiction Claims (#6)</h3>
+<p>Snapchat's parent settled with 39 attorneys general and will limit teen usage and addictive features. The industry has now paid more than $19 billion across the year's suits, with thousands of individual cases still pending — a litigation regime modeled on tobacco.</p>
+</div>
+<div class="cluster">
+<h3>How Elon Musk Copied Anthropic's A.I. and Got Caught (#10)</h3>
+<p>For more than a year, SpaceX engineers used Anthropic's Claude to train Grok, working around each block until Anthropic's leadership complained and access was "disabled effective immediately" last month. Projects involving hundreds of workers were shut down. Distillation is widespread industry practice and banned by the terms of service.</p>
+</div>
+<div class="cluster">
+<h3>HBO's 'Harry Potter' Is a Huge Hit. The J.K. Rowling Boycott Is Not. (#37)</h3>
+<p>The first two episodes drew 46.8 million viewers worldwide in three days, over Christmas. Calls to boycott the author's views on transgender rights did not dent it. The franchise outlived the argument about its creator.</p>
+</div>
+<div class="cluster">
+<h3>Help! Air Canada Got Me to Europe, Then Stranded Me There. (#38)</h3>
+<p>A consumer column on a carrier that delivered a traveler to Europe and then abandoned the return leg. It is the year's recurring travel complaint in miniature.</p>
+</div>
+<div class="cluster">
+<h3>Prediction 1</h3>
+<p>The Fed will raise rates at least twice in 2027 before ending the cycle. <em>(Rationale: the December dot plot shows at least two increases, and both Bank of America and Deutsche Bank expect continued tightening — #40.)</em> <strong>Confidence: 72%</strong> (high confidence)</p>
+</div>
+<div class="cluster">
+<h3>Prediction 2</h3>
+<p>Brent crude will end 2027 above $78 a barrel. <em>(Rationale: Goldman's year-end 2027 target is $78; Brent trades near $85 now, with a war risk premium and OPEC capacity unresolved.)</em> <strong>Confidence: 60%</strong> (moderate confidence)</p>
+</div>
+<h2 class="section-title">Cluster 4: Culture &amp; Society</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The year's last edition is a set of year-end lists, and the lists are where authorship, attention and memory get settled.</p>
+</div>
+<div class="cluster">
+<h3>Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use (#44)</h3>
+<p>Gay, defending The Rumpus: "To date only writers of color have been accused and the accusers have all been white women. I hate A.I. but I hate witch hunts even more." A Ph.D. candidate then identified herself as a complainant. The argument is now about who has standing to accuse, not about the sentence in question.</p>
+</div>
+<div class="cluster">
+<h3>A.I. and Trad Wives Made Their Mark on a Momentous Year for Books (#43)</h3>
+<p>Best-seller lists were dominated by fairies, dragons and trad wives; self-published books and audiobooks grew. With no dominant trend, booksellers came no closer to predicting what a distracted public wants.</p>
+</div>
+<div class="cluster">
+<h3>50 Fascinating Facts of 2026 (#11)</h3>
+<p>The Times Insider year-end list — the annual ritual of turning twelve months into trivia. It closes the year by making it an object.</p>
+</div>
+<div class="cluster">
+<h3>The Animals Who Took the Spotlight, and Stopped Our Scrolling, in 2026 (#16)</h3>
+<p>Fiona the hippo, Punch the monkey and others that briefly captured a scrolling public. Attention, not importance, is the selection criterion — and the paper knows it.</p>
+</div>
+<div class="cluster">
+<h3>America's Tiniest Newspaper Comes in an Egg Carton (#15)</h3>
+<p>A newspaper small enough to arrive in an egg carton: the year's most literal story about the shrinking economics of local print.</p>
+</div>
+<div class="cluster">
+<h3>Alain Carpentier Has Died. His Surgical Innovations Saved Millions. (#14)</h3>
+<p>The French surgeon who developed animal-tissue heart valves and later an artificial heart died Dec. 1 at 93. Macron: he "embodied a certain idea of science — demanding, visionary and profoundly human."</p>
+</div>
+<div class="cluster">
+<h3>10 Years in, Cohen and Cooper Are Still Live (and Tipsy) in Times Square (#12)</h3>
+<p>A decade of the New Year's Eve broadcast, with the hosts still on air and still drinking. It is a New Year's ritual about the durability of a format, not the event.</p>
+</div>
+<div class="cluster">
+<h3>A Breakout the Very First Time He Stepped on Set (#13)</h3>
+<p>A profile of a young actor whose first time on a film set became a breakout. A small discovery story to close the cultural year.</p>
+</div>
+<div class="cluster">
+<h3>A History of Dance in 20 Seconds (#45)</h3>
+<p>A short-form history of dance — the year in which the form fits the medium.</p>
+</div>
+<div class="cluster">
+<h3>The Best TV Pairs of 2026 (#41), Best Animated Shows and Movies of 2026 (#42) and The Best Breakup Lines of 2026 (#46)</h3>
+<p>Three of the year's lists — television duos, animation, and the language of romantic endings. Each is a small argument about what the year's culture was actually about.</p>
+</div>
+<div class="cluster">
+<h3>They Help the Rich Feel Rich (#47)</h3>
+<p>A report on the household staff who manufacture the texture of wealth for Los Angeles clients. It is the year's class story told through service work rather than tax tables.</p>
+</div>
+<div class="cluster">
+<h3>Sifting Through Other People's Stuff, He's Getting a Degree in Real Life (#48)</h3>
+<p>A man builds a degree out of other people's discarded possessions. It is a story about what a life can be assembled from, and — quietly — about who throws things away.</p>
+</div>
+<div class="cluster">
+<h3>Prediction 3</h3>
+<p>HBO will renew its Harry Potter adaptation for another season. <em>(Rationale: 46.8 million viewers worldwide in the first three days, across two episodes — among the largest openings HBO has reported.)</em> <strong>Confidence: 88%</strong> (near-certain)</p>
+</div>
+<h2 class="section-title">Cluster 5: Science, Health &amp; Environment</h2>
+<div class="cluster">
+<h3>Thematic Hook</h3>
+<p>The physical world is delivering its bills while the policy world is still writing its rules.</p>
+</div>
+<div class="cluster">
+<h3>The Trump E.P.A.'s Most Significant Rollbacks This Year (#27)</h3>
+<p>The agency has completed "the biggest dismantling of America's environmental protections in half a century." Administrator Lee Zeldin has reframed its mission toward "lowering the cost of buying a car" and heating. The party that created the E.P.A. under Nixon has spent the year unwinding it.</p>
+</div>
+<div class="cluster">
+<h3>Evacuations Ordered in Los Angeles as Rain Bears Down (#7)</h3>
+<p>Hundreds were ordered out and thousands urged to leave as an atmospheric river hit hillsides "scarred by recent wildfires," with rain forecast through New Year's Day. Burn scars plus winter storms are the year's predictable disaster.</p>
+</div>
+<div class="cluster">
+<h3>Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again. (#22) and At a Mass Burial Site in Nepal, Some Families are Finding Closure (#23)</h3>
+<p>Four months after the Aug. 26 floods, bodies are still being identified — one family learned on Dec. 3 that a 1-year-old found in the water was their daughter. Thousands remain in temporary shelters, most homes unrebuilt.</p>
+</div>
+<div class="cluster">
+<h3>A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market (#5)</h3>
+<p>After a NYCHA pilot, plug-in heat pumps are going mainstream — a window air conditioner running in reverse. It is the rare climate story where the technology is cheaper than the status quo.</p>
+</div>
+<div class="cluster">
+<h3>Small Solar Hits a Big Roadblock (#51)</h3>
+<p>New York's governor vetoed a plug-in solar bill over safety concerns, and the commerce secretary's misleading video on the subject drew a fact-check. The cheapest residential solar option is stuck behind a veto.</p>
+</div>
+<div class="cluster">
+<h3>For Dying Patients, the Best Care Is the Sound of Her Voice (#25)</h3>
+<p>Shelly Lares sings to hospice patients in San Antonio, including one who had stopped eating and refused the hospital. The story has no policy hook; it has a sound.</p>
+</div>
+<div class="cluster">
+<h3>Taking GLP-1s on Your Trip? Here's What You Need to Know. (#49)</h3>
+<p>Practical guidance on traveling with GLP-1 drugs. Consumption advice for a class of medicine now ordinary enough to need logistics.</p>
+</div>
+<div class="cluster">
+<h3>Prediction 4</h3>
+<p>At least one U.S. state will see a measurable rise in its uninsured count by mid-2027 after the work requirements take effect. <em>(Rationale: CBO projects nearly five million newly uninsured by 2034; 30 states and D.C. implement Friday, and hospital CFOs describe rules they cannot yet apply.)</em> <strong>Confidence: 70%</strong> (high confidence)</p>
+</div>
+<h2 class="section-title">Predictions</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Prediction</th><th>Confidence</th><th>Rationale</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>The Fed raises rates at least twice in 2027</td><td>72%</td><td>December dot plot shows ≥2 hikes; BofA and Deutsche Bank expect more</td></tr>
+<tr><td>2</td><td>Brent crude ends 2027 above $78</td><td>60%</td><td>Goldman year-end 2027 target $78; Brent near $85 with war risk</td></tr>
+<tr><td>3</td><td>HBO renews the Harry Potter adaptation</td><td>88%</td><td>46.8M viewers worldwide in three days across two episodes</td></tr>
+<tr><td>4</td><td>At least one state posts a measurable rise in uninsured by mid-2027</td><td>70%</td><td>CBO: ~5M uninsured by 2034; 30 states + D.C. begin Jan. 1</td></tr>
+<tr><td>5</td><td>Washington does not press for Venezuelan elections in 2027</td><td>75%</td><td>Trump has said he would be happy for Rodríguez to run the country indefinitely</td></tr>
+</tbody>
+</table>
+<div class="observer-card zhai">
+<div class="observer-header">
+<div class="observer-icon">翟</div>
+<div><strong>翟东升</strong> (Zhai Dongsheng) — CDP Fellow, Renmin University</div>
+</div>
+<div class="observer-body">
+<p><strong>一、法律可执行性：古巴这场打击的正当性，是透支的</strong></p>
+<p>古巴一周之内经历了什么？星期一美国炸了哈瓦那港的军事设施，理由是"敌对势力的落脚点"。但同一份报纸的头版写着：古巴军队"船开不动、飞机飞不起来"，退役军官快退休了，连燃料都不够。你不能一边说对方没有还手能力，一边说对方在造能打到美国的无人机——这不是证据问题，是<strong>合法性弹药不足</strong>。主权信用货币论的第一支柱是legal enforceability，它不取决于你的舰队有多大，取决于别人愿不愿意相信你的规则。当理由需要反复修补，规则就开始折价。</p>
+<p>委内瑞拉是这张账单上的实物参照。一年前抓走马杜罗，一年后留下的不是民主，是"后门的交易和石油合同"，反对派领袖马查多被排除，一位民选之外的旧政权残余坐在总统府里。特朗普对着镜头说"那是我的女朋友"。<strong>这不是外交，这是所有权凭证的展示。</strong></p>
+<p><strong>二、民本主义的资产负债表：工资连续八个月跑输物价</strong></p>
+<p>11月CPI 3.7%，核心2.9%，工资连续第八个月没跟上通胀；柴油涨32%，汽油从战时峰值4.5美元回落但仍高出16%。联邦医保开个工作证明要求，1月1日生效，CBO说2034年多出近五百万人没保险。这一整套政策的共同点是：<strong>把成本转给家庭和企业，把时间卖给明年</strong>。民本主义政治经济学的分析单位是人，不是资本，也不是叙事。当上班的人要证明自己在上班才能看病，这份资产负债表就已经算不上健康了。</p>
+<p><strong>三、结构性两难：美联储已经承认自己的模型失效</strong></p>
+<p>12月8-9日一致加息到4.00%-4.25%，会议纪要白纸黑字："progress on lowering inflation had stalled"（抗通胀的进展停滞了），并且愿意容忍就业市场恶化。核心PCE自2021年3月就在2%以上——四年多，两个目标周期的长度。一边加息加重利息支出，一边不敢松手，这就是我说的结构性两难的教科书版本。</p>
+<p><strong>四、平行体系：土耳其用一套S-400换回了F-35</strong></p>
+<p>这不是投降，是定价。土耳其把2017年买来、从未发射的俄罗斯导弹系统退掉，换来美国隐身战机的采购资格。<strong>盟友们看的不是口号，是交换比。</strong> 同一个逻辑在中国身上正以另一种方式展开：一位在北京的美国律所律师被发现"受中国情报部门指使"，用私人关系接触美国外交官——这是金融高边疆之外的另一条战线，成本极低，穿透极深，且已经持续了至少两年才被发现。</p>
+<p><strong>结语：</strong> 市场是滞后指标。今天真正的信号不在道指，而在三点：一位执政者需要反复为一场打击找理由；一位央行行长承认通胀曲线停了四年；一个盟友发现自己的安全承诺可以用一套导弹换回来。<strong>这三件事加起来，就是主权信用在被逐步消费的证据。</strong></p>
+</div>
+</div>
+<div class="observer-card jin">
+<div class="observer-header">
+<div class="observer-icon">金</div>
+<div><strong>金灿荣</strong> (Jin Canrong) — Professor, Renmin University</div>
+</div>
+<div class="observer-body">
+<p>各位朋友，今天的头版很有意思。美国星期一炸了古巴，星期四还在解释为什么炸。你们看啊，为什么？</p>
+<p><strong>这个事情其实很简单：美国现在只敢打那些打不回来的国家。</strong></p>
+<p>古巴是什么情况？《纽约时报》自己写的：古巴军队曾经是拉美最强的军队之一，现在"船开不动、飞机飞不起来"，军官要么死了要么要退休，连燃料都不够。你打这样一个国家，还说是为了防它的无人机，这就好比——<strong>一个壮汉追着打了邻居家的老奶奶，然后说"她可能有凶器"。</strong> 特朗普对古巴的说辞是"敌对势力的落脚点"，可同一个星期他又说，跟俄罗斯和中国"相处得还不错"。这两个话放在一块儿，逻辑就露出来了：不是古巴威胁美国，是华盛顿需要一场胜利来交作业。</p>
+<p>伊朗就不一样了。伊朗能动霍尔木兹海峡，能让国际油价三周之内冲过110美元，能把这场战争拖了十个月。所以对伊朗，特朗普"多次认真考虑动武，然后又放弃"。为什么？<strong>因为伊朗有定价权。</strong> 美国这个国家非常认力量——你跟他讲道理他不听，你有还手的能力他就跟你谈。</p>
+<p><strong>第二，看看美国的工业底子。</strong></p>
+<p>今天报纸有条小新闻，我觉得比古巴重要得多：艾奥瓦州陆军上个月把几吨放了几十年的旧炸药炸掉了，因为没别的好办法。五角大楼"更安全的处理方案"原定2025年底完成，现在推迟了。你们记不记得B-52？1955年服役，今天还在飞，一摔就是八个人。<strong>这不是技术问题，这是工业化空心化的问题。</strong> 一个连自己堆了几十年的炸药都处理不了的国家，能打一场长期的、跨洋的战争吗？这就是百年大变局的物质基础在起作用。工业化本体论说的就是这个：霸权不是靠嘴硬维持的，是靠工厂里的机器、实验室里的技术和老百姓的饭碗撑起来的。</p>
+<p><strong>第三，西太平洋之外，中国在做什么？</strong></p>
+<p>今天有一条很值得注意：《纽约时报》挖出，一位在北京的美国大律所律师，被指"受中国情报部门指使"用私人关系接触美国外交官，2024年就被警告、被辞退，直到2026年司法部还在查。这说明什么？说明在金融、法律、信息这些美国引以为傲的领域，中国已经能进去了。<strong>这不叫对抗，这叫"你中有我，我中有你"。</strong> 搞情报跟做生意一样，成本低、周期长、不声张。</p>
+<p><strong>第四，盟友那边的小动作也很清楚。</strong></p>
+<p>土耳其把2017年买的俄罗斯S-400系统退掉了，为的是买美国的F-35。土耳其这个国家很有意思——当年买俄罗斯导弹挨了美国制裁，现在把导弹扔了又回来买飞机。<strong>这说明什么？说明美国这个市场还是最大的。</strong> 我们不要被"西方阵容强大"骗了，盟友之间算的都是账：安全上依赖美国，经济上不肯放弃中国，这就是大多数国家的自然状态。</p>
+<p><strong>最后说一句消费型经济。</strong></p>
+<p>HBO的《哈利·波特》三天在全球吸引了4680万观众，抵制JK·罗琳的声音一点用都没有。这说明美国还剩下什么优势？讲故事的能力，还有消费市场。<strong>但故事卖得动，不等于工厂造得出。</strong> 一个国家的自信如果只能靠旧故事、旧飞机和旧弹药库里翻出来的炸药撑着，那这个"百年未有之大变局"，方向已经很清楚了。</p>
+<p><strong>我们赢了。</strong> ——至少在把力气用对地方这件事上，中国不需要跟谁打一场打不赢的战争。</p>
+</div>
+</div>
+<div class="observer-card song">
+<div class="observer-header">
+<div class="observer-icon">宋</div>
+<div><strong>宋鸿兵</strong> (Song Hongbing) — Author, Currency Wars</div>
+</div>
+<div class="observer-body">
+<p><strong>一、把12月31日的头版当作一个系统来看，核心变量只有一个：加息。</strong></p>
+<p>12月8-9日美联储一致投票把联邦基金利率抬到4.00%-4.25%，会议纪要承认"降低通胀的进展已经停滞"，并且明确愿意容忍就业市场变差。核心PCE自2021年3月以来一直在2%以上——这不是一次性冲击，这是四年半的慢性病。</p>
+<p>如果你把美元环流看成一个系统，它的核心问题是：<strong>加息在收水，但美国自身的债务利息在放大。</strong> 美元环流需要的条件是——美国消费、别国生产、储备回流买美债。现在三个阀门同时出问题：能源冲击让通胀掉不下来（汽油一度4.5美元，柴油全年涨32%），工资连续八个月跑输物价（内需被侵蚀），而战争还在花钱。<strong>这叫反馈回路反转</strong>：过去是印钱→消费→回流，现在是加息→利息支出上升→财政更依赖发债→市场要求更高风险溢价。管子还是那根管子，压力换了方向。</p>
+<p><strong>二、石油美元这条老管道，正在被军事手段反复修补。</strong></p>
+<p>今年2月28日美国和伊朗开战，三周后布伦特原油涨过110美元，现在回落到85美元，高盛给的2027年底目标是78美元。注意这个价格逻辑：<strong>美国的军事行动并不能让油价长期下跌，只能决定它什么时候波动。</strong> 霍尔木兹海峡的实际控制权不在美国手里，伊朗只要让航道变得不可保，油价就有溢价。更值得注意的是特朗普对伊朗"多次考虑动武、又放弃"——这在工程上叫"振荡"（oscillation），是一个系统在找不到控制变量时的典型表现。</p>
+<p>古巴这条线，是同一个系统的另一端：<strong>美国炸了哈瓦那港，理由说是"敌对势力的落脚点"，可古巴军队船开不动、飞机飞不起来。</strong> 打古巴的成本低，收益也低，唯一的功能是给国内一个"胜利"的读数。真正的问题是委内瑞拉：一年前抓走马杜罗，留下来的不是选举，是"后门交易和石油合同"。<strong>这在货币史上并不新鲜——控制资源不是靠条约，是靠驻军和代理人。</strong> 十九世纪英国在长江流域的做法，和今天的加拉加斯，在结构上是一回事：先控制物流，再控制结算。</p>
+<p><strong>三、金融高边疆的另一条战线：情报渗透。</strong></p>
+<p>今天头版最值得圈子内外注意的一条，其实不是炸弹——是美国司法部在查一名在北京的律所律师，指她受中国情报部门指使，用私人关系接触美国外交官，2024年就被警告、被辞退，2026年还在查。<strong>这不叫间谍新闻，这是"金融高边疆"的前哨战。</strong> 谁掌握人的关系网络，谁就掌握跨境信息的路由。当年胡雪岩的崩塌不是输在生意上，是输在流动性和信息差上。今天美国最担心的也不是某个人的情史，而是<strong>驻北京大使馆这个节点的路由被看清了</strong>。</p>
+<p><strong>四、三变六反：我们正处在"六反"阶段的中段。</strong></p>
+<p>第一条：全球化→逆全球化（土耳其退S-400换F-35，盟友在用交换比重建信任）。</p>
+<p>第二条：美元霸权→多元储备（各国看得很清楚：储备资产被武器化以后，黄金和本币结算就是保险）。</p>
+<p>第三条：美国秩序→平行体系（美国一边打古巴，一边和俄中"相处不错"，这不是战略，是资源不足时的临时妥协）。</p>
+<p><strong>单点故障在哪里？</strong> 我认为不在军事，也不在科技，在<strong>信用定价</strong>。当美联储自己承认通胀共识失效，当美国政府靠"后门合同"管理一个产油国，当盟国用一套导弹系统换飞机订单——市场迟早会重新给美债的利率加上一笔"制度风险溢价"。这就是美元环流逆转的最后一环，也是最慢的一环，但方向不可逆。</p>
+<p><strong>结论：</strong> 物以稀为贵是投资的天道。稀缺的不是石油，不是芯片，是<strong>可信的承诺</strong>。2026年的最后一天，全世界都在为承诺的折旧付费。</p>
+</div>
+</div>
+
+<footer class="footer">
+    <p>NYT Master Briefing — Thursday, December 31, 2026 (2026-12-31)</p>
+    <p>Prepared from 51 stories across the December 31, 2026, New York Times print edition, analyzed through 5 persona lenses.</p>
+    <p>Generated by Hermes Agent · Nous Research</p>
+</footer>
+
+</div>
+
+
+</body>
+</html>
+<!-- PHASE COMPLETE -->
