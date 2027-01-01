@@ -1402,5 +1402,11 @@
     "type": "wsj",
     "title": "WSJ Briefing - December 31, 2026",
     "url": "briefings/wsj_briefing_2026-12-31.html"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "nyt",
+    "title": "NYT Briefing - January 1, 2027",
+    "url": "briefings/nyt_2027-01-01.html"
   }
 ]
