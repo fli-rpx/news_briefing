@@ -1408,5 +1408,11 @@
     "type": "nyt",
     "title": "NYT Briefing - January 1, 2027",
     "url": "briefings/nyt_2027-01-01.html"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "wsj",
+    "title": "WSJ Briefing - January 1, 2027",
+    "url": "briefings/wsj_briefing_2027-01-01.html"
   }
 ]
