@@ -1771,5 +1771,11 @@
       "pdf": "wsj_briefing_2027-01-01.pdf",
       "local": "briefings/wsj_briefing_2027-01-01.html"
     }
+  },
+  "2027-01-02": {
+    "nyt": {
+      "pdf": "nyt_briefing_2027-01-02.pdf",
+      "local": "briefings/nyt_2027-01-02.html"
+    }
   }
 }
